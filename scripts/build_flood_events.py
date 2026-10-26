@@ -12,6 +12,7 @@ Emits a CSV and a Markdown table. Run:  python3 scripts/build_flood_events.py
 import csv
 import json
 import sys
+from datetime import date, timedelta
 from pathlib import Path
 
 # flood_type vocabulary -- the dominant generating mechanism, not the weather:
@@ -25,9 +26,9 @@ from pathlib import Path
 #   compound      two or more of the above at comparable magnitude
 
 COLUMNS = [
-    "start", "end", "event", "countries", "region_or_basin", "flood_type",
-    "cause", "deaths", "displaced_or_affected", "gdacs_alert", "lat", "lon",
-    "coord_source",
+    "start", "end", "event", "countries", "iso3", "region_or_basin",
+    "flood_type", "cause", "deaths", "displaced_or_affected", "gdacs_alert",
+    "lat", "lon", "coord_source", "source",
 ]
 
 # coord_source tells you how far to trust lat/lon:
@@ -35,57 +36,127 @@ COLUMNS = [
 #   place   hand-placed on a named town or site, roughly +/-25 km
 #   area    hand-placed on a province, region or river reach, +/-150 km
 #   basin   hand-placed on a large or multi-country basin, +/-400 km
-# Only 'gdacs' is defensible as an event centroid; the rest locate the event
-# well enough to find the right country and broad river system, no better.
+#   country country centroid only, because the source records no finer location
+# Only 'gdacs' is defensible as an event centroid. 'country' is not a location
+# in any useful sense for a river-reach check -- it says which country, nothing
+# more -- and every IFRC-sourced row carries it.
+#
+# source says where the row came from:
+#   curated  GDACS/GloFAS plus Wikipedia, classified and placed by hand
+#   ifrc     IFRC GO operations register, bulk-imported
 
-# Coarse country bounding boxes (lat_min, lat_max, lon_min, lon_max), generous
-# at the edges. These exist to catch sign flips and transposed lat/lon in the
-# hand-placed coordinates, not to validate precision.
+ISO3 = {
+    "Afghanistan": "AFG", "Albania": "ALB", "Angola": "AGO", "Argentina": "ARG",
+    "Armenia": "ARM", "Australia": "AUS", "Austria": "AUT", "Bangladesh": "BGD",
+    "Bolivia": "BOL", "Bosnia and Herzegovina": "BIH", "Botswana": "BWA",
+    "Brazil": "BRA", "Burundi": "BDI", "Cameroon": "CMR", "Canada": "CAN",
+    "Chad": "TCD", "China": "CHN", "Croatia": "HRV", "Cuba": "CUB",
+    "Czechia": "CZE", "DR Congo": "COD", "Denmark": "DNK",
+    "Dominican Rep.": "DOM", "Ethiopia": "ETH", "France": "FRA",
+    "Georgia": "GEO", "Germany": "DEU", "Ghana": "GHA", "Greece": "GRC",
+    "Haiti": "HTI", "Hong Kong": "HKG", "India": "IND", "Indonesia": "IDN",
+    "Iran": "IRN", "Italy": "ITA", "Jamaica": "JAM", "Japan": "JPN",
+    "Jordan": "JOR", "Kazakhstan": "KAZ", "Kenya": "KEN", "Libya": "LBY",
+    "Madagascar": "MDG", "Malawi": "MWI", "Malaysia": "MYS", "Mali": "MLI",
+    "Mexico": "MEX", "Mongolia": "MNG", "Mozambique": "MOZ", "Myanmar": "MMR",
+    "Nepal": "NPL", "Netherlands": "NLD", "New Zealand": "NZL", "Niger": "NER",
+    "Nigeria": "NGA", "Oman": "OMN", "Pakistan": "PAK",
+    "Papua New Guinea": "PNG", "Philippines": "PHL", "Poland": "POL",
+    "Puerto Rico": "PRI", "Romania": "ROU", "Russia": "RUS", "Rwanda": "RWA",
+    "Samoa": "WSM", "Saudi Arabia": "SAU", "Slovakia": "SVK", "Slovenia": "SVN",
+    "Somalia": "SOM", "South Africa": "ZAF", "South Korea": "KOR",
+    "South Sudan": "SSD", "Spain": "ESP", "Sri Lanka": "LKA", "Sudan": "SDN",
+    "Suriname": "SUR", "Switzerland": "CHE", "Taiwan": "TWN", "Tanzania": "TZA",
+    "Thailand": "THA", "UAE": "ARE", "Uganda": "UGA", "Ukraine": "UKR",
+    "United Kingdom": "GBR", "United States": "USA", "Uruguay": "URY",
+    "Vietnam": "VNM", "Yemen": "YEM", "Zimbabwe": "ZWE",
+}
+
+# Coarse country bounding boxes by ISO3 (lat_min, lat_max, lon_min, lon_max),
+# generous at the edges. These exist to catch sign flips and transposed lat/lon
+# in the hand-placed coordinates, not to validate precision.
 BBOX = {
-    "Afghanistan": (29.3, 38.6, 60.5, 74.9), "Albania": (39.6, 42.7, 19.2, 21.1),
-    "Angola": (-18.1, -4.3, 11.6, 24.1), "Argentina": (-55.1, -21.7, -73.6, -53.6),
-    "Armenia": (38.8, 41.4, 43.4, 46.7), "Australia": (-44.0, -9.1, 112.9, 154.0),
-    "Austria": (46.3, 49.1, 9.5, 17.2), "Bangladesh": (20.5, 26.7, 88.0, 92.7),
-    "Bolivia": (-23.0, -9.6, -69.7, -57.4), "Bosnia and Herzegovina": (42.5, 45.3, 15.7, 19.7),
-    "Botswana": (-26.9, -17.7, 19.9, 29.4), "Brazil": (-34.0, 5.3, -74.0, -34.7),
-    "Burundi": (-4.5, -2.3, 28.9, 30.9), "Cameroon": (1.6, 13.1, 8.4, 16.2),
-    "Canada": (41.6, 83.2, -141.1, -52.5), "Chad": (7.4, 23.5, 13.4, 24.1),
-    "China": (17.9, 53.6, 73.4, 135.1), "Croatia": (42.3, 46.6, 13.4, 19.5),
-    "Cuba": (19.8, 23.3, -85.0, -74.1), "Czechia": (48.5, 51.1, 12.0, 18.9),
-    "DR Congo": (-13.5, 5.4, 12.1, 31.4), "Denmark": (54.5, 57.8, 8.0, 15.2),
-    "Dominican Rep.": (17.5, 20.0, -72.1, -68.3), "Ethiopia": (3.4, 15.0, 32.9, 48.0),
-    "France": (41.3, 51.1, -5.2, 9.6), "Georgia": (41.0, 43.6, 39.9, 46.7),
-    "Germany": (47.2, 55.1, 5.8, 15.1), "Ghana": (4.7, 11.2, -3.3, 1.2),
-    "Greece": (34.8, 41.8, 19.3, 28.3), "Haiti": (18.0, 20.1, -74.5, -71.6),
-    "Hong Kong": (22.1, 22.6, 113.8, 114.5), "India": (6.7, 35.6, 68.1, 97.5),
-    "Indonesia": (-11.1, 6.1, 94.9, 141.1), "Iran": (25.0, 39.8, 44.0, 63.4),
-    "Italy": (35.4, 47.1, 6.6, 18.6), "Jamaica": (17.6, 18.6, -78.4, -76.1),
-    "Japan": (24.0, 45.6, 122.9, 146.0), "Jordan": (29.1, 33.4, 34.9, 39.3),
-    "Kazakhstan": (40.5, 55.5, 46.4, 87.4), "Kenya": (-4.8, 5.1, 33.9, 41.9),
-    "Libya": (19.5, 33.2, 9.3, 25.2), "Madagascar": (-25.7, -11.9, 43.2, 50.5),
-    "Malawi": (-17.2, -9.3, 32.6, 36.0), "Malaysia": (0.8, 7.4, 99.6, 119.3),
-    "Mali": (10.1, 25.0, -12.3, 4.3), "Mexico": (14.5, 32.8, -118.5, -86.7),
-    "Mongolia": (41.5, 52.2, 87.7, 119.9), "Mozambique": (-26.9, -10.4, 30.2, 40.9),
-    "Myanmar": (9.4, 28.6, 92.1, 101.2), "Nepal": (26.3, 30.5, 80.0, 88.3),
-    "Netherlands": (50.7, 53.7, 3.3, 7.3), "New Zealand": (-47.4, -34.3, 166.4, 178.6),
-    "Niger": (11.6, 23.6, 0.1, 16.0), "Nigeria": (4.2, 13.9, 2.6, 14.7),
-    "Oman": (16.6, 26.5, 52.0, 59.9), "Pakistan": (23.6, 37.1, 60.8, 77.9),
-    "Papua New Guinea": (-11.7, -1.3, 140.8, 155.9), "Philippines": (4.5, 21.2, 116.9, 126.6),
-    "Poland": (49.0, 54.9, 14.1, 24.2), "Puerto Rico": (17.8, 18.6, -67.3, -65.2),
-    "Romania": (43.6, 48.3, 20.2, 29.8), "Russia": (41.1, 81.9, 19.6, 180.0),
-    "Rwanda": (-2.9, -1.0, 28.8, 30.9), "Samoa": (-14.1, -13.4, -172.8, -171.4),
-    "Saudi Arabia": (16.3, 32.2, 34.5, 55.7), "Slovakia": (47.7, 49.6, 16.8, 22.6),
-    "Slovenia": (45.4, 46.9, 13.3, 16.7), "Somalia": (-1.7, 12.0, 40.9, 51.5),
-    "South Africa": (-35.0, -22.1, 16.4, 33.0), "South Korea": (33.1, 38.7, 125.9, 129.6),
-    "South Sudan": (3.4, 12.3, 24.1, 35.9), "Spain": (35.9, 43.9, -9.4, 4.4),
-    "Sri Lanka": (5.9, 9.9, 79.6, 81.9), "Sudan": (8.6, 22.3, 21.8, 38.6),
-    "Suriname": (1.8, 6.1, -58.1, -53.9), "Switzerland": (45.8, 47.9, 5.9, 10.6),
-    "Taiwan": (21.9, 25.4, 119.5, 122.1), "Tanzania": (-11.8, -0.9, 29.3, 40.5),
-    "Thailand": (5.6, 20.5, 97.3, 105.7), "UAE": (22.6, 26.1, 51.5, 56.4),
-    "Uganda": (-1.5, 4.3, 29.5, 35.1), "Ukraine": (44.3, 52.4, 22.1, 40.3),
-    "United Kingdom": (49.8, 60.9, -8.7, 1.8), "United States": (18.9, 71.4, -179.2, -66.9),
-    "Uruguay": (-35.0, -30.0, -58.5, -53.1), "Vietnam": (8.2, 23.4, 102.1, 109.5),
-    "Yemen": (12.1, 19.0, 42.5, 54.6), "Zimbabwe": (-22.5, -15.6, 25.2, 33.1),
+    "AFG": (29.3, 38.6, 60.5, 74.9), "ALB": (39.6, 42.7, 19.2, 21.1),
+    "AGO": (-18.1, -4.3, 11.6, 24.1), "ARG": (-55.1, -21.7, -73.6, -53.6),
+    "ARM": (38.8, 41.4, 43.4, 46.7), "AUS": (-44.0, -9.1, 112.9, 154.0),
+    "AUT": (46.3, 49.1, 9.5, 17.2), "BGD": (20.5, 26.7, 88.0, 92.7),
+    "BOL": (-23.0, -9.6, -69.7, -57.4), "BIH": (42.5, 45.3, 15.7, 19.7),
+    "BWA": (-26.9, -17.7, 19.9, 29.4), "BRA": (-34.0, 5.3, -74.0, -34.7),
+    "BDI": (-4.5, -2.3, 28.9, 30.9), "CMR": (1.6, 13.1, 8.4, 16.2),
+    "CAN": (41.6, 83.2, -141.1, -52.5), "TCD": (7.4, 23.5, 13.4, 24.1),
+    "CHN": (17.9, 53.6, 73.4, 135.1), "HRV": (42.3, 46.6, 13.4, 19.5),
+    "CUB": (19.8, 23.3, -85.0, -74.1), "CZE": (48.5, 51.1, 12.0, 18.9),
+    "COD": (-13.5, 5.4, 12.1, 31.4), "DNK": (54.5, 57.8, 8.0, 15.2),
+    "DOM": (17.5, 20.0, -72.1, -68.3), "ETH": (3.4, 15.0, 32.9, 48.0),
+    "FRA": (41.3, 51.1, -5.2, 9.6), "GEO": (41.0, 43.6, 39.9, 46.7),
+    "DEU": (47.2, 55.1, 5.8, 15.1), "GHA": (4.7, 11.2, -3.3, 1.2),
+    "GRC": (34.8, 41.8, 19.3, 28.3), "HTI": (18.0, 20.1, -74.5, -71.6),
+    "HKG": (22.1, 22.6, 113.8, 114.5), "IND": (6.7, 35.6, 68.1, 97.5),
+    "IDN": (-11.1, 6.1, 94.9, 141.1), "IRN": (25.0, 39.8, 44.0, 63.4),
+    "ITA": (35.4, 47.1, 6.6, 18.6), "JAM": (17.6, 18.6, -78.4, -76.1),
+    "JPN": (24.0, 45.6, 122.9, 146.0), "JOR": (29.1, 33.4, 34.9, 39.3),
+    "KAZ": (40.5, 55.5, 46.4, 87.4), "KEN": (-4.8, 5.1, 33.9, 41.9),
+    "LBY": (19.5, 33.2, 9.3, 25.2), "MDG": (-25.7, -11.9, 43.2, 50.5),
+    "MWI": (-17.2, -9.3, 32.6, 36.0), "MYS": (0.8, 7.4, 99.6, 119.3),
+    "MLI": (10.1, 25.0, -12.3, 4.3), "MEX": (14.5, 32.8, -118.5, -86.7),
+    "MNG": (41.5, 52.2, 87.7, 119.9), "MOZ": (-26.9, -10.4, 30.2, 40.9),
+    "MMR": (9.4, 28.6, 92.1, 101.2), "NPL": (26.3, 30.5, 80.0, 88.3),
+    "NLD": (50.7, 53.7, 3.3, 7.3), "NZL": (-47.4, -34.3, 166.4, 178.6),
+    "NER": (11.6, 23.6, 0.1, 16.0), "NGA": (4.2, 13.9, 2.6, 14.7),
+    "OMN": (16.6, 26.5, 52.0, 59.9), "PAK": (23.6, 37.1, 60.8, 77.9),
+    "PNG": (-11.7, -1.3, 140.8, 155.9), "PHL": (4.5, 21.2, 116.9, 126.6),
+    "POL": (49.0, 54.9, 14.1, 24.2), "PRI": (17.8, 18.6, -67.3, -65.2),
+    "ROU": (43.6, 48.3, 20.2, 29.8), "RUS": (41.1, 81.9, 19.6, 180.0),
+    "RWA": (-2.9, -1.0, 28.8, 30.9), "WSM": (-14.1, -13.4, -172.8, -171.4),
+    "SAU": (16.3, 32.2, 34.5, 55.7), "SVK": (47.7, 49.6, 16.8, 22.6),
+    "SVN": (45.4, 46.9, 13.3, 16.7), "SOM": (-1.7, 12.0, 40.9, 51.5),
+    "ZAF": (-35.0, -22.1, 16.4, 33.0), "KOR": (33.1, 38.7, 125.9, 129.6),
+    "SSD": (3.4, 12.3, 24.1, 35.9), "ESP": (35.9, 43.9, -9.4, 4.4),
+    "LKA": (5.9, 9.9, 79.6, 81.9), "SDN": (8.6, 22.3, 21.8, 38.6),
+    "SUR": (1.8, 6.1, -58.1, -53.9), "CHE": (45.8, 47.9, 5.9, 10.6),
+    "TWN": (21.9, 25.4, 119.5, 122.1), "TZA": (-11.8, -0.9, 29.3, 40.5),
+    "THA": (5.6, 20.5, 97.3, 105.7), "ARE": (22.6, 26.1, 51.5, 56.4),
+    "UGA": (-1.5, 4.3, 29.5, 35.1), "UKR": (44.3, 52.4, 22.1, 40.3),
+    "GBR": (49.8, 60.9, -8.7, 1.8), "USA": (18.9, 71.4, -179.2, -66.9),
+    "URY": (-35.0, -30.0, -58.5, -53.1), "VNM": (8.2, 23.4, 102.1, 109.5),
+    "YEM": (12.1, 19.0, 42.5, 54.6), "ZWE": (-22.5, -15.6, 25.2, 33.1),
+    # countries that arrive only with the IFRC GO import
+    "AZE": (38.4, 41.9, 44.8, 50.4), "BEN": (6.2, 12.4, 0.8, 3.9),
+    "BFA": (9.4, 15.1, -5.6, 2.4), "BGR": (41.2, 44.3, 22.3, 28.7),
+    "BLR": (51.2, 56.2, 23.1, 32.8), "BLZ": (15.8, 18.5, -89.3, -87.4),
+    "CAF": (2.2, 11.1, 14.4, 27.5), "CHL": (-56.0, -17.4, -75.8, -66.4),
+    "CIV": (4.3, 10.8, -8.7, -2.4), "COG": (-5.1, 3.8, 11.1, 18.7),
+    "COL": (-4.3, 13.5, -79.1, -66.8), "CPV": (14.7, 17.3, -25.4, -22.6),
+    "CRI": (8.0, 11.3, -86.0, -82.5), "DJI": (10.9, 12.8, 41.7, 43.5),
+    "DZA": (18.9, 37.2, -8.7, 12.1), "ECU": (-5.1, 1.5, -92.1, -75.2),
+    "EGY": (21.9, 31.8, 24.6, 36.9), "FJI": (-21.0, -12.4, 176.8, 180.0),
+    "GAB": (-4.0, 2.4, 8.6, 14.6), "GIN": (7.1, 12.7, -15.1, -7.6),
+    "GMB": (13.0, 13.9, -17.0, -13.7), "GNB": (10.8, 12.7, -16.8, -13.6),
+    "GNQ": (-1.5, 3.8, 5.6, 11.4), "GRD": (11.9, 12.4, -61.9, -61.3),
+    "GTM": (13.7, 17.9, -92.3, -88.2), "GUY": (1.1, 8.6, -61.4, -56.4),
+    "HND": (12.9, 16.6, -89.4, -83.1), "IRQ": (29.0, 37.4, 38.7, 48.6),
+    "KGZ": (39.1, 43.3, 69.2, 80.3), "KHM": (10.4, 14.7, 102.3, 107.7),
+    "LAO": (13.9, 22.6, 100.0, 107.7), "LBR": (4.3, 8.6, -11.5, -7.3),
+    "MAR": (27.6, 36.0, -13.2, -0.9), "MDA": (45.4, 48.5, 26.6, 30.2),
+    "MKD": (40.8, 42.4, 20.4, 23.1), "MRT": (14.7, 27.3, -17.1, -4.8),
+    "NOR": (57.9, 71.2, 4.6, 31.1), "PAN": (7.2, 9.7, -83.1, -77.1),
+    "PER": (-18.4, 0.1, -81.4, -68.6), "PRY": (-27.6, -19.3, -62.7, -54.2),
+    "SEN": (12.3, 16.7, -17.6, -11.3), "SLE": (6.9, 10.1, -13.4, -10.2),
+    "SLV": (13.1, 14.5, -90.2, -87.6), "SRB": (42.2, 46.2, 18.8, 23.1),
+    "STP": (0.0, 1.8, 6.4, 7.5), "SYR": (32.3, 37.4, 35.6, 42.4),
+    "TGO": (6.0, 11.2, -0.2, 1.9), "TJK": (36.6, 41.1, 67.3, 75.2),
+    "TLS": (-9.6, -8.1, 124.0, 127.4), "TTO": (10.0, 11.4, -62.0, -60.4),
+    "TUN": (30.2, 37.6, 7.5, 11.7), "TUR": (35.8, 42.2, 25.6, 44.9),
+    "VEN": (0.6, 12.3, -73.4, -59.7), "ZMB": (-18.1, -8.2, 21.9, 33.8),
+}
+
+# Countries wide enough that "same country, nearby date" is not evidence of the
+# same flood. For these the dedup window is tightened to no padding at all.
+LARGE = {
+    "RUS", "CAN", "USA", "CHN", "BRA", "AUS", "IND", "ARG", "KAZ", "DZA",
+    "COD", "SAU", "MEX", "IDN", "LBY", "IRN", "MNG", "PER", "TCD", "NER",
+    "AGO", "MLI", "ZAF", "COL", "ETH", "BOL", "MRT", "EGY", "TZA", "NGA",
+    "VEN", "PAK", "TUR", "CHL", "ZMB", "MMR", "SSD", "SOM", "MOZ", "KEN",
 }
 
 # fmt: off
@@ -342,11 +413,15 @@ AGGREGATES = [
 ]
 
 
-def in_country(lat: float, lon: float, countries: str) -> bool:
+LAT, LON, CSRC, SRC = 11, 12, 13, 14
+ISOS, START, END = 4, 0, 1
+
+
+def in_country(lat: float, lon: float, isos: str) -> bool:
     """True if the point falls in the box of any country the event lists."""
     checked = False
-    for name in (c.strip() for c in countries.split(";")):
-        box = BBOX.get(name)
+    for code in (c.strip() for c in isos.split(";")):
+        box = BBOX.get(code)
         if not box:
             continue
         checked = True
@@ -356,6 +431,38 @@ def in_country(lat: float, lon: float, countries: str) -> bool:
     return not checked  # unknown country -> cannot judge, don't flag
 
 
+def centroid(isos: list[str]) -> tuple[float, float] | None:
+    boxes = [BBOX[c] for c in isos if c in BBOX]
+    if not boxes:
+        return None
+    lat = sum((b[0] + b[1]) / 2 for b in boxes) / len(boxes)
+    lon = sum((b[2] + b[3]) / 2 for b in boxes) / len(boxes)
+    return round(lat, 3), round(lon, 3)
+
+
+def duplicate_of(ev: dict, curated: list[list]) -> str | None:
+    """The curated event this IFRC record most likely restates, if any.
+
+    Country overlap plus a date window. The window is padded by 10 days for
+    ordinary countries, because GO dates the start of an operation rather than
+    the flood -- but not at all for large ones, where "same country, same
+    fortnight" routinely means two unrelated floods a thousand km apart.
+    """
+    start = date.fromisoformat(ev["start"])
+    ev_isos = set(ev["iso3"])
+    best = None
+    for r in curated:
+        isos = set(r[ISOS].split(";"))
+        shared = ev_isos & isos
+        if not shared:
+            continue
+        pad = timedelta(days=0 if shared <= LARGE else 10)
+        if date.fromisoformat(r[START]) - pad <= start <= date.fromisoformat(r[END]) + pad:
+            if best is None:
+                best = r[2]
+    return best
+
+
 def main() -> int:
     out_dir = Path(__file__).resolve().parent.parent
     coords = json.loads((out_dir / "scripts" / "flood_event_coords.json").read_text())
@@ -363,21 +470,64 @@ def main() -> int:
     rows = []
     for r in sorted(ROWS, key=lambda r: (r[0], r[2])):
         r = list(r)
-        if r[10] is not None:
-            rows.append(r + ["gdacs"])
-            continue
-        hit = coords.get(r[2])
-        if hit:
-            rows.append(r[:10] + [hit["lat"], hit["lon"], hit["precision"]])
-        else:
-            rows.append(r + [""])
+        isos = ";".join(ISO3.get(c.strip(), "???") for c in r[3].split(";"))
+        lat, lon, csrc = r[10], r[11], "gdacs"
+        if lat is None:
+            hit = coords.get(r[2])
+            lat, lon, csrc = (hit["lat"], hit["lon"], hit["precision"]) if hit else (None, None, "")
+        rows.append(r[:4] + [isos] + r[4:10] + [lat, lon, csrc, "curated"])
 
-    problems = [r for r in rows if r[10] is not None and not in_country(r[10], r[11], r[3])]
+    # Merge the IFRC GO register, skipping records that restate a curated event.
+    ifrc_path = out_dir / "scripts" / "ifrc_flood_events.json"
+    audit, added, collapsed = [], 0, 0
+    if ifrc_path.exists():
+        curated = list(rows)
+        # GO can hold several field reports for one flood. Collapse only the
+        # unambiguous case -- identical country set and identical start date --
+        # since a looser window would merge genuinely separate provincial
+        # floods (West and Central Kalimantan, four days apart, are not one).
+        seen_keys: set[tuple] = set()
+        collapsed = 0
+        for ev in json.loads(ifrc_path.read_text()):
+            key = (tuple(sorted(ev["iso3"])), ev["start"])
+            if key in seen_keys:
+                collapsed += 1
+                audit.append({"ifrc_id": ev["ifrc_id"], "start": ev["start"],
+                              "iso3": ev["iso3"], "name": ev["name"],
+                              "merged_as": None,
+                              "duplicate_of": "another IFRC record, same country and date"})
+                continue
+            seen_keys.add(key)
+            dup = duplicate_of(ev, curated)
+            audit.append({"ifrc_id": ev["ifrc_id"], "start": ev["start"],
+                          "iso3": ev["iso3"], "name": ev["name"],
+                          "merged_as": None if dup else "new", "duplicate_of": dup})
+            if dup:
+                continue
+            cen = centroid(ev["iso3"])
+            aff = f"{ev['num_affected']:,} affected" if ev.get("num_affected") else ""
+            rows.append([
+                ev["start"], ev["start"], ev["name"], "; ".join(ev["countries"]),
+                ";".join(ev["iso3"]), "", "unclassified",
+                "not recorded by source", "", aff, "",
+                cen[0] if cen else None, cen[1] if cen else None,
+                "country" if cen else "", "ifrc",
+            ])
+            added += 1
+        (out_dir / "scripts" / "ifrc_merge_audit.json").write_text(
+            json.dumps(audit, indent=1) + "\n")
+
+    rows.sort(key=lambda r: (r[START], r[2]))
+
+    problems = [r for r in rows if r[LAT] is not None and not in_country(r[LAT], r[LON], r[ISOS])]
     for r in problems:
-        print(f"  BOUNDS {r[2]}: ({r[10]}, {r[11]}) is outside {r[3]}", file=sys.stderr)
-    missing = [r for r in rows if r[10] is None]
+        print(f"  BOUNDS {r[2]}: ({r[LAT]}, {r[LON]}) is outside {r[ISOS]}", file=sys.stderr)
+    missing = [r for r in rows if r[LAT] is None]
     for r in missing:
         print(f"  NO COORD {r[2]}", file=sys.stderr)
+    unknown = [r for r in rows if "???" in r[ISOS]]
+    for r in unknown:
+        print(f"  NO ISO3 {r[2]}: {r[3]}", file=sys.stderr)
 
     csv_path = out_dir / "flood-events-2021-2026.csv"
     with csv_path.open("w", newline="", encoding="utf-8") as fh:
@@ -386,14 +536,22 @@ def main() -> int:
         for r in rows:
             w.writerow(["" if v is None else v for v in r])
 
+    cur = [r for r in rows if r[SRC] == "curated"]
     md_path = out_dir / "flood-events-2021-2026.md"
     with md_path.open("w", encoding="utf-8") as fh:
         fh.write("# Global flood events, 26 Oct 2021 - 26 Oct 2026\n\n")
-        fh.write(f"{len(rows)} discrete events. Severity is given as reported "
-                 "deaths plus displaced/affected, with the GDACS alert level "
-                 "where GloFAS detected the event.\n\n")
-        fh.write("| Start | End | Event | Countries | Region / basin | Type | Cause | Deaths | Displaced / affected | GDACS | Lat | Lon | Coord |\n")
-        fh.write("|---|---|---|---|---|---|---|---|---|---|---|---|---|\n")
+        fh.write(
+            f"{len(rows)} events from two registers, which are not equivalent "
+            f"and should usually be filtered apart on `source`.\n\n"
+            f"- **curated ({len(cur)})** - GDACS/GloFAS plus Wikipedia. Carries "
+            "flood type, cause, death tolls and a located coordinate.\n"
+            f"- **ifrc ({len(rows) - len(cur)})** - IFRC GO operations register, "
+            "bulk-imported. Broad country-and-date coverage, especially in "
+            "Africa, Central America and small island states, but the source "
+            "records no flood type, no cause, no death toll and no location "
+            "below country level. Those rows are coverage, not detail.\n\n")
+        fh.write("| Start | End | Event | Countries | ISO3 | Region / basin | Type | Cause | Deaths | Displaced / affected | GDACS | Lat | Lon | Coord | Source |\n")
+        fh.write("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n")
         for r in rows:
             fh.write("| " + " | ".join(str(v) if v not in (None, "") else "-"
                                        for v in r) + " |\n")
@@ -402,24 +560,30 @@ def main() -> int:
         for a in AGGREGATES:
             fh.write("| " + " | ".join(a) + " |\n")
 
-    by_type: dict[str, int] = {}
-    for r in rows:
-        by_type[r[5]] = by_type.get(r[5], 0) + 1
-    print(f"wrote {csv_path} and {md_path}: {len(rows)} events")
-    print("by flood_type:")
-    for k, v in sorted(by_type.items(), key=lambda kv: -kv[1]):
-        print(f"  {k:<14} {v}")
-    gd = sum(1 for r in rows if r[9])
-    print(f"detected by GDACS/GloFAS: {gd}/{len(rows)} ({100 * gd // len(rows)}%)")
-    by_src: dict[str, int] = {}
-    for r in rows:
-        by_src[r[12] or "none"] = by_src.get(r[12] or "none", 0) + 1
-    print("by coord_source:")
-    for k, v in sorted(by_src.items(), key=lambda kv: -kv[1]):
-        print(f"  {k:<14} {v}")
+    def tally(label: str, key, subset):
+        counts: dict[str, int] = {}
+        for r in subset:
+            counts[key(r) or "none"] = counts.get(key(r) or "none", 0) + 1
+        print(f"{label}:")
+        for k, v in sorted(counts.items(), key=lambda kv: -kv[1]):
+            print(f"  {k:<14} {v}")
+
+    print(f"wrote {csv_path} and {md_path}: {len(rows)} events "
+          f"({len(cur)} curated, {added} merged from IFRC GO)")
+    if audit:
+        dupes = sum(1 for a in audit if a["duplicate_of"] and "another IFRC" not in a["duplicate_of"])
+        print(f"IFRC GO: {len(audit)} records, {dupes} matched a curated event, "
+              f"{collapsed} collapsed as same-day twins, {added} added "
+              "-> scripts/ifrc_merge_audit.json")
+    tally("by flood_type (curated only)", lambda r: r[6], cur)
+    tally("by coord_source", lambda r: r[CSRC], rows)
+    gd = sum(1 for r in cur if r[10])
+    print(f"detected by GDACS/GloFAS: {gd}/{len(cur)} curated "
+          f"({100 * gd // len(cur)}%)")
     print(f"bounds check: {len(rows) - len(problems) - len(missing)} passed, "
-          f"{len(problems)} outside country, {len(missing)} without coordinates")
-    return 1 if (problems or missing) else 0
+          f"{len(problems)} outside country, {len(missing)} without coordinates, "
+          f"{len(unknown)} without ISO3")
+    return 1 if (problems or missing or unknown) else 0
 
 
 if __name__ == "__main__":

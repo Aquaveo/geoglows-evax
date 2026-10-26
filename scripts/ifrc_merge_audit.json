@@ -1,0 +1,4452 @@
+[
+ {
+  "ifrc_id": 5683,
+  "start": "2021-11-05",
+  "iso3": [
+   "IDN"
+  ],
+  "name": "Indonesia: West Kalimantan Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5714,
+  "start": "2021-11-09",
+  "iso3": [
+   "IDN"
+  ],
+  "name": "Indonesia: Central Kalimantan Province Floods 09/11",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5708,
+  "start": "2021-11-25",
+  "iso3": [
+   "MWI"
+  ],
+  "name": "Malawi Tropical Storm Ana , Strong winds and stormy rains",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5715,
+  "start": "2021-11-26",
+  "iso3": [
+   "IDN"
+  ],
+  "name": "Indonesia: South Kalimantan - Flood (01/12)",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5712,
+  "start": "2021-11-27",
+  "iso3": [
+   "VNM"
+  ],
+  "name": "Viet Nam: Heavy rain and flood in November 2021",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5713,
+  "start": "2021-11-29",
+  "iso3": [
+   "COG"
+  ],
+  "name": "Inondations en R\u00e9publique du Congo, 29/11/2021",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5716,
+  "start": "2021-12-01",
+  "iso3": [
+   "AUS"
+  ],
+  "name": "Australia QLD Floods 1/12",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5717,
+  "start": "2021-12-02",
+  "iso3": [
+   "AUS"
+  ],
+  "name": "Australia NSW Floods 2/12",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5722,
+  "start": "2021-12-05",
+  "iso3": [
+   "ZAF"
+  ],
+  "name": "South Africa Floods 6/12/2021",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5751,
+  "start": "2021-12-15",
+  "iso3": [
+   "BRA"
+  ],
+  "name": "Brazil - Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5747,
+  "start": "2021-12-17",
+  "iso3": [
+   "MYS"
+  ],
+  "name": "Malaysia: Flood Typhoon 29W",
+  "merged_as": null,
+  "duplicate_of": "2021-2022 Malaysian floods"
+ },
+ {
+  "ifrc_id": 5757,
+  "start": "2021-12-28",
+  "iso3": [
+   "BOL"
+  ],
+  "name": "Bolivia - inundaciones municipio de Sucre 1069 familias damnificadas",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5763,
+  "start": "2021-12-28",
+  "iso3": [
+   "STP"
+  ],
+  "name": "Sao Tome and Principe : Floods 28/12/2021",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5758,
+  "start": "2022-01-01",
+  "iso3": [
+   "IRN"
+  ],
+  "name": "Iran,flash flood 01/01/2022",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5755,
+  "start": "2022-01-04",
+  "iso3": [
+   "GTM"
+  ],
+  "name": "Inundaciones en Izabal, Guatemala",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5761,
+  "start": "2022-01-05",
+  "iso3": [
+   "PAK"
+  ],
+  "name": "Pakistan-Balochistan Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5769,
+  "start": "2022-01-07",
+  "iso3": [
+   "BRA"
+  ],
+  "name": "Brasil - Fortes Chuvas no Sul do Estado de Minas Gerais 001 - 01/2022",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5767,
+  "start": "2022-01-09",
+  "iso3": [
+   "FJI"
+  ],
+  "name": "FIJI: Flood Jan 2022",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5784,
+  "start": "2022-01-12",
+  "iso3": [
+   "FJI"
+  ],
+  "name": "Fiji - Tropical Cyclone Cody",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5792,
+  "start": "2022-01-17",
+  "iso3": [
+   "URY"
+  ],
+  "name": "URUGUAY- INUNDACIONES",
+  "merged_as": null,
+  "duplicate_of": "2022 Montevideo flood"
+ },
+ {
+  "ifrc_id": 5821,
+  "start": "2022-01-30",
+  "iso3": [
+   "ECU"
+  ],
+  "name": "Ecuador - Inundaciones",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5820,
+  "start": "2022-02-01",
+  "iso3": [
+   "JAM"
+  ],
+  "name": "Jamaica: Floods (2022-02-01)",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5859,
+  "start": "2022-02-25",
+  "iso3": [
+   "AUS"
+  ],
+  "name": "Australia NSW Floods 03/2022",
+  "merged_as": null,
+  "duplicate_of": "2022 eastern Australia floods"
+ },
+ {
+  "ifrc_id": 5858,
+  "start": "2022-02-26",
+  "iso3": [
+   "AUS"
+  ],
+  "name": "Queensland Rainfall Event",
+  "merged_as": null,
+  "duplicate_of": "2022 eastern Australia floods"
+ },
+ {
+  "ifrc_id": 5861,
+  "start": "2022-02-27",
+  "iso3": [
+   "AUS"
+  ],
+  "name": "New South Wales Floods",
+  "merged_as": null,
+  "duplicate_of": "2022 eastern Australia floods"
+ },
+ {
+  "ifrc_id": 6030,
+  "start": "2022-02-28",
+  "iso3": [
+   "SUR"
+  ],
+  "name": "Suriname: All regions Floods 3/2022",
+  "merged_as": null,
+  "duplicate_of": "2022 Suriname floods"
+ },
+ {
+  "ifrc_id": 5889,
+  "start": "2022-03-01",
+  "iso3": [
+   "ECU"
+  ],
+  "name": "Ecuador - Inundaciones en Cotopaxi-Guayas-Los R\u00edos-El Oro-Loja",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6000,
+  "start": "2022-03-01",
+  "iso3": [
+   "SUR"
+  ],
+  "name": "Suriname: All regions Floods 3/2022",
+  "merged_as": null,
+  "duplicate_of": "2022 Suriname floods"
+ },
+ {
+  "ifrc_id": 5875,
+  "start": "2022-03-09",
+  "iso3": [
+   "SUR"
+  ],
+  "name": "Suriname Floods 2022",
+  "merged_as": null,
+  "duplicate_of": "2022 Suriname floods"
+ },
+ {
+  "ifrc_id": 5877,
+  "start": "2022-03-15",
+  "iso3": [
+   "CHL"
+  ],
+  "name": "Lluvias e inundaciones",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5886,
+  "start": "2022-03-19",
+  "iso3": [
+   "TUN"
+  ],
+  "name": "Tunisia Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5918,
+  "start": "2022-04-04",
+  "iso3": [
+   "KAZ"
+  ],
+  "name": "Kazakhstan - Flood (2022-04-04)",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5913,
+  "start": "2022-04-11",
+  "iso3": [
+   "ZAF"
+  ],
+  "name": "South Africa Floods in KwaZulu Natal",
+  "merged_as": null,
+  "duplicate_of": "2022 KwaZulu-Natal floods"
+ },
+ {
+  "ifrc_id": 5914,
+  "start": "2022-04-13",
+  "iso3": [
+   "BRA"
+  ],
+  "name": "Brasil - Fortes Chuvas no Sul do Estado do Cear\u00e1 001 - 04/2022",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5922,
+  "start": "2022-04-15",
+  "iso3": [
+   "DOM"
+  ],
+  "name": "SITREP Afectaciones Vaguada",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5958,
+  "start": "2022-04-15",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Uganda - Western Region: Floods 04/2022",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5940,
+  "start": "2022-04-18",
+  "iso3": [
+   "VEN"
+  ],
+  "name": "VENEZUELA: Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5973,
+  "start": "2022-04-26",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Uganda - Northern Region: Floods 04/2022",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5941,
+  "start": "2022-04-27",
+  "iso3": [
+   "TZA"
+  ],
+  "name": "Flood in Kyela district,",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5953,
+  "start": "2022-04-27",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Uganda - Eastern Region: Floods 04/2022",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5952,
+  "start": "2022-04-27",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Uganda - Western Region: Floods 04/2022",
+  "merged_as": null,
+  "duplicate_of": "another IFRC record, same country and date"
+ },
+ {
+  "ifrc_id": 5937,
+  "start": "2022-04-27",
+  "iso3": [
+   "URY"
+  ],
+  "name": "Uruguay flood, April 2022",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5951,
+  "start": "2022-04-28",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Uganda - Eastern Region: Floods 04/2022",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5946,
+  "start": "2022-04-29",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Uganda - Eastern Region: Floods 04/2022",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5947,
+  "start": "2022-04-29",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Uganda - Eastern Region: Floods 04/2022",
+  "merged_as": null,
+  "duplicate_of": "another IFRC record, same country and date"
+ },
+ {
+  "ifrc_id": 5948,
+  "start": "2022-04-29",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Uganda - Eastern Region: Floods 04/2022",
+  "merged_as": null,
+  "duplicate_of": "another IFRC record, same country and date"
+ },
+ {
+  "ifrc_id": 5949,
+  "start": "2022-04-29",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Uganda - Eastern Region: Floods 04/2022",
+  "merged_as": null,
+  "duplicate_of": "another IFRC record, same country and date"
+ },
+ {
+  "ifrc_id": 5945,
+  "start": "2022-04-30",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Uganda - Eastern Region: Floods 04/2022",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5972,
+  "start": "2022-05-02",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Uganda - Eastern Region: Floods 05/2022",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5962,
+  "start": "2022-05-03",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Uganda - Eastern Region: Floods 05/2022",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5964,
+  "start": "2022-05-05",
+  "iso3": [
+   "TJK"
+  ],
+  "name": "Flood in Tajikistan, 5-6 May 2022",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5965,
+  "start": "2022-05-05",
+  "iso3": [
+   "SUR"
+  ],
+  "name": "Suriname: Flood - 2022-05",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5983,
+  "start": "2022-05-18",
+  "iso3": [
+   "BGD"
+  ],
+  "name": "Bangladesh - Flash Flood 2022",
+  "merged_as": null,
+  "duplicate_of": "2022 India-Bangladesh floods (Sylhet)"
+ },
+ {
+  "ifrc_id": 5994,
+  "start": "2022-05-22",
+  "iso3": [
+   "GUY"
+  ],
+  "name": "Guyana Floods May 2022",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 5992,
+  "start": "2022-05-23",
+  "iso3": [
+   "STP"
+  ],
+  "name": "Inondations suite aux pluies diluviennes \u00e0 Principe",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6001,
+  "start": "2022-06-02",
+  "iso3": [
+   "BLZ"
+  ],
+  "name": "Belize Flood Hazard - June 2022",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6015,
+  "start": "2022-06-04",
+  "iso3": [
+   "YEM"
+  ],
+  "name": "Floods in the cities of Ash Shihr and Mukalla, Hadhramout Governorate, Yemen",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6026,
+  "start": "2022-06-10",
+  "iso3": [
+   "BIH"
+  ],
+  "name": "Floods/Flash FLoods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6033,
+  "start": "2022-06-16",
+  "iso3": [
+   "CIV"
+  ],
+  "name": "C\u00f4te d'Ivoire - Floods - 2022",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6079,
+  "start": "2022-06-21",
+  "iso3": [
+   "IND"
+  ],
+  "name": "India - Assam Floods",
+  "merged_as": null,
+  "duplicate_of": "2022 India-Bangladesh floods (Sylhet)"
+ },
+ {
+  "ifrc_id": 6038,
+  "start": "2022-06-22",
+  "iso3": [
+   "GEO"
+  ],
+  "name": "heavy rains and strong wind",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6055,
+  "start": "2022-07-03",
+  "iso3": [
+   "AUS"
+  ],
+  "name": "Flood New South Wales",
+  "merged_as": null,
+  "duplicate_of": "2022 New South Wales floods"
+ },
+ {
+  "ifrc_id": 6061,
+  "start": "2022-07-06",
+  "iso3": [
+   "PAK"
+  ],
+  "name": "Pakistan: Monsoon Floods",
+  "merged_as": null,
+  "duplicate_of": "2022 Pakistan floods"
+ },
+ {
+  "ifrc_id": 6065,
+  "start": "2022-07-07",
+  "iso3": [
+   "YEM"
+  ],
+  "name": "Heavy rains in Shahen District -Al-Mahra Governorate -Yemen",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6075,
+  "start": "2022-07-15",
+  "iso3": [
+   "AFG"
+  ],
+  "name": "Afghanistan - Flash Floods (July 2022)",
+  "merged_as": null,
+  "duplicate_of": "2022 Afghanistan floods"
+ },
+ {
+  "ifrc_id": 6087,
+  "start": "2022-07-22",
+  "iso3": [
+   "IRN"
+  ],
+  "name": "Fars province Flood",
+  "merged_as": null,
+  "duplicate_of": "2022 Iranian floods"
+ },
+ {
+  "ifrc_id": 6089,
+  "start": "2022-07-23",
+  "iso3": [
+   "YEM"
+  ],
+  "name": "Heavy rains in Yemen led to deaths and damage",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6095,
+  "start": "2022-07-28",
+  "iso3": [
+   "IRN"
+  ],
+  "name": "IRAN: 25 provinces inundated by flood (23-07-2022)",
+  "merged_as": null,
+  "duplicate_of": "2022 Iranian floods"
+ },
+ {
+  "ifrc_id": 6097,
+  "start": "2022-07-30",
+  "iso3": [
+   "MRT"
+  ],
+  "name": "Inondation dans plusieurs r\u00e9gions en Mauritanie",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6098,
+  "start": "2022-07-30",
+  "iso3": [
+   "GMB"
+  ],
+  "name": "The Gambia 2022 Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6101,
+  "start": "2022-07-31",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Uganda \u2013 Eastern Region: Floods 07/2022",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6102,
+  "start": "2022-07-31",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Uganda \u2013 Eastern Region: Floods 07/2022",
+  "merged_as": null,
+  "duplicate_of": "another IFRC record, same country and date"
+ },
+ {
+  "ifrc_id": 6103,
+  "start": "2022-07-31",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Uganda \u2013 Eastern Region: Floods 07/2022",
+  "merged_as": null,
+  "duplicate_of": "another IFRC record, same country and date"
+ },
+ {
+  "ifrc_id": 6104,
+  "start": "2022-07-31",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Uganda \u2013 Eastern Region: Floods 07/2022",
+  "merged_as": null,
+  "duplicate_of": "another IFRC record, same country and date"
+ },
+ {
+  "ifrc_id": 6105,
+  "start": "2022-07-31",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Uganda \u2013 Eastern Region: Floods 07/2022",
+  "merged_as": null,
+  "duplicate_of": "another IFRC record, same country and date"
+ },
+ {
+  "ifrc_id": 6112,
+  "start": "2022-08-02",
+  "iso3": [
+   "TCD"
+  ],
+  "name": "Inondations \u00e0 Ndjam\u00e9na et en provinces",
+  "merged_as": null,
+  "duplicate_of": "2022 Chad floods"
+ },
+ {
+  "ifrc_id": 6108,
+  "start": "2022-08-02",
+  "iso3": [
+   "LKA"
+  ],
+  "name": "Sri Lanka: Extreme Weather",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6118,
+  "start": "2022-08-02",
+  "iso3": [
+   "TCD"
+  ],
+  "name": "Torrential rains and floods in N'Djamena and provinces",
+  "merged_as": null,
+  "duplicate_of": "another IFRC record, same country and date"
+ },
+ {
+  "ifrc_id": 6119,
+  "start": "2022-08-05",
+  "iso3": [
+   "TTO"
+  ],
+  "name": "Potential Riverine Floods in Trinidad",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6130,
+  "start": "2022-08-08",
+  "iso3": [
+   "LAO"
+  ],
+  "name": "Floods (August 2022)",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6135,
+  "start": "2022-08-17",
+  "iso3": [
+   "COD"
+  ],
+  "name": "Floods in the rural territory of Lubutu province of Maniema",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6139,
+  "start": "2022-08-23",
+  "iso3": [
+   "COD"
+  ],
+  "name": "Floods in the provinces of Maniema, Sud-Ubangi and Haut-Uele",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6193,
+  "start": "2022-08-29",
+  "iso3": [
+   "BEN"
+  ],
+  "name": "BEN: Flood 2022",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6144,
+  "start": "2022-08-29",
+  "iso3": [
+   "BEN"
+  ],
+  "name": "Flood 2022",
+  "merged_as": null,
+  "duplicate_of": "another IFRC record, same country and date"
+ },
+ {
+  "ifrc_id": 6147,
+  "start": "2022-09-02",
+  "iso3": [
+   "MLI"
+  ],
+  "name": "Inondation \u00e0 Bani",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6154,
+  "start": "2022-09-02",
+  "iso3": [
+   "BGR"
+  ],
+  "name": "Plovdiv Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6155,
+  "start": "2022-09-05",
+  "iso3": [
+   "LKA"
+  ],
+  "name": "Heavy rains and strong winds",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7297,
+  "start": "2022-09-14",
+  "iso3": [
+   "GIN"
+  ],
+  "name": "Guinea: 2022 Kankan floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6184,
+  "start": "2022-09-20",
+  "iso3": [
+   "HND"
+  ],
+  "name": "Heavy Rains",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6185,
+  "start": "2022-09-24",
+  "iso3": [
+   "JAM"
+  ],
+  "name": "Tropical Storm Ian",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6189,
+  "start": "2022-09-26",
+  "iso3": [
+   "SLV"
+  ],
+  "name": "EL SALVADOR STRATIFIED ALERT FOR RAINS",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6228,
+  "start": "2022-10-01",
+  "iso3": [
+   "VNM"
+  ],
+  "name": "Monsoon storms and floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6218,
+  "start": "2022-10-06",
+  "iso3": [
+   "THA"
+  ],
+  "name": "Monsoon Floods 2022",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6222,
+  "start": "2022-10-14",
+  "iso3": [
+   "LKA"
+  ],
+  "name": "Flash Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6224,
+  "start": "2022-10-15",
+  "iso3": [
+   "GRC"
+  ],
+  "name": "Heraklion, Crete",
+  "merged_as": null,
+  "duplicate_of": "2022 Greek floods"
+ },
+ {
+  "ifrc_id": 6241,
+  "start": "2022-10-17",
+  "iso3": [
+   "TGO"
+  ],
+  "name": "TGO:Flood - 2022-10",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6257,
+  "start": "2022-10-20",
+  "iso3": [
+   "CAF"
+  ],
+  "name": "Floods 2022",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6234,
+  "start": "2022-10-21",
+  "iso3": [
+   "NGA"
+  ],
+  "name": "Nigeria : Floods - 2022",
+  "merged_as": null,
+  "duplicate_of": "2022 Nigeria floods"
+ },
+ {
+  "ifrc_id": 6252,
+  "start": "2022-11-02",
+  "iso3": [
+   "COG"
+  ],
+  "name": "FLOODING COUPLED WITH WATERBORNE DISEASES",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6259,
+  "start": "2022-11-04",
+  "iso3": [
+   "DOM"
+  ],
+  "name": "Tropical Depression",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6254,
+  "start": "2022-11-06",
+  "iso3": [
+   "MYS"
+  ],
+  "name": "East Coast Monsoon",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6267,
+  "start": "2022-11-09",
+  "iso3": [
+   "PAN"
+  ],
+  "name": "Panama flood, November 2022",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6274,
+  "start": "2022-11-18",
+  "iso3": [
+   "MYS"
+  ],
+  "name": "Malaysia Floods 2022 (East Coast Monsoon)",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6281,
+  "start": "2022-11-26",
+  "iso3": [
+   "TTO"
+  ],
+  "name": "Trinidad and Tobago: Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6291,
+  "start": "2022-12-10",
+  "iso3": [
+   "BIH"
+  ],
+  "name": "Bosnia and Herzegovina flood, December 2022",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6295,
+  "start": "2022-12-10",
+  "iso3": [
+   "ZAF"
+  ],
+  "name": "Flash Floods in Gauteng and North West Province",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6293,
+  "start": "2022-12-12",
+  "iso3": [
+   "COG"
+  ],
+  "name": "Congo flood, December 2022",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7193,
+  "start": "2022-12-12",
+  "iso3": [
+   "TUR"
+  ],
+  "name": "in Antalya",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6298,
+  "start": "2022-12-13",
+  "iso3": [
+   "COD"
+  ],
+  "name": "Floods in the city of Kinshasa",
+  "merged_as": null,
+  "duplicate_of": "2022 Kinshasa floods"
+ },
+ {
+  "ifrc_id": 6309,
+  "start": "2022-12-25",
+  "iso3": [
+   "MYS"
+  ],
+  "name": "monsoon flood",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6334,
+  "start": "2023-01-19",
+  "iso3": [
+   "SRB"
+  ],
+  "name": "Serbia January Floods 2023",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6362,
+  "start": "2023-01-22",
+  "iso3": [
+   "ZMB"
+  ],
+  "name": "Zambia flood, January 2023",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6378,
+  "start": "2023-02-02",
+  "iso3": [
+   "ECU"
+  ],
+  "name": "Winter Season 2023",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6357,
+  "start": "2023-02-12",
+  "iso3": [
+   "MOZ"
+  ],
+  "name": "Tropical Cyclone Freddy Response",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6369,
+  "start": "2023-03-01",
+  "iso3": [
+   "AUS"
+  ],
+  "name": "Northern Territory",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6576,
+  "start": "2023-03-08",
+  "iso3": [
+   "SVN"
+  ],
+  "name": "Slovenia: Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6435,
+  "start": "2023-03-15",
+  "iso3": [
+   "YEM"
+  ],
+  "name": "Heavy rains and floods in Yemen",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6448,
+  "start": "2023-03-15",
+  "iso3": [
+   "YEM"
+  ],
+  "name": "Heavy rains and floods in Yemen-Update #1",
+  "merged_as": null,
+  "duplicate_of": "another IFRC record, same country and date"
+ },
+ {
+  "ifrc_id": 6385,
+  "start": "2023-03-18",
+  "iso3": [
+   "CMR"
+  ],
+  "name": "FAKO floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6391,
+  "start": "2023-03-18",
+  "iso3": [
+   "ECU"
+  ],
+  "name": "Flood Santo Domingo",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6384,
+  "start": "2023-03-18",
+  "iso3": [
+   "ECU"
+  ],
+  "name": "Floods Santo Domingo de los Ts\u00e1chilas",
+  "merged_as": null,
+  "duplicate_of": "another IFRC record, same country and date"
+ },
+ {
+  "ifrc_id": 6419,
+  "start": "2023-03-22",
+  "iso3": [
+   "KEN"
+  ],
+  "name": "Kenya flood, March 2023",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6394,
+  "start": "2023-03-24",
+  "iso3": [
+   "BOL"
+  ],
+  "name": "Pando Floods 2023",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6401,
+  "start": "2023-03-29",
+  "iso3": [
+   "BLR"
+  ],
+  "name": "Belarus floods response 2023",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6418,
+  "start": "2023-04-01",
+  "iso3": [
+   "TZA"
+  ],
+  "name": "Mtwara",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6410,
+  "start": "2023-04-12",
+  "iso3": [
+   "IRN"
+  ],
+  "name": "Farvardin Flash flood",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6409,
+  "start": "2023-04-13",
+  "iso3": [
+   "TZA"
+  ],
+  "name": "TANZANIA RUKWA FLOOD DISASTER",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6423,
+  "start": "2023-04-14",
+  "iso3": [
+   "BDI"
+  ],
+  "name": "Burundi: Flood Gatumba 2023",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6416,
+  "start": "2023-04-17",
+  "iso3": [
+   "TZA"
+  ],
+  "name": "KYELA FLOODS",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6424,
+  "start": "2023-04-24",
+  "iso3": [
+   "GTM"
+  ],
+  "name": "Floods in Chiquimula",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6440,
+  "start": "2023-05-05",
+  "iso3": [
+   "COD"
+  ],
+  "name": "Inondation Kalehe",
+  "merged_as": null,
+  "duplicate_of": "2023 African Great Lakes floods"
+ },
+ {
+  "ifrc_id": 6462,
+  "start": "2023-05-15",
+  "iso3": [
+   "GAB"
+  ],
+  "name": "Flooding and High Winds in Franceville",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6463,
+  "start": "2023-05-15",
+  "iso3": [
+   "BIH"
+  ],
+  "name": "Floods 15-15-2023",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6473,
+  "start": "2023-05-16",
+  "iso3": [
+   "ITA"
+  ],
+  "name": "Emilia Romagna Flood",
+  "merged_as": null,
+  "duplicate_of": "2023 Emilia-Romagna floods"
+ },
+ {
+  "ifrc_id": 6477,
+  "start": "2023-05-25",
+  "iso3": [
+   "ARG"
+  ],
+  "name": "Floods Quilmes 2023",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6481,
+  "start": "2023-05-30",
+  "iso3": [
+   "BIH"
+  ],
+  "name": "30-05-2023",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6488,
+  "start": "2023-06-04",
+  "iso3": [
+   "ECU"
+  ],
+  "name": "Emerald Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6770,
+  "start": "2023-06-11",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Amuru-kilak",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6506,
+  "start": "2023-06-12",
+  "iso3": [
+   "SRB"
+  ],
+  "name": "June floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6523,
+  "start": "2023-06-23",
+  "iso3": [
+   "NGA"
+  ],
+  "name": "Flash flooding due to adverse weather condition",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6531,
+  "start": "2023-06-23",
+  "iso3": [
+   "AZE"
+  ],
+  "name": "Flooding in Ganja",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6526,
+  "start": "2023-06-24",
+  "iso3": [
+   "ARG"
+  ],
+  "name": "Floods in Neuqu\u00e9n",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6538,
+  "start": "2023-06-25",
+  "iso3": [
+   "PAK"
+  ],
+  "name": "Monsoon Rain in Pakistan",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6559,
+  "start": "2023-06-25",
+  "iso3": [
+   "PAK"
+  ],
+  "name": "Monsoon Rains in Pakistan",
+  "merged_as": null,
+  "duplicate_of": "another IFRC record, same country and date"
+ },
+ {
+  "ifrc_id": 6536,
+  "start": "2023-07-05",
+  "iso3": [
+   "MNG"
+  ],
+  "name": "Urban floods",
+  "merged_as": null,
+  "duplicate_of": "2023 Ulaanbaatar floods"
+ },
+ {
+  "ifrc_id": 7192,
+  "start": "2023-07-07",
+  "iso3": [
+   "TUR"
+  ],
+  "name": "in Western Black Sea Flood",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6554,
+  "start": "2023-07-19",
+  "iso3": [
+   "CMR"
+  ],
+  "name": "FLOODS FAKO",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6568,
+  "start": "2023-07-29",
+  "iso3": [
+   "GTM"
+  ],
+  "name": "Llubias de Onda del Este Afectan a Guatemala",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6586,
+  "start": "2023-07-31",
+  "iso3": [
+   "MRT"
+  ],
+  "name": "Bogh\u00e9 Flood 2023",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6569,
+  "start": "2023-07-31",
+  "iso3": [
+   "MRT"
+  ],
+  "name": "Flood in Bogh\u00e9",
+  "merged_as": null,
+  "duplicate_of": "another IFRC record, same country and date"
+ },
+ {
+  "ifrc_id": 6653,
+  "start": "2023-08-01",
+  "iso3": [
+   "LBR"
+  ],
+  "name": "September 2023 Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6597,
+  "start": "2023-08-01",
+  "iso3": [
+   "SDN"
+  ],
+  "name": "Sudan Flash Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6574,
+  "start": "2023-08-02",
+  "iso3": [
+   "AZE"
+  ],
+  "name": "Flooding in Barda",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6589,
+  "start": "2023-08-02",
+  "iso3": [
+   "KGZ"
+  ],
+  "name": "Mudflows Kyrgyzstan Issyk-Kul province",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6592,
+  "start": "2023-08-02",
+  "iso3": [
+   "VNM"
+  ],
+  "name": "VNM: Flood - 2023-08 - flash flood and landslide",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6578,
+  "start": "2023-08-04",
+  "iso3": [
+   "LBR"
+  ],
+  "name": "Liberia Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6625,
+  "start": "2023-08-05",
+  "iso3": [
+   "GHA"
+  ],
+  "name": "2023 Imminent floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6585,
+  "start": "2023-08-06",
+  "iso3": [
+   "GIN"
+  ],
+  "name": "Coyah Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6593,
+  "start": "2023-08-07",
+  "iso3": [
+   "NOR"
+  ],
+  "name": "Extreme weather, flooding and land slides in Southern Norway",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6594,
+  "start": "2023-08-07",
+  "iso3": [
+   "BGD"
+  ],
+  "name": "Flash Flood and Landslide' in Chattogram Region",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6581,
+  "start": "2023-08-07",
+  "iso3": [
+   "MNG"
+  ],
+  "name": "Mongolia floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6612,
+  "start": "2023-08-12",
+  "iso3": [
+   "KAZ"
+  ],
+  "name": "Zhetisu Region",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6624,
+  "start": "2023-08-17",
+  "iso3": [
+   "NER"
+  ],
+  "name": "Imminent floods 2023",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6607,
+  "start": "2023-08-20",
+  "iso3": [
+   "PAK"
+  ],
+  "name": "Monsoon Rains in Pakistan",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6614,
+  "start": "2023-08-22",
+  "iso3": [
+   "PAN"
+  ],
+  "name": "Panama Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6632,
+  "start": "2023-08-27",
+  "iso3": [
+   "TJK"
+  ],
+  "name": "Floods/Mudflows/Landslides/Rockfalls, Tajikistan:",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6636,
+  "start": "2023-09-01",
+  "iso3": [
+   "LBR"
+  ],
+  "name": "Liberia: Robertsport Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6649,
+  "start": "2023-09-04",
+  "iso3": [
+   "BRA"
+  ],
+  "name": "SOS Vale do Taquari",
+  "merged_as": null,
+  "duplicate_of": "2023 Rio Grande do Sul floods"
+ },
+ {
+  "ifrc_id": 6642,
+  "start": "2023-09-05",
+  "iso3": [
+   "BGR"
+  ],
+  "name": "Burgas",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6643,
+  "start": "2023-09-06",
+  "iso3": [
+   "GRC"
+  ],
+  "name": "VOLOS- KARDITSA- LARISSA FLOODS",
+  "merged_as": null,
+  "duplicate_of": "Storm Daniel - Thessaly floods"
+ },
+ {
+  "ifrc_id": 6692,
+  "start": "2023-09-17",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Bukedea-Korir",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6658,
+  "start": "2023-09-17",
+  "iso3": [
+   "AZE"
+  ],
+  "name": "Flooding in Zagatala",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6660,
+  "start": "2023-09-22",
+  "iso3": [
+   "GHA"
+  ],
+  "name": "Buipe Floods",
+  "merged_as": null,
+  "duplicate_of": "2023 Akosombo Dam spillage"
+ },
+ {
+  "ifrc_id": 6665,
+  "start": "2023-09-28",
+  "iso3": [
+   "MYS"
+  ],
+  "name": "#1",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6679,
+  "start": "2023-09-28",
+  "iso3": [
+   "LKA"
+  ],
+  "name": "Monsson Floods and Dengue out break",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6555,
+  "start": "2023-10-01",
+  "iso3": [
+   "TZA"
+  ],
+  "name": "EL NINO TANZANIA",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6697,
+  "start": "2023-10-10",
+  "iso3": [
+   "SOM"
+  ],
+  "name": "2023 Floods",
+  "merged_as": null,
+  "duplicate_of": "2023 Somalia El Nino floods"
+ },
+ {
+  "ifrc_id": 6685,
+  "start": "2023-10-10",
+  "iso3": [
+   "MMR"
+  ],
+  "name": "Bago Flood 2023",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6698,
+  "start": "2023-10-12",
+  "iso3": [
+   "ZAF"
+  ],
+  "name": "2023-10 Floods in Western Cape",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6693,
+  "start": "2023-10-16",
+  "iso3": [
+   "TZA"
+  ],
+  "name": "FLOOD AND STRONG WIND",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6751,
+  "start": "2023-10-23",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Pallisa-Chelekura Sub County",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6712,
+  "start": "2023-10-24",
+  "iso3": [
+   "URY"
+  ],
+  "name": "Inundaciones en el norte",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6746,
+  "start": "2023-10-26",
+  "iso3": [
+   "DJI"
+  ],
+  "name": "heavy rain and strong wind linked to the El Nino phenomenon 2023",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6742,
+  "start": "2023-11-01",
+  "iso3": [
+   "VEN"
+  ],
+  "name": "Flood Field Update 2023",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6767,
+  "start": "2023-11-02",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Adjumani-Arinyapi",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6758,
+  "start": "2023-11-02",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Wakiso - kakiri TC",
+  "merged_as": null,
+  "duplicate_of": "another IFRC record, same country and date"
+ },
+ {
+  "ifrc_id": 6756,
+  "start": "2023-11-04",
+  "iso3": [
+   "KEN"
+  ],
+  "name": "2023 Floods",
+  "merged_as": null,
+  "duplicate_of": "2023 Kenya floods"
+ },
+ {
+  "ifrc_id": 6764,
+  "start": "2023-11-04",
+  "iso3": [
+   "KEN"
+  ],
+  "name": "Floods EAP",
+  "merged_as": null,
+  "duplicate_of": "another IFRC record, same country and date"
+ },
+ {
+  "ifrc_id": 6766,
+  "start": "2023-11-04",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Kakumiro-Nkooko",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6737,
+  "start": "2023-11-05",
+  "iso3": [
+   "TZA"
+  ],
+  "name": "11-2023",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6739,
+  "start": "2023-11-05",
+  "iso3": [
+   "GTM"
+  ],
+  "name": "Floods associated with cold front",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6765,
+  "start": "2023-11-05",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Kayunga-Bbale",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6759,
+  "start": "2023-11-05",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Kayunga-Busaana",
+  "merged_as": null,
+  "duplicate_of": "another IFRC record, same country and date"
+ },
+ {
+  "ifrc_id": 6760,
+  "start": "2023-11-06",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Kayunga-Galilaya",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6761,
+  "start": "2023-11-06",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Kayunga-Galilaya",
+  "merged_as": null,
+  "duplicate_of": "another IFRC record, same country and date"
+ },
+ {
+  "ifrc_id": 6762,
+  "start": "2023-11-06",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Kayunga-Galilaya",
+  "merged_as": null,
+  "duplicate_of": "another IFRC record, same country and date"
+ },
+ {
+  "ifrc_id": 6741,
+  "start": "2023-11-06",
+  "iso3": [
+   "MYS"
+  ],
+  "name": "Monsoon 2023 # 1",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6738,
+  "start": "2023-11-06",
+  "iso3": [
+   "BLZ"
+  ],
+  "name": "extensive heavy rains",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6747,
+  "start": "2023-11-08",
+  "iso3": [
+   "MYS"
+  ],
+  "name": "East Coast Monsoon Flood 2023/24",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6776,
+  "start": "2023-11-14",
+  "iso3": [
+   "PHL"
+  ],
+  "name": "Flooding caused by Shearline and Low Pressure Area",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6772,
+  "start": "2023-11-17",
+  "iso3": [
+   "DOM"
+  ],
+  "name": "Dominican Republic: Floods 2023",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6773,
+  "start": "2023-11-20",
+  "iso3": [
+   "ETH"
+  ],
+  "name": "2023 Floods",
+  "merged_as": null,
+  "duplicate_of": "2023 Ethiopia floods"
+ },
+ {
+  "ifrc_id": 6781,
+  "start": "2023-11-28",
+  "iso3": [
+   "AGO"
+  ],
+  "name": "11-2023 Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6785,
+  "start": "2023-12-03",
+  "iso3": [
+   "COD"
+  ],
+  "name": "Floods in four provinces of the DRC: Nord-Ubangi, Sud-Ubangi, Haut-U\u00e9l\u00e9 and Tshopo",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6796,
+  "start": "2023-12-17",
+  "iso3": [
+   "LKA"
+  ],
+  "name": "North East Monsoon",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6862,
+  "start": "2023-12-18",
+  "iso3": [
+   "MOZ"
+  ],
+  "name": "Mozambique: Floods EAP",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6800,
+  "start": "2023-12-19",
+  "iso3": [
+   "TTO"
+  ],
+  "name": "Localized flooding and landslide",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6811,
+  "start": "2023-12-25",
+  "iso3": [
+   "AUS"
+  ],
+  "name": "South East Queensland",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6805,
+  "start": "2023-12-26",
+  "iso3": [
+   "COG"
+  ],
+  "name": "FLOOD IN CONGO BRAZZAVILLE",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6842,
+  "start": "2023-12-29",
+  "iso3": [
+   "COD"
+  ],
+  "name": "01-2024 Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6822,
+  "start": "2024-01-10",
+  "iso3": [
+   "LKA"
+  ],
+  "name": "North East Monsoon Rains 2024",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6852,
+  "start": "2024-01-16",
+  "iso3": [
+   "PHL"
+  ],
+  "name": "Effects of Shearline and Trough of LPA",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6846,
+  "start": "2024-01-25",
+  "iso3": [
+   "AUS"
+  ],
+  "name": "QLD Severe Weather Jan-Feb 2024",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6881,
+  "start": "2024-02-24",
+  "iso3": [
+   "BDI"
+  ],
+  "name": "BDI: Flood-02-2024",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6891,
+  "start": "2024-02-28",
+  "iso3": [
+   "BOL"
+  ],
+  "name": "Flood emergency - Bolivia 2024",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6897,
+  "start": "2024-02-29",
+  "iso3": [
+   "DZA"
+  ],
+  "name": "Jijel Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6896,
+  "start": "2024-03-03",
+  "iso3": [
+   "ARG"
+  ],
+  "name": "Flash Floods - Currents",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6900,
+  "start": "2024-03-03",
+  "iso3": [
+   "ARG"
+  ],
+  "name": "Inundaciones en Corrientes",
+  "merged_as": null,
+  "duplicate_of": "another IFRC record, same country and date"
+ },
+ {
+  "ifrc_id": 6814,
+  "start": "2024-03-07",
+  "iso3": [
+   "IDN"
+  ],
+  "name": "Floods in South Sumatera Province",
+  "merged_as": null,
+  "duplicate_of": "2024 Papua (Indonesia) floods"
+ },
+ {
+  "ifrc_id": 6904,
+  "start": "2024-03-08",
+  "iso3": [
+   "IDN"
+  ],
+  "name": "Floodings across West Sumatera #1",
+  "merged_as": null,
+  "duplicate_of": "2024 Papua (Indonesia) floods"
+ },
+ {
+  "ifrc_id": 6906,
+  "start": "2024-03-13",
+  "iso3": [
+   "MOZ"
+  ],
+  "name": "TS Filipo Flooding",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6912,
+  "start": "2024-03-15",
+  "iso3": [
+   "ARG"
+  ],
+  "name": "Flood Gualeguay - Entre R\u00edos",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6908,
+  "start": "2024-03-15",
+  "iso3": [
+   "IDN"
+  ],
+  "name": "Floodings in East Java Province #1",
+  "merged_as": null,
+  "duplicate_of": "2024 Papua (Indonesia) floods"
+ },
+ {
+  "ifrc_id": 6914,
+  "start": "2024-03-19",
+  "iso3": [
+   "ARG"
+  ],
+  "name": "Floods La Plata",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6920,
+  "start": "2024-03-21",
+  "iso3": [
+   "URY"
+  ],
+  "name": "Uruguay flood, March 2024",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6922,
+  "start": "2024-03-24",
+  "iso3": [
+   "MOZ"
+  ],
+  "name": "Maputo Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6931,
+  "start": "2024-03-27",
+  "iso3": [
+   "KAZ"
+  ],
+  "name": "Floods in several regions",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6937,
+  "start": "2024-04-07",
+  "iso3": [
+   "RUS"
+  ],
+  "name": "Flooding in the Orenburg region",
+  "merged_as": null,
+  "duplicate_of": "2024 Central Asian floods"
+ },
+ {
+  "ifrc_id": 6940,
+  "start": "2024-04-11",
+  "iso3": [
+   "AFG"
+  ],
+  "name": "Afghanistan Flash Floods \u2013 April 2024",
+  "merged_as": null,
+  "duplicate_of": "2024 Afghanistan-Pakistan floods"
+ },
+ {
+  "ifrc_id": 6983,
+  "start": "2024-04-16",
+  "iso3": [
+   "COD"
+  ],
+  "name": "Floods in South Kivu and Tanganyika provinces",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6944,
+  "start": "2024-04-17",
+  "iso3": [
+   "ZAF"
+  ],
+  "name": "South Africa flood, April 2024",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6950,
+  "start": "2024-04-17",
+  "iso3": [
+   "YEM"
+  ],
+  "name": "Yemen Floods",
+  "merged_as": null,
+  "duplicate_of": "2024 Persian Gulf floods"
+ },
+ {
+  "ifrc_id": 6955,
+  "start": "2024-04-20",
+  "iso3": [
+   "KGZ"
+  ],
+  "name": "Floods Kyrgyzstan",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6963,
+  "start": "2024-04-24",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "kasese-Busongora-Kilembe",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6992,
+  "start": "2024-04-28",
+  "iso3": [
+   "DOM"
+  ],
+  "name": "Inundaciones Rep Dom Incidencia de la Depresi\u00f3n Tropical",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6987,
+  "start": "2024-04-29",
+  "iso3": [
+   "BRA"
+  ],
+  "name": "Brazil Floods - Floods in Rio Grande Sul",
+  "merged_as": null,
+  "duplicate_of": "2024 Rio Grande do Sul floods"
+ },
+ {
+  "ifrc_id": 6994,
+  "start": "2024-05-07",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Uganda May 2024 Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 6993,
+  "start": "2024-05-07",
+  "iso3": [
+   "URY"
+  ],
+  "name": "Uruguay flood, May 2024",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7003,
+  "start": "2024-05-17",
+  "iso3": [
+   "AFG"
+  ],
+  "name": "Afghanistan: Flash Flood",
+  "merged_as": null,
+  "duplicate_of": "2024 Afghanistan-Pakistan floods"
+ },
+ {
+  "ifrc_id": 7019,
+  "start": "2024-05-22",
+  "iso3": [
+   "TGO"
+  ],
+  "name": "Flood Grand Lom\u00e9",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7016,
+  "start": "2024-05-26",
+  "iso3": [
+   "ARM"
+  ],
+  "name": "Armenia: Lori's Flash Floods",
+  "merged_as": null,
+  "duplicate_of": "2024 Armenia-Georgia floods"
+ },
+ {
+  "ifrc_id": 7017,
+  "start": "2024-05-26",
+  "iso3": [
+   "GEO"
+  ],
+  "name": "Heavy Rains and Floods in Georgia",
+  "merged_as": null,
+  "duplicate_of": "2024 Armenia-Georgia floods"
+ },
+ {
+  "ifrc_id": 7020,
+  "start": "2024-06-02",
+  "iso3": [
+   "ZAF"
+  ],
+  "name": "Floods in Eastern Cape - Nelson Mandela Bay, Buffalo City and Sara Baartman",
+  "merged_as": null,
+  "duplicate_of": "June 2024 South African storm complex"
+ },
+ {
+  "ifrc_id": 7606,
+  "start": "2024-06-10",
+  "iso3": [
+   "NPL"
+  ],
+  "name": "Nepal: Floods EAP, 2024",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7027,
+  "start": "2024-06-11",
+  "iso3": [
+   "CHL"
+  ],
+  "name": "Hydrometeorological Event",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7036,
+  "start": "2024-06-12",
+  "iso3": [
+   "LBR"
+  ],
+  "name": "Monrovia Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7028,
+  "start": "2024-06-12",
+  "iso3": [
+   "BIH"
+  ],
+  "name": "Storm and Flood",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7040,
+  "start": "2024-06-14",
+  "iso3": [
+   "CIV"
+  ],
+  "name": "torrential rains in Abidjan & suburbs",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7031,
+  "start": "2024-06-16",
+  "iso3": [
+   "GTM"
+  ],
+  "name": "Floods and Other Effects Associated with Low Pressure System in Guatemala 16/06/2024",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7033,
+  "start": "2024-06-17",
+  "iso3": [
+   "KGZ"
+  ],
+  "name": "Floods in Jalal Abad region",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7032,
+  "start": "2024-06-17",
+  "iso3": [
+   "MNG"
+  ],
+  "name": "Zavkhan province flood",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7037,
+  "start": "2024-06-18",
+  "iso3": [
+   "MNG"
+  ],
+  "name": "Flood in Ulaanbaatar No.1",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7101,
+  "start": "2024-07-01",
+  "iso3": [
+   "BDI"
+  ],
+  "name": "2024 Floods Simplified Early Action Protocol",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7053,
+  "start": "2024-07-01",
+  "iso3": [
+   "TJK"
+  ],
+  "name": "TJK: Flood-Mudflows",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7060,
+  "start": "2024-07-03",
+  "iso3": [
+   "CRI"
+  ],
+  "name": "Hurricane Beryl",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7061,
+  "start": "2024-07-03",
+  "iso3": [
+   "NGA"
+  ],
+  "name": "Nigeria flood, July 2024",
+  "merged_as": null,
+  "duplicate_of": "2024 Nigeria floods"
+ },
+ {
+  "ifrc_id": 7062,
+  "start": "2024-07-05",
+  "iso3": [
+   "NGA"
+  ],
+  "name": "FLOOD DISASTER IN THE MAKURDI LGA OF BENUE STATE, NIGERIA",
+  "merged_as": null,
+  "duplicate_of": "2024 Nigeria floods"
+ },
+ {
+  "ifrc_id": 7605,
+  "start": "2024-07-09",
+  "iso3": [
+   "BGD"
+  ],
+  "name": "Bangladesh: Floods EAP, 2024",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7071,
+  "start": "2024-07-15",
+  "iso3": [
+   "AFG"
+  ],
+  "name": "Nangarhar Flash Floods - July 2024",
+  "merged_as": null,
+  "duplicate_of": "2024 Afghanistan-Pakistan floods"
+ },
+ {
+  "ifrc_id": 7079,
+  "start": "2024-07-16",
+  "iso3": [
+   "GNB"
+  ],
+  "name": "Guinea Bissau Flood",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7084,
+  "start": "2024-07-22",
+  "iso3": [
+   "MLI"
+  ],
+  "name": "Flood Bla 2024",
+  "merged_as": null,
+  "duplicate_of": "2024 West African floods"
+ },
+ {
+  "ifrc_id": 7140,
+  "start": "2024-07-24",
+  "iso3": [
+   "TCD"
+  ],
+  "name": "Chad flood, July 2024",
+  "merged_as": null,
+  "duplicate_of": "2024 West African floods"
+ },
+ {
+  "ifrc_id": 7082,
+  "start": "2024-07-24",
+  "iso3": [
+   "SSD"
+  ],
+  "name": "Sudan : Floods & Cholera",
+  "merged_as": null,
+  "duplicate_of": "2024 South Sudan floods"
+ },
+ {
+  "ifrc_id": 7091,
+  "start": "2024-07-28",
+  "iso3": [
+   "CMR"
+  ],
+  "name": "flood Diamare_Maroua 1st",
+  "merged_as": null,
+  "duplicate_of": "2024 West African floods"
+ },
+ {
+  "ifrc_id": 7107,
+  "start": "2024-08-04",
+  "iso3": [
+   "CMR"
+  ],
+  "name": "Flood Yagoua_mayo danay",
+  "merged_as": null,
+  "duplicate_of": "2024 West African floods"
+ },
+ {
+  "ifrc_id": 7110,
+  "start": "2024-08-08",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Uganda Floods Western Region - Ntoroko District August 2024",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7128,
+  "start": "2024-08-11",
+  "iso3": [
+   "CMR"
+  ],
+  "name": "inondation Logone et Chari",
+  "merged_as": null,
+  "duplicate_of": "2024 West African floods"
+ },
+ {
+  "ifrc_id": 7126,
+  "start": "2024-08-15",
+  "iso3": [
+   "CMR"
+  ],
+  "name": "Mayo Danay Flood",
+  "merged_as": null,
+  "duplicate_of": "2024 West African floods"
+ },
+ {
+  "ifrc_id": 7087,
+  "start": "2024-08-20",
+  "iso3": [
+   "MLI"
+  ],
+  "name": "Flood August 2024",
+  "merged_as": null,
+  "duplicate_of": "2024 West African floods"
+ },
+ {
+  "ifrc_id": 7120,
+  "start": "2024-08-21",
+  "iso3": [
+   "ETH"
+  ],
+  "name": "Flood AA",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7134,
+  "start": "2024-08-27",
+  "iso3": [
+   "DZA"
+  ],
+  "name": "Tebessa - Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7131,
+  "start": "2024-08-31",
+  "iso3": [
+   "PAK"
+  ],
+  "name": "Pakistan: Monsoon Rain/Floods - August 2024",
+  "merged_as": null,
+  "duplicate_of": "2024 Pakistan floods"
+ },
+ {
+  "ifrc_id": 7138,
+  "start": "2024-09-06",
+  "iso3": [
+   "DZA"
+  ],
+  "name": "South Algeria Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7137,
+  "start": "2024-09-07",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Uganda Floods (SOND) Western Region - Kasese District September 2024",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7145,
+  "start": "2024-09-08",
+  "iso3": [
+   "MMR"
+  ],
+  "name": "Myanmar: Typhoon YAGI - September 2024",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7146,
+  "start": "2024-09-13",
+  "iso3": [
+   "POL"
+  ],
+  "name": "Flood in Poland 2024",
+  "merged_as": null,
+  "duplicate_of": "2024 Central European floods (Storm Boris)"
+ },
+ {
+  "ifrc_id": 7147,
+  "start": "2024-09-13",
+  "iso3": [
+   "DEU"
+  ],
+  "name": "Heavy Rain and Flooding",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7157,
+  "start": "2024-09-14",
+  "iso3": [
+   "ROU"
+  ],
+  "name": "Cyclone Boris",
+  "merged_as": null,
+  "duplicate_of": "2024 Central European floods (Storm Boris)"
+ },
+ {
+  "ifrc_id": 7154,
+  "start": "2024-09-14",
+  "iso3": [
+   "SVK"
+  ],
+  "name": "Storm Boris",
+  "merged_as": null,
+  "duplicate_of": "2024 Central European floods (Storm Boris)"
+ },
+ {
+  "ifrc_id": 7144,
+  "start": "2024-09-16",
+  "iso3": [
+   "TCD"
+  ],
+  "name": "Chad - Floods 2024",
+  "merged_as": null,
+  "duplicate_of": "2024 West African floods"
+ },
+ {
+  "ifrc_id": 7153,
+  "start": "2024-09-16",
+  "iso3": [
+   "SEN"
+  ],
+  "name": "Senegal: Flooding",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7156,
+  "start": "2024-09-16",
+  "iso3": [
+   "SLE"
+  ],
+  "name": "Sierra Leone flood, September 2024",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7155,
+  "start": "2024-09-17",
+  "iso3": [
+   "MYS"
+  ],
+  "name": "West Coast",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7163,
+  "start": "2024-09-27",
+  "iso3": [
+   "NPL"
+  ],
+  "name": "Nepal - Flood and Landslide 2024",
+  "merged_as": null,
+  "duplicate_of": "2024 Nepal floods"
+ },
+ {
+  "ifrc_id": 7164,
+  "start": "2024-09-29",
+  "iso3": [
+   "PAN"
+  ],
+  "name": "Panama Flood",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7169,
+  "start": "2024-10-04",
+  "iso3": [
+   "NGA"
+  ],
+  "name": "Nigeria flood, October 2024",
+  "merged_as": null,
+  "duplicate_of": "2024 Nigeria floods"
+ },
+ {
+  "ifrc_id": 7177,
+  "start": "2024-10-10",
+  "iso3": [
+   "BFA"
+  ],
+  "name": "BFA Floods 2024",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7182,
+  "start": "2024-10-12",
+  "iso3": [
+   "AZE"
+  ],
+  "name": "Hajigabul",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7178,
+  "start": "2024-10-13",
+  "iso3": [
+   "BEN"
+  ],
+  "name": "Benin flood, October 2024",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7186,
+  "start": "2024-10-19",
+  "iso3": [
+   "BLZ"
+  ],
+  "name": "Belize potential Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7200,
+  "start": "2024-10-29",
+  "iso3": [
+   "ESP"
+  ],
+  "name": "Inundaciones DANA",
+  "merged_as": null,
+  "duplicate_of": "2024 Spanish floods (Valencia DANA)"
+ },
+ {
+  "ifrc_id": 7201,
+  "start": "2024-11-01",
+  "iso3": [
+   "PAN"
+  ],
+  "name": "Panama Flood",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7208,
+  "start": "2024-11-03",
+  "iso3": [
+   "CRI"
+  ],
+  "name": "Heavy rains - Costa Rica",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7241,
+  "start": "2024-11-09",
+  "iso3": [
+   "GRD"
+  ],
+  "name": "Flash Flooding",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7236,
+  "start": "2024-11-10",
+  "iso3": [
+   "COL"
+  ],
+  "name": "Floods in Choco, La Guajira, Santander, Cundinamarca, Antioquia",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7235,
+  "start": "2024-11-15",
+  "iso3": [
+   "GTM"
+  ],
+  "name": "Tormenta Tropical Sara",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7257,
+  "start": "2024-11-23",
+  "iso3": [
+   "GBR"
+  ],
+  "name": "Storm Bert",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7245,
+  "start": "2024-11-24",
+  "iso3": [
+   "TZA"
+  ],
+  "name": "TANZANIA TARIME FLOODS",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7249,
+  "start": "2024-11-27",
+  "iso3": [
+   "MYS"
+  ],
+  "name": "Malaysia: East Coast Monsoon Flood - 2024",
+  "merged_as": null,
+  "duplicate_of": "2024-2025 SE and South Asia floods"
+ },
+ {
+  "ifrc_id": 7253,
+  "start": "2024-12-03",
+  "iso3": [
+   "HTI"
+  ],
+  "name": "Inondations Grand-Anse decembre 2024",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7259,
+  "start": "2024-12-10",
+  "iso3": [
+   "GAB"
+  ],
+  "name": "Gabon - Floods 2024",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7271,
+  "start": "2024-12-23",
+  "iso3": [
+   "HTI"
+  ],
+  "name": "Inondations Nord-Ouest",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7289,
+  "start": "2025-01-20",
+  "iso3": [
+   "LKA"
+  ],
+  "name": "North West Monsson",
+  "merged_as": null,
+  "duplicate_of": "2024-2025 SE and South Asia floods"
+ },
+ {
+  "ifrc_id": 7372,
+  "start": "2025-01-29",
+  "iso3": [
+   "MYS"
+  ],
+  "name": "East Malaysia Monsoon Flood",
+  "merged_as": null,
+  "duplicate_of": "2024-2025 SE and South Asia floods"
+ },
+ {
+  "ifrc_id": 7419,
+  "start": "2025-01-31",
+  "iso3": [
+   "AUS"
+  ],
+  "name": "North Queensland Weather Event",
+  "merged_as": null,
+  "duplicate_of": "2025 Queensland floods"
+ },
+ {
+  "ifrc_id": 7395,
+  "start": "2025-02-05",
+  "iso3": [
+   "AZE"
+  ],
+  "name": "Lenkaran",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7401,
+  "start": "2025-02-06",
+  "iso3": [
+   "TZA"
+  ],
+  "name": "Mtwara Floods In Tanzania",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7543,
+  "start": "2025-02-06",
+  "iso3": [
+   "VNM"
+  ],
+  "name": "Viet Nam: Flood, 2025",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7431,
+  "start": "2025-02-14",
+  "iso3": [
+   "ECU"
+  ],
+  "name": "2025 Floods and environmental pollution",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7602,
+  "start": "2025-02-17",
+  "iso3": [
+   "IDN"
+  ],
+  "name": "Indonesia: Flood EAP, 2025",
+  "merged_as": null,
+  "duplicate_of": "2024-2025 SE and South Asia floods"
+ },
+ {
+  "ifrc_id": 7601,
+  "start": "2025-02-18",
+  "iso3": [
+   "TLS"
+  ],
+  "name": "Timor Leste: Flood sEAP, 2025",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7457,
+  "start": "2025-02-19",
+  "iso3": [
+   "BWA"
+  ],
+  "name": "02-2025 Floods",
+  "merged_as": null,
+  "duplicate_of": "2025 Botswana floods"
+ },
+ {
+  "ifrc_id": 7434,
+  "start": "2025-03-03",
+  "iso3": [
+   "IDN"
+  ],
+  "name": "Floodings in Jambi, Jakarta, Banten and West Java - Update #1",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7436,
+  "start": "2025-03-07",
+  "iso3": [
+   "ARG"
+  ],
+  "name": "Bahia Blanca",
+  "merged_as": null,
+  "duplicate_of": "2025 Bahia Blanca floods"
+ },
+ {
+  "ifrc_id": 7443,
+  "start": "2025-03-07",
+  "iso3": [
+   "COD"
+  ],
+  "name": "Floods in Maniema in Kailo territory",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7444,
+  "start": "2025-03-10",
+  "iso3": [
+   "MYS"
+  ],
+  "name": "Malaysia Flood March 2025",
+  "merged_as": null,
+  "duplicate_of": "2024-2025 SE and South Asia floods"
+ },
+ {
+  "ifrc_id": 7483,
+  "start": "2025-03-19",
+  "iso3": [
+   "KEN"
+  ],
+  "name": "Kenya floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7461,
+  "start": "2025-03-21",
+  "iso3": [
+   "TZA"
+  ],
+  "name": "High rainfall and strong wind",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7472,
+  "start": "2025-04-06",
+  "iso3": [
+   "COD"
+  ],
+  "name": "Floods in Tanganyika Province",
+  "merged_as": null,
+  "duplicate_of": "2025 DR Congo floods"
+ },
+ {
+  "ifrc_id": 7475,
+  "start": "2025-04-11",
+  "iso3": [
+   "COD"
+  ],
+  "name": "Floods in the city of Kinshasa",
+  "merged_as": null,
+  "duplicate_of": "2025 DR Congo floods"
+ },
+ {
+  "ifrc_id": 7478,
+  "start": "2025-04-12",
+  "iso3": [
+   "DOM"
+  ],
+  "name": "Flash Flooding by Trough",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7509,
+  "start": "2025-04-23",
+  "iso3": [
+   "IDN"
+  ],
+  "name": "Floods in the Papua Pegunungan Regency",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7492,
+  "start": "2025-04-28",
+  "iso3": [
+   "DOM"
+  ],
+  "name": "Floods, landslides in urban and rural areas",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7508,
+  "start": "2025-04-30",
+  "iso3": [
+   "ZAF"
+  ],
+  "name": "South Africa floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7493,
+  "start": "2025-05-09",
+  "iso3": [
+   "COD"
+  ],
+  "name": "Floods in Kasaba village, Territory of FIzi in the Province of South Kivu",
+  "merged_as": null,
+  "duplicate_of": "May 2025 DR Congo floods"
+ },
+ {
+  "ifrc_id": 7500,
+  "start": "2025-05-14",
+  "iso3": [
+   "DZA"
+  ],
+  "name": "Algeria",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7496,
+  "start": "2025-05-14",
+  "iso3": [
+   "TZA"
+  ],
+  "name": "KYELA FLOODS IN MBEYA REGION TANZANIA",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7501,
+  "start": "2025-05-15",
+  "iso3": [
+   "DOM"
+  ],
+  "name": "Flooding and Landslides in Rural and Urban Areas",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7503,
+  "start": "2025-05-17",
+  "iso3": [
+   "ARG"
+  ],
+  "name": "Severe flooding in the Metropolitan Area of Buenos Aires (AMBA)",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7511,
+  "start": "2025-05-19",
+  "iso3": [
+   "AUS"
+  ],
+  "name": "Severe Weather New South Wales",
+  "merged_as": null,
+  "duplicate_of": "2025 New South Wales floods"
+ },
+ {
+  "ifrc_id": 7521,
+  "start": "2025-05-28",
+  "iso3": [
+   "IDN"
+  ],
+  "name": "Floods in East Kalimantan Province",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7517,
+  "start": "2025-05-29",
+  "iso3": [
+   "NGA"
+  ],
+  "name": "Nigeria - Flood",
+  "merged_as": null,
+  "duplicate_of": "2025 Mokwa flood"
+ },
+ {
+  "ifrc_id": 7518,
+  "start": "2025-05-30",
+  "iso3": [
+   "LKA"
+  ],
+  "name": "South West Monsson Activation",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7528,
+  "start": "2025-06-07",
+  "iso3": [
+   "VNM"
+  ],
+  "name": "Viet Nam flood",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7534,
+  "start": "2025-06-14",
+  "iso3": [
+   "COD"
+  ],
+  "name": "Floods in the city of Kinshasa",
+  "merged_as": null,
+  "duplicate_of": "June 2025 DR Congo floods"
+ },
+ {
+  "ifrc_id": 7551,
+  "start": "2025-06-18",
+  "iso3": [
+   "HND"
+  ],
+  "name": "Ocotepeque HN",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7548,
+  "start": "2025-06-22",
+  "iso3": [
+   "IDN"
+  ],
+  "name": "Floods in North Halmahera district",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7556,
+  "start": "2025-07-02",
+  "iso3": [
+   "LAO"
+  ],
+  "name": "Flash Floods, 2025",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7555,
+  "start": "2025-07-03",
+  "iso3": [
+   "COL"
+  ],
+  "name": "Rainy Season 2025",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7566,
+  "start": "2025-07-16",
+  "iso3": [
+   "THA"
+  ],
+  "name": "Heavy rainfall and flash floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7580,
+  "start": "2025-07-27",
+  "iso3": [
+   "NGA"
+  ],
+  "name": "Nigeria - Flood",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7596,
+  "start": "2025-08-02",
+  "iso3": [
+   "GNQ"
+  ],
+  "name": "Inondations Guinee Equatoriale",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7621,
+  "start": "2025-08-11",
+  "iso3": [
+   "CPV"
+  ],
+  "name": "Cape Verde - Floods 2025",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7626,
+  "start": "2025-08-18",
+  "iso3": [
+   "MRT"
+  ],
+  "name": "Mauritania: Floods / River Flood 2025",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7624,
+  "start": "2025-08-24",
+  "iso3": [
+   "THA"
+  ],
+  "name": "Flood impact from Tropical storm Kajiki",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7622,
+  "start": "2025-08-26",
+  "iso3": [
+   "LAO"
+  ],
+  "name": "Flood impact by Tropical Storm Kajiki",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7633,
+  "start": "2025-08-29",
+  "iso3": [
+   "GMB"
+  ],
+  "name": "The Gambia 2025 Flash Flood",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7629,
+  "start": "2025-09-01",
+  "iso3": [
+   "SLE"
+  ],
+  "name": "2025 Multiple Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7634,
+  "start": "2025-09-10",
+  "iso3": [
+   "IDN"
+  ],
+  "name": "Bali Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7635,
+  "start": "2025-09-11",
+  "iso3": [
+   "MYS"
+  ],
+  "name": "Malaysia flood, September 2025",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7640,
+  "start": "2025-09-23",
+  "iso3": [
+   "THA"
+  ],
+  "name": "Impact of Rakasa monsoon",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7647,
+  "start": "2025-09-27",
+  "iso3": [
+   "THA"
+  ],
+  "name": "Impact of the storm BUALOI",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7655,
+  "start": "2025-09-28",
+  "iso3": [
+   "KHM"
+  ],
+  "name": "Cambodia flood, September 2025",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7652,
+  "start": "2025-09-28",
+  "iso3": [
+   "LAO"
+  ],
+  "name": "Impact of BUALOI tropical storm",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7650,
+  "start": "2025-09-30",
+  "iso3": [
+   "PAK"
+  ],
+  "name": "Pakistan: Riverine Floods EAP, 2025",
+  "merged_as": null,
+  "duplicate_of": "2025 India-Pakistan floods"
+ },
+ {
+  "ifrc_id": 7659,
+  "start": "2025-10-03",
+  "iso3": [
+   "EGY"
+  ],
+  "name": "Egypt: Nile River Flood",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7666,
+  "start": "2025-10-07",
+  "iso3": [
+   "CAF"
+  ],
+  "name": "Floods in the localities of Sibut and Carnot",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7665,
+  "start": "2025-10-07",
+  "iso3": [
+   "VNM"
+  ],
+  "name": "Typhoon Matmo circulation",
+  "merged_as": null,
+  "duplicate_of": "2025 Northern Vietnam floods"
+ },
+ {
+  "ifrc_id": 7689,
+  "start": "2025-10-25",
+  "iso3": [
+   "CRI"
+  ],
+  "name": "Indirect effects of Hurricane Melissa",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7683,
+  "start": "2025-10-25",
+  "iso3": [
+   "PAN"
+  ],
+  "name": "Melissa",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7686,
+  "start": "2025-10-28",
+  "iso3": [
+   "VNM"
+  ],
+  "name": "Heavy rain",
+  "merged_as": null,
+  "duplicate_of": "2025 Central Vietnam floods"
+ },
+ {
+  "ifrc_id": 7698,
+  "start": "2025-11-01",
+  "iso3": [
+   "THA"
+  ],
+  "name": "Flooding from tropical rainfall and river overflow",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7700,
+  "start": "2025-11-12",
+  "iso3": [
+   "COD"
+  ],
+  "name": "Floods in the city of Kinshasa in the Democratic Republic of Congo",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7707,
+  "start": "2025-11-16",
+  "iso3": [
+   "VNM"
+  ],
+  "name": "Viet Nam - Flood, 2025",
+  "merged_as": null,
+  "duplicate_of": "2025 Central Vietnam floods"
+ },
+ {
+  "ifrc_id": 7717,
+  "start": "2025-11-17",
+  "iso3": [
+   "BOL"
+  ],
+  "name": "Floods in Samaipata",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7705,
+  "start": "2025-11-19",
+  "iso3": [
+   "COG"
+  ],
+  "name": "FLOOD, due to torrential rains and overflowing rivers",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7709,
+  "start": "2025-11-23",
+  "iso3": [
+   "MYS"
+  ],
+  "name": "Malaysia - Northeast Coast Flood, 2025",
+  "merged_as": null,
+  "duplicate_of": "2025 Southeast Asia floods (Cyclone Senyar)"
+ },
+ {
+  "ifrc_id": 7714,
+  "start": "2025-11-25",
+  "iso3": [
+   "IDN"
+  ],
+  "name": "Indonesia: Flood, 2025",
+  "merged_as": null,
+  "duplicate_of": "2025-26 Nusa Tenggara floods"
+ },
+ {
+  "ifrc_id": 7713,
+  "start": "2025-11-25",
+  "iso3": [
+   "LKA"
+  ],
+  "name": "Sri Lanka - Tropical Cyclone Ditwah, 2025",
+  "merged_as": null,
+  "duplicate_of": "Cyclone Ditwah"
+ },
+ {
+  "ifrc_id": 7728,
+  "start": "2025-12-10",
+  "iso3": [
+   "COD"
+  ],
+  "name": "Floods in the town of Boma, Kongo Central Province in the DRC",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7725,
+  "start": "2025-12-10",
+  "iso3": [
+   "IRQ"
+  ],
+  "name": "UPDATE FLASH FLOOD",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7731,
+  "start": "2025-12-13",
+  "iso3": [
+   "BOL"
+  ],
+  "name": "Floods in Santa Cruz Bolivia",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7742,
+  "start": "2025-12-24",
+  "iso3": [
+   "MWI"
+  ],
+  "name": "Malawi Floods",
+  "merged_as": null,
+  "duplicate_of": "2026 Malawi floods"
+ },
+ {
+  "ifrc_id": 7745,
+  "start": "2025-12-28",
+  "iso3": [
+   "TZA"
+  ],
+  "name": "Flood in Kilosa Morogoro region",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7744,
+  "start": "2025-12-30",
+  "iso3": [
+   "ZMB"
+  ],
+  "name": "Floods displace over 377 families in Lunda and Lumezi Districts of Eastern province in Zambia",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7748,
+  "start": "2026-01-02",
+  "iso3": [
+   "AFG"
+  ],
+  "name": "AFghanistan: Flash Floods 2026",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7753,
+  "start": "2026-01-05",
+  "iso3": [
+   "ALB"
+  ],
+  "name": "High intensity rains are causing flooding and road blockages",
+  "merged_as": null,
+  "duplicate_of": "2026 Albanian floods"
+ },
+ {
+  "ifrc_id": 7750,
+  "start": "2026-01-06",
+  "iso3": [
+   "BIH"
+  ],
+  "name": "Floods and snowfall",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7759,
+  "start": "2026-01-07",
+  "iso3": [
+   "MOZ"
+  ],
+  "name": "Mozambique : Floods - 01-2026",
+  "merged_as": null,
+  "duplicate_of": "2025-26 Mozambique floods"
+ },
+ {
+  "ifrc_id": 7757,
+  "start": "2026-01-09",
+  "iso3": [
+   "MYS"
+  ],
+  "name": "East Malysia Monsoon Flood",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7769,
+  "start": "2026-01-09",
+  "iso3": [
+   "IDN"
+  ],
+  "name": "Widespread flooding affecting multiple regencies in Central Java",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7771,
+  "start": "2026-01-17",
+  "iso3": [
+   "ZAF"
+  ],
+  "name": "Limpopo and Mpumalanga Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7772,
+  "start": "2026-01-19",
+  "iso3": [
+   "TUN"
+  ],
+  "name": "Tunisia",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7774,
+  "start": "2026-01-20",
+  "iso3": [
+   "DZA"
+  ],
+  "name": "Algeria: Floods and Heavy Rains",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7775,
+  "start": "2026-01-21",
+  "iso3": [
+   "GRC"
+  ],
+  "name": "Floods_21/01/2026",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7787,
+  "start": "2026-01-29",
+  "iso3": [
+   "MAR"
+  ],
+  "name": "Inondations \u00e0 Ksar El K\u00e9bir (Province de Larache)",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7793,
+  "start": "2026-01-29",
+  "iso3": [
+   "ESP"
+  ],
+  "name": "Storm Leonardo",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7760,
+  "start": "2026-02-01",
+  "iso3": [
+   "ZWE"
+  ],
+  "name": "Zimbabwe Floods Preparedness and Response Project",
+  "merged_as": null,
+  "duplicate_of": "2026 Zimbabwe floods"
+ },
+ {
+  "ifrc_id": 7800,
+  "start": "2026-02-04",
+  "iso3": [
+   "AUS"
+  ],
+  "name": "2026 Big Rivers Flooding",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7810,
+  "start": "2026-02-14",
+  "iso3": [
+   "MKD"
+  ],
+  "name": "Flash floods North Macedonia 2026",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7813,
+  "start": "2026-02-20",
+  "iso3": [
+   "COD"
+  ],
+  "name": "Floods in the city of Kinshasa",
+  "merged_as": null,
+  "duplicate_of": "2026 DR Congo floods"
+ },
+ {
+  "ifrc_id": 7816,
+  "start": "2026-02-22",
+  "iso3": [
+   "PER"
+  ],
+  "name": "PER: SITUATIONAL REPORT ON RAINFALL IN TUMBES AND PIURA",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7831,
+  "start": "2026-02-25",
+  "iso3": [
+   "AGO"
+  ],
+  "name": "Angola - Floods 2026",
+  "merged_as": null,
+  "duplicate_of": "2026 Angola floods"
+ },
+ {
+  "ifrc_id": 7870,
+  "start": "2026-03-10",
+  "iso3": [
+   "AUS"
+  ],
+  "name": "QLD Central Coast Flood",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7842,
+  "start": "2026-03-11",
+  "iso3": [
+   "ARG"
+  ],
+  "name": "Tucum\u00e1n",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7847,
+  "start": "2026-03-14",
+  "iso3": [
+   "SYR"
+  ],
+  "name": "Al-Khabur River Floods, Al-Hasakah \u2013 2026",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7852,
+  "start": "2026-03-23",
+  "iso3": [
+   "TLS"
+  ],
+  "name": "TLS: Oecusse-Flood",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7854,
+  "start": "2026-03-24",
+  "iso3": [
+   "COD"
+  ],
+  "name": "Floods in Kindu City, Mani\u00e8me Province",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7856,
+  "start": "2026-03-24",
+  "iso3": [
+   "COD"
+  ],
+  "name": "floods in the city of Gbadolite province of Nord-Ubangi",
+  "merged_as": null,
+  "duplicate_of": "another IFRC record, same country and date"
+ },
+ {
+  "ifrc_id": 7855,
+  "start": "2026-03-25",
+  "iso3": [
+   "COD"
+  ],
+  "name": "Floods in Bukama Territory, Haut Lomami Province",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7862,
+  "start": "2026-03-28",
+  "iso3": [
+   "AFG"
+  ],
+  "name": "Afghanistan: Flash Floods, 2026",
+  "merged_as": null,
+  "duplicate_of": "2026 Afghanistan floods"
+ },
+ {
+  "ifrc_id": 7865,
+  "start": "2026-03-28",
+  "iso3": [
+   "RUS"
+  ],
+  "name": "Emergency in Dagestan Region (Russian Federation)",
+  "merged_as": null,
+  "duplicate_of": "2026 Dagestan flood"
+ },
+ {
+  "ifrc_id": 7877,
+  "start": "2026-04-05",
+  "iso3": [
+   "COD"
+  ],
+  "name": "Floods in Kahele Territory, South Kivu Province, Democratic Republic of Congo",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7884,
+  "start": "2026-04-07",
+  "iso3": [
+   "COD"
+  ],
+  "name": "Floods in the town of Kindu, Maniema province in the DRC",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7890,
+  "start": "2026-04-15",
+  "iso3": [
+   "COD"
+  ],
+  "name": "Floods in the province of Tshopo in the Democratic Republic of Congo",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7902,
+  "start": "2026-04-21",
+  "iso3": [
+   "PRY"
+  ],
+  "name": "Floods due to overflow of the Pilcomayo River \u2013 Paraguayan Chaco",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7906,
+  "start": "2026-04-28",
+  "iso3": [
+   "KGZ"
+  ],
+  "name": "Mudsilides - Situational report: \u2116. 1",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7910,
+  "start": "2026-05-01",
+  "iso3": [
+   "COD"
+  ],
+  "name": "Floods in the town of Uvira, South Kivu province in the Democratic Republic of Congo",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7909,
+  "start": "2026-05-01",
+  "iso3": [
+   "TJK"
+  ],
+  "name": "flooding and mudflows in Kulob City",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7922,
+  "start": "2026-05-11",
+  "iso3": [
+   "UGA"
+  ],
+  "name": "Floods - Bukedea District - Kamutur Subcounty",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7924,
+  "start": "2026-05-12",
+  "iso3": [
+   "TLS"
+  ],
+  "name": "Early Action for Flood in Manufahi - TLS",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7983,
+  "start": "2026-05-22",
+  "iso3": [
+   "MDA"
+  ],
+  "name": "Floods in Moldova May-June 2026",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7955,
+  "start": "2026-05-23",
+  "iso3": [
+   "TLS"
+  ],
+  "name": "Flood Response-Covalima",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7954,
+  "start": "2026-05-25",
+  "iso3": [
+   "AFG"
+  ],
+  "name": "Afghanistan Flash Floods- May-2026",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7993,
+  "start": "2026-06-27",
+  "iso3": [
+   "GEO"
+  ],
+  "name": "Heavy Rain and Floods in Samegrelo and Zemo Svaneti Region",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7995,
+  "start": "2026-06-29",
+  "iso3": [
+   "BEN"
+  ],
+  "name": "Benin flood, June 2026",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7998,
+  "start": "2026-07-01",
+  "iso3": [
+   "LAO"
+  ],
+  "name": "Flooding Caused by Heavy Rainfall",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 8002,
+  "start": "2026-07-01",
+  "iso3": [
+   "VNM"
+  ],
+  "name": "Typhoon No. 1 (Maysak) and Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 8005,
+  "start": "2026-07-01",
+  "iso3": [
+   "THA"
+  ],
+  "name": "Windstorm and Flooding caused by Typhoon Maysak",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 8000,
+  "start": "2026-07-02",
+  "iso3": [
+   "PRY"
+  ],
+  "name": "Rise in the levels of the Paran\u00e1 River due to the opening of Itaipu gates",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 7999,
+  "start": "2026-07-02",
+  "iso3": [
+   "PRY"
+  ],
+  "name": "Rising levels of the Paran\u00e1 River - Cerrito",
+  "merged_as": null,
+  "duplicate_of": "another IFRC record, same country and date"
+ },
+ {
+  "ifrc_id": 8003,
+  "start": "2026-07-03",
+  "iso3": [
+   "PAN"
+  ],
+  "name": "PAN: Flood -07-2026 Caused by heavy rains",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 8011,
+  "start": "2026-07-11",
+  "iso3": [
+   "TJK"
+  ],
+  "name": "TJK: Flood and Mudflow Ayni district",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 8016,
+  "start": "2026-07-16",
+  "iso3": [
+   "VNM"
+  ],
+  "name": "Heavy Rainfall, Flash Floods and Landslides in Northern Viet Nam",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 8025,
+  "start": "2026-07-20",
+  "iso3": [
+   "AFG"
+  ],
+  "name": "Afghanistan: Nuristan Flood, 2026",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 8037,
+  "start": "2026-07-27",
+  "iso3": [
+   "IND"
+  ],
+  "name": "India: Assam Flood, 2026",
+  "merged_as": null,
+  "duplicate_of": "2026 Assam floods"
+ },
+ {
+  "ifrc_id": 8047,
+  "start": "2026-08-01",
+  "iso3": [
+   "MNG"
+  ],
+  "name": "Urban flood",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 8044,
+  "start": "2026-08-04",
+  "iso3": [
+   "URY"
+  ],
+  "name": "Uruguay River Flood",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 8061,
+  "start": "2026-08-14",
+  "iso3": [
+   "NGA"
+  ],
+  "name": "Nigeria: Flood \u2013 Lafia, Nasarawa State",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 8065,
+  "start": "2026-08-15",
+  "iso3": [
+   "CRI"
+  ],
+  "name": "Floods due to the passage of Tropical Waves",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 8062,
+  "start": "2026-08-16",
+  "iso3": [
+   "PAN"
+  ],
+  "name": "Bocas del Toro Floods",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 8064,
+  "start": "2026-08-17",
+  "iso3": [
+   "NGA"
+  ],
+  "name": "Flood \u2013 Ondo State, Nigeria",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 8068,
+  "start": "2026-08-19",
+  "iso3": [
+   "LBR"
+  ],
+  "name": "Liberia : Floods - 08-2026",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 8074,
+  "start": "2026-08-26",
+  "iso3": [
+   "IND"
+  ],
+  "name": "Bihar Floods - 2026",
+  "merged_as": null,
+  "duplicate_of": "2026 Tamil Nadu floods"
+ },
+ {
+  "ifrc_id": 8073,
+  "start": "2026-08-26",
+  "iso3": [
+   "NPL"
+  ],
+  "name": "Nepal: Rasuwa Flash Flood, 2026",
+  "merged_as": null,
+  "duplicate_of": "2026 Nepal-Tibet floods"
+ },
+ {
+  "ifrc_id": 8076,
+  "start": "2026-08-29",
+  "iso3": [
+   "PHL"
+  ],
+  "name": "PHL: Enhanced by Southwest Monsoon (Habagat)",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 8097,
+  "start": "2026-09-16",
+  "iso3": [
+   "THA"
+  ],
+  "name": "Heavy rainfall caused flooding",
+  "merged_as": null,
+  "duplicate_of": "2026 Bangkok floods"
+ },
+ {
+  "ifrc_id": 8093,
+  "start": "2026-09-21",
+  "iso3": [
+   "VNM"
+  ],
+  "name": "Heavy rainfall",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 8098,
+  "start": "2026-09-27",
+  "iso3": [
+   "COD"
+  ],
+  "name": "Floods in Luiza territory, Kasai Central province (DRC)",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 8105,
+  "start": "2026-10-05",
+  "iso3": [
+   "SEN"
+  ],
+  "name": "FLOOD IN SENEGAL",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 8126,
+  "start": "2026-10-05",
+  "iso3": [
+   "KHM"
+  ],
+  "name": "Heavy rainfall caused flooding",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 8104,
+  "start": "2026-10-07",
+  "iso3": [
+   "ECU"
+  ],
+  "name": "ENSO FLOODS 2026",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 8116,
+  "start": "2026-10-14",
+  "iso3": [
+   "TUR"
+  ],
+  "name": "Marmara Region",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 8121,
+  "start": "2026-10-20",
+  "iso3": [
+   "BEN"
+  ],
+  "name": "Inondations et crue \u00e0 Adjohoun, Dangbo et Zogbodomey",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "ifrc_id": 8122,
+  "start": "2026-10-21",
+  "iso3": [
+   "ARG"
+  ],
+  "name": "Floods La Plata Basin (NEA and Litoral)",
+  "merged_as": "new",
+  "duplicate_of": null
+ }
+]
