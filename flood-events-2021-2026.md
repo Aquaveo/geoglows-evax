@@ -1,9 +1,12 @@
 # Global flood events, 26 Oct 2021 - 26 Oct 2026
 
-556 events from two registers, which are not equivalent and should usually be filtered apart on `source`.
+594 events from three registers, which are not equivalent and should usually be filtered apart on `source`.
 
-- **curated (225)** - GDACS/GloFAS plus Wikipedia. Carries flood type, cause, death tolls and a located coordinate.
+- **curated (225)** - GDACS/GloFAS plus Wikipedia, global. Carries flood type, cause, death tolls and a located coordinate.
 - **ifrc (331)** - IFRC GO operations register, bulk-imported. Broad country-and-date coverage, especially in Africa, Central America and small island states, but the source records no flood type, no cause, no death toll and no location below country level. Those rows are coverage, not detail.
+- **noaa (38)** - NOAA Storm Events, United States only, public domain. The richest rows here: flood type and cause come from NOAA's own fields and the coordinate is a real event centroid. Only episodes with at least 3 deaths or $50m in damage are included, out of 8,065 in the window, so the US is not over-represented by virtue of reporting better than anywhere else.
+
+US rows therefore come from two registers at different severity floors; do not read US flood frequency off this table.
 
 | Start | End | Event | Countries | ISO3 | Region / basin | Type | Cause | Deaths | Displaced / affected | GDACS | Lat | Lon | Coord | Source |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -45,6 +48,7 @@
 | 2022-03-01 | 2022-03-01 | Ecuador - Inundaciones en Cotopaxi-Guayas-Los Ríos-El Oro-Loja | Ecuador | ECU | - | unclassified | not recorded by source | - | - | - | -1.8 | -83.65 | country | ifrc |
 | 2022-03-15 | 2022-03-15 | Lluvias e inundaciones | Chile | CHL | - | unclassified | not recorded by source | - | - | - | -36.7 | -71.1 | country | ifrc |
 | 2022-03-19 | 2022-03-19 | Tunisia Floods | Tunisia | TUN | - | unclassified | not recorded by source | - | - | - | 33.9 | 9.6 | country | ifrc |
+| 2022-03-22 | 2022-03-23 | Alabama floods, 22 March 2022 | United States | USA | Calhoun, Jefferson, Shelby, Talladega | flash | Heavy rain | 3 | - | - | 33.392 | -86.727 | area | noaa |
 | 2022-04-01 | 2022-04-30 | 2022 Bukavu floods | DR Congo | COD | Bukavu, South Kivu | flash | Heavy rain on deforested slopes | 16 | - | - | -2.51 | 28.86 | place | curated |
 | 2022-04-03 | 2022-04-11 | April 2022 Philippines floods (TS Megi) | Philippines | PHL | Mindanao, Visayas | compound | Tropical Storm Megi/Agaton rainfall | - | - | Orange | 8.4 | 124.71 | gdacs | curated |
 | 2022-04-04 | 2022-04-04 | Kazakhstan - Flood (2022-04-04) | Kazakhstan | KAZ | - | unclassified | not recorded by source | - | - | - | 48.0 | 66.9 | country | ifrc |
@@ -75,6 +79,7 @@
 | 2022-06-04 | 2022-06-04 | Floods in the cities of Ash Shihr and Mukalla, Hadhramout Governorate, Yemen | Yemen | YEM | - | unclassified | not recorded by source | - | - | - | 15.55 | 48.55 | country | ifrc |
 | 2022-06-10 | 2022-06-20 | 2022 Montana floods | United States | USA | Yellowstone River, Yellowstone NP | snowmelt | Rain-on-snow freshet | 1 | - | - | 45.4 | -110.6 | place | curated |
 | 2022-06-10 | 2022-06-10 | Floods/Flash FLoods | Bosnia and Herzegovina | BIH | - | unclassified | not recorded by source | - | - | - | 43.9 | 17.7 | country | ifrc |
+| 2022-06-13 | 2022-06-13 | Wisconsin floods, 13 June 2022 | United States | USA | Milwaukee | riverine | Heavy rain | 3 | - | - | 42.978 | -87.947 | place | noaa |
 | 2022-06-15 | 2022-10-31 | 2022 Pakistan floods | Pakistan | PAK | Sindh, Balochistan, Indus basin | compound | Record monsoon + glacier melt after heatwave | 1,739 | 33,000,000 affected; USD 40bn | Red | 36.0 | 75.0 | gdacs | curated |
 | 2022-06-16 | 2022-06-16 | Côte d'Ivoire - Floods - 2022 | Côte d'Ivoire | CIV | - | unclassified | not recorded by source | - | - | - | 7.55 | -5.55 | country | ifrc |
 | 2022-06-19 | 2022-07-10 | 2022 Silchar floods | India | IND | Silchar, Assam (Barak River) | dam-failure | Dyke breach at Bethkundi | 200+ | 5,400,000 affected | - | 24.83 | 92.78 | place | curated |
@@ -83,6 +88,7 @@
 | 2022-07-01 | 2022-07-15 | 2022 New South Wales floods | Australia | AUS | Hawkesbury-Nepean, Sydney | riverine | East coast low on saturated catchments | 1 | 85,000 displaced | - | -33.6 | 150.8 | area | curated |
 | 2022-07-07 | 2022-07-07 | Heavy rains in Shahen District -Al-Mahra Governorate -Yemen | Yemen | YEM | - | unclassified | not recorded by source | - | - | - | 15.55 | 48.55 | country | ifrc |
 | 2022-07-08 | 2022-07-09 | 2022 Amarnath floods | India | IND | Amarnath, Jammu and Kashmir | flash | Cloudburst over a pilgrimage camp | 16 | 40+ missing | - | 34.21 | 75.5 | place | curated |
+| 2022-07-21 | 2022-07-21 | New Mexico floods, 21 July 2022 | United States | USA | Mora, San Miguel | flash | Heavy rain over a burn scar | 3 | $2m damage | - | 35.955 | -105.42 | place | noaa |
 | 2022-07-22 | 2022-08-05 | 2022 Iranian floods | Iran | IRN | Mazandaran, Yazd, Fars (21 provinces) | flash | Historic convective rainfall on arid terrain | 95 | 200+ missing | - | 32.5 | 54.0 | area | curated |
 | 2022-07-23 | 2022-07-23 | Heavy rains in Yemen led to deaths and damage | Yemen | YEM | - | unclassified | not recorded by source | - | - | - | 15.55 | 48.55 | country | ifrc |
 | 2022-07-24 | 2022-08-01 | July-August 2022 United States floods | United States | USA | St. Louis, E. Kentucky, Las Vegas | flash | Repeated training thunderstorms | 38 | - | - | 38.63 | -90.2 | area | curated |
@@ -100,6 +106,7 @@
 | 2022-08-11 | 2022-08-28 | 2022 Uttar Pradesh monsoon floods | India | IND | Ganga plain, Uttar Pradesh | riverine | Monsoon surge | - | - | Orange | 27.13 | 80.86 | gdacs | curated |
 | 2022-08-17 | 2022-08-20 | 2022 Qinghai floods | China | CHN | Datong County, Qinghai | flash | Rainstorm-triggered landslide diverted a river | 16 | 36 missing | - | 37.0 | 101.7 | place | curated |
 | 2022-08-17 | 2022-08-17 | Floods in the rural territory of Lubutu province of Maniema | Democratic Republic of Congo | COD | - | unclassified | not recorded by source | - | - | - | -4.05 | 21.75 | country | ifrc |
+| 2022-08-21 | 2022-08-22 | Texas floods, 21 August 2022 | United States | USA | Dallas, Ellis, Johnson, Kaufman | flash | Heavy rain | 1 | $1,353m damage | - | 32.672 | -96.842 | area | noaa |
 | 2022-08-23 | 2022-08-23 | Floods in the provinces of Maniema, Sud-Ubangi and Haut-Uele | Democratic Republic of Congo | COD | - | unclassified | not recorded by source | - | - | - | -4.05 | 21.75 | country | ifrc |
 | 2022-08-23 | 2022-08-28 | Tropical Storm Ma-on (Florita) | Philippines | PHL | Luzon | compound | Tropical storm rainfall | 7 | - | - | 17.0 | 121.7 | area | curated |
 | 2022-08-27 | 2022-09-03 | 2022 Niger State floods | Nigeria | NGA | Niger River, central Nigeria | riverine | Seasonal rainfall | - | - | Orange | 8.73 | 5.76 | gdacs | curated |
@@ -131,6 +138,7 @@
 | 2022-11-02 | 2022-11-02 | FLOODING COUPLED WITH WATERBORNE DISEASES | Congo | COG | - | unclassified | not recorded by source | - | - | - | -0.65 | 14.9 | country | ifrc |
 | 2022-11-04 | 2022-11-04 | Tropical Depression | Dominican Republic | DOM | - | unclassified | not recorded by source | - | - | - | 18.75 | -70.2 | country | ifrc |
 | 2022-11-06 | 2022-11-06 | East Coast Monsoon | Malaysia | MYS | - | unclassified | not recorded by source | - | - | - | 4.1 | 109.45 | country | ifrc |
+| 2022-11-08 | 2022-11-08 | California floods, 8 November 2022 | United States | USA | Orange, Riverside, San Bernardino, San Diego | compound | Heavy rain | 3 | - | - | 33.855 | -117.268 | area | noaa |
 | 2022-11-09 | 2022-11-09 | Panama flood, November 2022 | Panama | PAN | - | unclassified | not recorded by source | - | - | - | 8.45 | -80.1 | country | ifrc |
 | 2022-11-18 | 2022-11-18 | Malaysia Floods 2022 (East Coast Monsoon) | Malaysia | MYS | - | unclassified | not recorded by source | - | - | - | 4.1 | 109.45 | country | ifrc |
 | 2022-11-24 | 2022-12-24 | 2022-2023 Saudi Arabia floods | Saudi Arabia | SAU | Jeddah, Mecca | flash | Torrential rain on hard arid surfaces | 2 | - | - | 21.49 | 39.19 | place | curated |
@@ -158,13 +166,16 @@
 | 2023-03-18 | 2023-03-18 | FAKO floods | Cameroon | CMR | - | unclassified | not recorded by source | - | - | - | 7.35 | 12.3 | country | ifrc |
 | 2023-03-18 | 2023-03-18 | Flood Santo Domingo | Ecuador | ECU | - | unclassified | not recorded by source | - | - | - | -1.8 | -83.65 | country | ifrc |
 | 2023-03-20 | 2023-04-14 | 2023 Somalia floods (Gu rains) | Somalia | SOM | Shabelle and Juba rivers | riverine | Gu season rains after prolonged drought | - | 460,000 displaced | Orange | 2.34 | 42.28 | gdacs | curated |
+| 2023-03-21 | 2023-03-26 | Arizona floods, 21 March 2023 | United States | USA | Apache, Coconino, Gila, Navajo | snowmelt | Heavy rain on snowpack | 3 | - | - | 34.695 | -111.087 | area | noaa |
 | 2023-03-22 | 2023-03-22 | Kenya flood, March 2023 | Kenya | KEN | - | unclassified | not recorded by source | - | - | - | 0.15 | 37.9 | country | ifrc |
+| 2023-03-23 | 2023-03-25 | Missouri floods, 23 March 2023 | United States | USA | Barry, Camden, Christian, Dent | compound | Heavy rain | 3 | 2 injured | - | 37.045 | -92.86 | area | noaa |
 | 2023-03-24 | 2023-03-24 | Pando Floods 2023 | Bolivia | BOL | - | unclassified | not recorded by source | - | - | - | -16.3 | -63.55 | country | ifrc |
 | 2023-03-29 | 2023-03-29 | Belarus floods response 2023 | Belarus | BLR | - | unclassified | not recorded by source | - | - | - | 53.7 | 27.95 | country | ifrc |
 | 2023-04-01 | 2023-04-15 | 2023 Tanganyika floods | DR Congo | COD | Lake Tanganyika basin | riverine | Record lake levels and heavy rain | - | - | Orange | -5.9 | 29.18 | gdacs | curated |
 | 2023-04-01 | 2023-04-01 | Mtwara | Tanzania, United Republic of | TZA | - | unclassified | not recorded by source | - | - | - | -6.35 | 34.9 | country | ifrc |
 | 2023-04-12 | 2023-04-13 | 2023 Fort Lauderdale floods | United States | USA | Fort Lauderdale, Florida | pluvial-urban | 650 mm in 12 h over a flat drained city | 0 | - | - | 26.12 | -80.14 | place | curated |
 | 2023-04-12 | 2023-04-12 | Farvardin Flash flood | Iran, Islamic Republic of | IRN | - | unclassified | not recorded by source | - | - | - | 32.4 | 53.7 | country | ifrc |
+| 2023-04-12 | 2023-04-25 | Michigan floods, 12 April 2023 | United States | USA | Baraga, Delta, Dickinson, Gogebic | snowmelt | Heavy rain on snowpack | - | $57m damage | - | 46.387 | -88.128 | area | noaa |
 | 2023-04-13 | 2023-04-13 | TANZANIA RUKWA FLOOD DISASTER | Tanzania, United Republic of | TZA | - | unclassified | not recorded by source | - | - | - | -6.35 | 34.9 | country | ifrc |
 | 2023-04-14 | 2023-04-14 | Burundi: Flood Gatumba 2023 | Burundi | BDI | - | unclassified | not recorded by source | - | - | - | -3.4 | 29.9 | country | ifrc |
 | 2023-04-17 | 2023-04-17 | KYELA FLOODS | Tanzania, United Republic of | TZA | - | unclassified | not recorded by source | - | - | - | -6.35 | 34.9 | country | ifrc |
@@ -196,6 +207,7 @@
 | 2023-07-07 | 2023-07-07 | in Western Black Sea Flood | Türkiye | TUR | - | unclassified | not recorded by source | - | - | - | 39.0 | 35.25 | country | ifrc |
 | 2023-07-09 | 2023-07-29 | July 2023 Northeastern US floods | United States | USA | Vermont, New York | flash | Slow-moving storms on saturated ground | 11 | - | - | 44.26 | -72.58 | area | curated |
 | 2023-07-13 | 2023-07-20 | 2023 South Korea floods | South Korea | KOR | N. Chungcheong, N. Gyeongsang (Osong) | compound | Heaviest seasonal rain on record; underpass flooded | 47 | 3 missing | - | 36.62 | 127.33 | place | curated |
+| 2023-07-15 | 2023-07-15 | Pennsylvania floods, 15 July 2023 | United States | USA | Bucks | flash | Heavy rain | 7 | - | - | 40.297 | -74.894 | place | noaa |
 | 2023-07-19 | 2023-07-19 | FLOODS FAKO | Cameroon | CMR | - | unclassified | not recorded by source | - | - | - | 7.35 | 12.3 | country | ifrc |
 | 2023-07-20 | 2023-07-25 | 2023 Afghanistan floods | Afghanistan | AFG | seven provinces | flash | Heavy seasonal rain | 31 | 41 missing | - | 34.5 | 69.0 | area | curated |
 | 2023-07-22 | 2023-08-05 | 2023 Nova Scotia floods | Canada | CAN | Halifax, West Hants | flash | 250 mm in 24 h | 4 | - | - | 44.9 | -63.8 | area | curated |
@@ -218,6 +230,7 @@
 | 2023-08-14 | 2023-08-16 | 2023 Himalayan floods | India | IND | Himachal Pradesh, Shimla | flash | 300+ mm rain, landslides | 72 | 20 missing | - | 31.1 | 77.17 | area | curated |
 | 2023-08-16 | 2023-08-18 | 2023 Pakistan monsoon floods | Pakistan | PAK | Punjab, Sutlej and Ravi | riverine | Monsoon rains returning after 2022 | 159 | - | Orange | 31.0 | 72.0 | gdacs | curated |
 | 2023-08-17 | 2023-08-17 | Imminent floods 2023 | Niger | NER | - | unclassified | not recorded by source | - | - | - | 17.6 | 8.05 | country | ifrc |
+| 2023-08-19 | 2023-08-21 | California floods, 19 August 2023 | United States | USA | Inyo, San Bernardino | flash | Tropical system rainfall | - | $512m damage | - | 35.251 | -116.766 | area | noaa |
 | 2023-08-20 | 2023-08-20 | Monsoon Rains in Pakistan | Pakistan | PAK | - | unclassified | not recorded by source | - | - | - | 30.35 | 69.35 | country | ifrc |
 | 2023-08-22 | 2023-08-22 | Panama Floods | Panama | PAN | - | unclassified | not recorded by source | - | - | - | 8.45 | -80.1 | country | ifrc |
 | 2023-08-27 | 2023-08-27 | Floods/Mudflows/Landslides/Rockfalls, Tajikistan: | Tajikistan | TJK | - | unclassified | not recorded by source | - | - | - | 38.85 | 71.25 | country | ifrc |
@@ -230,6 +243,7 @@
 | 2023-09-10 | 2023-09-12 | Storm Daniel - Derna dam failures | Libya | LBY | Derna, Wadi Derna | dam-failure | Medicane rainfall burst two upstream dams | 5,951+ | 8,000+ missing; 40,000 displaced | Red | 32.76 | 22.64 | gdacs | curated |
 | 2023-09-17 | 2023-09-17 | Bukedea-Korir | Uganda | UGA | - | unclassified | not recorded by source | - | - | - | 1.4 | 32.3 | country | ifrc |
 | 2023-09-17 | 2023-09-17 | Flooding in Zagatala | Azerbaijan | AZE | - | unclassified | not recorded by source | - | - | - | 40.15 | 47.6 | country | ifrc |
+| 2023-09-17 | 2023-09-18 | Illinois floods, 17 September 2023 | United States | USA | Cook | compound | Heavy rain | - | $50m damage | - | 41.732 | -87.572 | place | noaa |
 | 2023-09-21 | 2023-09-22 | 2023 southern New Zealand floods | New Zealand | NZL | Southland, Otago (Gore, Queenstown) | riverine | Heavy orographic rain | - | - | - | -46.1 | 168.94 | area | curated |
 | 2023-09-24 | 2023-09-25 | 2023 Nagpur flood | India | IND | Nagpur, Maharashtra | pluvial-urban | Cloudburst over the city | 4 | - | - | 21.15 | 79.09 | place | curated |
 | 2023-09-24 | 2023-09-26 | 2023 Western Cape floods | South Africa | ZAF | Western Cape | riverine | Cut-off low, 24-25 September | 11 | 80,000 without power | - | -33.6 | 19.3 | area | curated |
@@ -264,6 +278,7 @@
 | 2023-11-10 | 2023-11-20 | November 2023 Central Florida floods | United States | USA | Fellsmere, Vero Lake Estates | pluvial-urban | 360 mm of rain on flat terrain | 0 | - | - | 27.77 | -80.6 | place | curated |
 | 2023-11-14 | 2023-11-14 | Flooding caused by Shearline and Low Pressure Area | Philippines | PHL | - | unclassified | not recorded by source | - | - | - | 12.85 | 121.75 | country | ifrc |
 | 2023-11-17 | 2023-11-17 | Dominican Republic: Floods 2023 | Dominican Republic | DOM | - | unclassified | not recorded by source | - | 37,060 affected | - | 18.75 | -70.2 | country | ifrc |
+| 2023-11-20 | 2023-11-20 | Alaska floods, 20 November 2023 | United States | USA | Craig Coastal, Wrangell Channels | flash | Heavy rain | 6 | 1 injured; $2m damage | - | 56.236 | -133.04 | place | noaa |
 | 2023-11-28 | 2023-11-28 | 11-2023 Floods | Angola | AGO | - | unclassified | not recorded by source | - | - | - | -11.2 | 17.85 | country | ifrc |
 | 2023-12-02 | 2023-12-06 | 2023 Pacific Northwest floods | United States | USA | Western Washington, Oregon | riverine | Atmospheric river | 2 | - | - | 48.0 | -122.1 | area | curated |
 | 2023-12-03 | 2023-12-03 | Floods in four provinces of the DRC: Nord-Ubangi, Sud-Ubangi, Haut-Uélé and Tshopo | Democratic Republic of Congo | COD | - | unclassified | not recorded by source | - | - | - | -4.05 | 21.75 | country | ifrc |
@@ -331,6 +346,8 @@
 | 2024-06-17 | 2024-06-17 | Floods in Jalal Abad region | Kyrgyzstan | KGZ | - | unclassified | not recorded by source | - | - | - | 41.2 | 74.75 | country | ifrc |
 | 2024-06-17 | 2024-06-17 | Zavkhan province flood | Mongolia | MNG | - | unclassified | not recorded by source | - | - | - | 46.85 | 103.8 | country | ifrc |
 | 2024-06-18 | 2024-06-18 | Flood in Ulaanbaatar No.1 | Mongolia | MNG | - | unclassified | not recorded by source | - | - | - | 46.85 | 103.8 | country | ifrc |
+| 2024-06-20 | 2024-06-30 | Iowa floods, 20 June 2024 | United States | USA | Buena Vista, Cherokee, Clay, Dickinson | riverine | Heavy rain | 2 | $61m damage | - | 43.006 | -95.945 | area | noaa |
+| 2024-06-20 | 2024-06-30 | South Dakota floods, 20 June 2024 | United States | USA | Aurora, Bon Homme, Brookings, Brule | riverine | Heavy rain | 1 | $101m damage | - | 43.445 | -97.277 | area | noaa |
 | 2024-06-21 | 2024-06-30 | 2024 Switzerland floods | Switzerland | CHE | Valais, Ticino, Graubunden | flash | Storm series, debris flows, A13 severed | 18 | - | - | 46.3 | 8.3 | area | curated |
 | 2024-06-24 | 2024-06-28 | 2024 New Zealand East Coast floods | New Zealand | NZL | Hawke's Bay, Gisborne, Wairoa | riverine | Torrential rain | - | 400 properties flooded | - | -39.03 | 177.42 | area | curated |
 | 2024-07-01 | 2024-07-01 | 2024 Floods Simplified Early Action Protocol | Burundi | BDI | - | unclassified | not recorded by source | - | - | - | -3.4 | 29.9 | country | ifrc |
@@ -340,10 +357,13 @@
 | 2024-07-03 | 2024-07-03 | Hurricane Beryl | Costa Rica | CRI | - | unclassified | not recorded by source | - | - | - | 9.65 | -84.25 | country | ifrc |
 | 2024-07-04 | 2024-07-05 | 2024 Lekki flood | Nigeria | NGA | Lekki, Lagos State | pluvial-urban | Heavy rain on reclaimed coastal land | - | - | - | 6.44 | 3.55 | place | curated |
 | 2024-07-09 | 2024-07-09 | Bangladesh: Floods EAP, 2024 | Bangladesh | BGD | - | unclassified | not recorded by source | - | - | - | 23.6 | 90.35 | country | ifrc |
+| 2024-07-10 | 2024-07-11 | Vermont floods, 10 July 2024 | United States | USA | Addison, Caledonia, Chittenden, Essex | flash | Tropical system rainfall | 3 | $13m damage | - | 44.465 | -72.454 | area | noaa |
 | 2024-07-16 | 2024-07-16 | Guinea Bissau Flood | Guinea-Bissau | GNB | - | unclassified | not recorded by source | - | - | - | 11.75 | -15.2 | country | ifrc |
 | 2024-08-03 | 2024-08-05 | 2024 Sudan floods | Sudan | SDN | Blue Nile, Red Sea State | riverine | Seasonal rains during the civil war | 68+ | - | Orange | 8.79 | 33.82 | gdacs | curated |
 | 2024-08-08 | 2024-08-08 | Uganda Floods Western Region - Ntoroko District August 2024 | Uganda | UGA | - | unclassified | not recorded by source | - | - | - | 1.4 | 32.3 | country | ifrc |
+| 2024-08-09 | 2024-08-09 | New York floods, 9 August 2024 | United States | USA | Broome, Delaware, Otsego, Seneca | flash | Tropical system rainfall | - | $66m damage | - | 42.241 | -76.815 | area | noaa |
 | 2024-08-16 | 2024-08-17 | 2024 Thame GLOF | Nepal | NPL | Thame, Solukhumbu (Everest region) | glof | Two glacial lakes burst above the village | 0 | Village largely destroyed | - | 27.85 | 86.65 | place | curated |
+| 2024-08-18 | 2024-08-18 | Connecticut floods, 18 August 2024 | United States | USA | Fairfield, New Haven | flash | Heavy rain | 3 | - | - | 41.363 | -73.259 | place | noaa |
 | 2024-08-21 | 2024-09-05 | August 2024 Bangladesh floods | Bangladesh | BGD | Feni, Cumilla (Gumti, Muhuri) | compound | Extreme rain plus upstream Dumbur dam release | 71 | 502,501+ displaced | - | 23.01 | 91.4 | place | curated |
 | 2024-08-21 | 2024-08-21 | Flood AA | Ethiopia | ETH | - | unclassified | not recorded by source | - | - | - | 9.2 | 40.45 | country | ifrc |
 | 2024-08-25 | 2024-08-27 | Arba'at Dam collapse | Sudan | SDN | Arba'at, Red Sea State | dam-failure | Dam overtopped and breached after torrential rain | 60+ | 50,000 affected | - | 19.8 | 37.08 | place | curated |
@@ -354,6 +374,7 @@
 | 2024-09-07 | 2024-09-07 | Uganda Floods (SOND) Western Region - Kasese District September 2024 | Uganda | UGA | - | unclassified | not recorded by source | - | - | - | 1.4 | 32.3 | country | ifrc |
 | 2024-09-08 | 2024-09-08 | Myanmar: Typhoon YAGI - September 2024 | Myanmar | MMR | - | unclassified | not recorded by source | - | - | - | 19.0 | 96.65 | country | ifrc |
 | 2024-09-10 | 2024-09-20 | Alau Dam collapse, Borno State | Nigeria | NGA | Maiduguri, Jere (Ngadda River) | dam-failure | Alau Dam collapsed after sustained rain | 150+ | 70% of Maiduguri displaced | - | 11.83 | 13.15 | place | curated |
+| 2024-09-11 | 2024-09-12 | Louisiana floods, 11 September 2024 | United States | USA | Ascension, Assumption, Jefferson, Lafourche | flash | Tropical system rainfall | - | 1 injured; $129m damage | - | 30.052 | -90.568 | area | noaa |
 | 2024-09-12 | 2024-09-18 | 2024 Central European floods (Storm Boris) | Austria; Czechia; Poland; Romania; Slovakia | AUT;CZE;POL;ROU;SVK | Oder, Morava, Danube | riverine | Genoa low; a season of rain in four days | 27 | 9 missing | Orange | 49.86 | 16.96 | gdacs | curated |
 | 2024-09-13 | 2024-09-13 | Heavy Rain and Flooding | Germany | DEU | - | unclassified | not recorded by source | - | - | - | 51.15 | 10.45 | country | ifrc |
 | 2024-09-16 | 2024-09-16 | Senegal: Flooding | Senegal | SEN | - | unclassified | not recorded by source | - | - | - | 14.5 | -14.45 | country | ifrc |
@@ -365,15 +386,19 @@
 | 2024-09-29 | 2024-09-29 | Panama Flood | Panama | PAN | - | unclassified | not recorded by source | - | - | - | 8.45 | -80.1 | country | ifrc |
 | 2024-10-02 | 2024-10-05 | 2024 Otago floods | New Zealand | NZL | Dunedin, North Otago, Clutha | pluvial-urban | Two months of rain in three days | - | - | - | -45.87 | 170.5 | area | curated |
 | 2024-10-03 | 2024-10-05 | 2024 Bosnia and Herzegovina floods | Bosnia and Herzegovina | BIH | Jablanica, Konjic, Kiseljak | compound | Atmospheric river; quarry debris flow | 27 | - | Orange | 45.12 | 17.0 | gdacs | curated |
+| 2024-10-09 | 2024-10-10 | Florida floods, 9 October 2024 | United States | USA | Brevard, Indian River, Lake, Orange | compound | Tropical system rainfall | - | $295m damage | - | 28.351 | -81.105 | area | noaa |
 | 2024-10-10 | 2024-10-10 | BFA Floods 2024 | Burkina Faso | BFA | - | unclassified | not recorded by source | - | - | - | 12.25 | -1.6 | country | ifrc |
 | 2024-10-12 | 2024-10-12 | Hajigabul | Azerbaijan | AZE | - | unclassified | not recorded by source | - | - | - | 40.15 | 47.6 | country | ifrc |
 | 2024-10-13 | 2024-10-13 | Benin flood, October 2024 | Benin | BEN | - | unclassified | not recorded by source | - | - | - | 9.3 | 2.35 | country | ifrc |
 | 2024-10-18 | 2024-10-20 | 2024 British Columbia floods | Canada | CAN | Southwestern British Columbia | flash | Atmospheric river, debris flows | 4 | - | - | 49.4 | -121.6 | area | curated |
 | 2024-10-19 | 2024-10-19 | Belize potential Floods | Belize | BLZ | - | unclassified | not recorded by source | - | - | - | 17.15 | -88.35 | country | ifrc |
+| 2024-10-19 | 2024-10-22 | New Mexico floods, 19 October 2024 | United States | USA | Chaves, San Miguel | compound | Heavy rain | 2 | $510m damage | - | 33.688 | -104.625 | area | noaa |
 | 2024-10-20 | 2024-10-26 | Cyclone Dana floods | India | IND | Odisha, West Bengal | compound | Cyclone landfall rainfall and surge | - | - | Red | 20.54 | 84.69 | gdacs | curated |
 | 2024-10-29 | 2024-11-04 | 2024 Spanish floods (Valencia DANA) | Spain | ESP | Valencia, Paiporta (Barranco del Poyo) | flash | Cold drop (DANA); a year of rain in 8 h | 241 | EUR 10bn+ | Orange | 39.42 | -2.62 | gdacs | curated |
 | 2024-11-01 | 2024-11-01 | Panama Flood | Panama | PAN | - | unclassified | not recorded by source | - | - | - | 8.45 | -80.1 | country | ifrc |
 | 2024-11-03 | 2024-11-03 | Heavy rains - Costa Rica | Costa Rica | CRI | - | unclassified | not recorded by source | - | 4,300 affected | - | 9.65 | -84.25 | country | ifrc |
+| 2024-11-04 | 2024-11-08 | Missouri floods, 4 November 2024 | United States | USA | Dent, Douglas, Howell, Oregon | compound | Heavy rain | 4 | $54m damage | - | 37.152 | -92.075 | area | noaa |
+| 2024-11-04 | 2024-11-05 | Missouri floods, 4 November 2024 | United States | USA | Crawford, Iron, Jefferson, Reynolds | flash | Heavy rain | 3 | - | - | 38.213 | -90.673 | area | noaa |
 | 2024-11-07 | 2024-11-12 | November 2024 Philippines floods | Philippines | PHL | Luzon, Bicol | compound | Four consecutive tropical cyclones | - | - | Orange | 12.75 | 122.73 | gdacs | curated |
 | 2024-11-09 | 2024-11-09 | Flash Flooding | Grenada | GRD | - | unclassified | not recorded by source | - | - | - | 12.15 | -61.6 | country | ifrc |
 | 2024-11-10 | 2024-11-10 | Floods in Choco, La Guajira, Santander, Cundinamarca, Antioquia | Colombia | COL | - | unclassified | not recorded by source | - | - | - | 4.6 | -72.95 | country | ifrc |
@@ -401,7 +426,9 @@
 | 2025-03-07 | 2025-03-07 | Floods in Maniema in Kailo territory | Democratic Republic of Congo | COD | - | unclassified | not recorded by source | - | - | - | -4.05 | 21.75 | country | ifrc |
 | 2025-03-19 | 2025-03-19 | Kenya floods | Kenya | KEN | - | unclassified | not recorded by source | - | - | - | 0.15 | 37.9 | country | ifrc |
 | 2025-03-21 | 2025-03-21 | High rainfall and strong wind | Tanzania, United Republic of | TZA | - | unclassified | not recorded by source | - | - | - | -6.35 | 34.9 | country | ifrc |
+| 2025-03-27 | 2025-03-30 | Texas floods, 27 March 2025 | United States | USA | Cameron, Hidalgo, Starr, Willacy | compound | Heavy rain | 3 | $157m damage | - | 26.261 | -97.97 | area | noaa |
 | 2025-03-28 | 2025-04-17 | 2025 DR Congo floods | DR Congo | COD | Lake Tanganyika, Kinshasa | riverine | Heavy rains, record lake levels | - | - | Orange | -5.9 | 29.18 | gdacs | curated |
+| 2025-04-03 | 2025-04-06 | Kentucky floods, 3 April 2025 | United States | USA | Adair, Anderson, Barren, Bullitt | flash | Heavy rain | 3 | - | - | 37.581 | -85.658 | area | noaa |
 | 2025-04-12 | 2025-04-12 | Flash Flooding by Trough | Dominican Republic | DOM | - | unclassified | not recorded by source | - | - | - | 18.75 | -70.2 | country | ifrc |
 | 2025-04-23 | 2025-04-23 | Floods in the Papua Pegunungan Regency | Indonesia | IDN | - | unclassified | not recorded by source | - | - | - | -2.5 | 118.0 | country | ifrc |
 | 2025-04-28 | 2025-04-28 | Floods, landslides in urban and rural areas | Dominican Republic | DOM | - | unclassified | not recorded by source | - | - | - | 18.75 | -70.2 | country | ifrc |
@@ -418,18 +445,23 @@
 | 2025-05-30 | 2025-05-30 | South West Monsson Activation | Sri Lanka | LKA | - | unclassified | not recorded by source | - | - | - | 7.9 | 80.75 | country | ifrc |
 | 2025-06-07 | 2025-06-07 | Viet Nam flood | Viet Nam | VNM | - | unclassified | not recorded by source | - | - | - | 15.8 | 105.8 | country | ifrc |
 | 2025-06-09 | 2025-06-18 | June 2025 South Africa floods | South Africa | ZAF | Mthatha, Eastern Cape | riverine | Cold front with torrential rain and snow | 103 | Thousands homeless | Orange | -31.59 | 28.79 | gdacs | curated |
+| 2025-06-11 | 2025-06-12 | Texas floods, 11 June 2025 | United States | USA | Atascosa, Bexar, Comal, Gillespie | flash | Heavy rain | 13 | $23m damage | - | 29.675 | -98.465 | area | noaa |
 | 2025-06-13 | 2025-06-18 | June 2025 DR Congo floods | DR Congo | COD | Equateur, Congo River | riverine | High river stage and heavy rain | - | - | Orange | -0.79 | 18.03 | gdacs | curated |
+| 2025-06-14 | 2025-06-14 | West Virginia floods, 14 June 2025 | United States | USA | Ohio | flash | Heavy rain | 9 | $2m damage | - | 40.09 | -80.64 | place | noaa |
 | 2025-06-18 | 2025-06-18 | Ocotepeque HN | Honduras | HND | - | unclassified | not recorded by source | - | - | - | 14.75 | -86.25 | country | ifrc |
 | 2025-06-22 | 2025-06-22 | Floods in North Halmahera district | Indonesia | IDN | - | unclassified | not recorded by source | - | - | - | -2.5 | 118.0 | country | ifrc |
 | 2025-06-26 | 2025-07-15 | Winter 2025 New Zealand floods | New Zealand | NZL | Tasman, Nelson, Marlborough | riverine | Successive atmospheric rivers | 1 | - | - | -41.3 | 173.0 | area | curated |
 | 2025-07-02 | 2025-07-02 | Flash Floods, 2025 | Lao People's Democratic Republic | LAO | - | unclassified | not recorded by source | - | - | - | 18.25 | 103.85 | country | ifrc |
 | 2025-07-03 | 2025-07-03 | Rainy Season 2025 | Colombia | COL | - | unclassified | not recorded by source | - | - | - | 4.6 | -72.95 | country | ifrc |
 | 2025-07-04 | 2025-07-08 | July 2025 Central Texas floods | United States | USA | Kerr County, Guadalupe River | flash | Mesoscale convective vortex with tropical moisture | 139+ | Camp Mystic; 117 deaths in Kerr Co. | - | 30.07 | -99.33 | place | curated |
+| 2025-07-06 | 2025-07-07 | North Carolina floods, 6 July 2025 | United States | USA | Alamance, Chatham, Durham, Hoke | flash | Heavy rain | 6 | $38m damage | - | 35.793 | -79.21 | area | noaa |
+| 2025-07-08 | 2025-07-08 | New Mexico floods, 8 July 2025 | United States | USA | Lincoln | flash | Heavy rain over a burn scar | 3 | 2 injured; $50m damage | - | 33.377 | -105.727 | place | noaa |
 | 2025-07-12 | 2025-07-23 | 2025 Philippine monsoon floods | Philippines | PHL | Luzon, Metro Manila | pluvial-urban | SW monsoon enhanced by TS Wipha and Co-May | 30 | - | Orange | 8.49 | 124.66 | gdacs | curated |
 | 2025-07-14 | 2025-07-17 | July 2025 Pakistan floods | Pakistan | PAK | Khyber Pakhtunkhwa, Punjab | flash | Monsoon cloudbursts | - | - | Orange | 33.71 | 71.27 | gdacs | curated |
 | 2025-07-15 | 2025-09-21 | 2025 South Sudan floods | South Sudan | SSD | Sudd wetland, White Nile | riverine | Sustained high Nile flows | - | - | Orange | 9.0 | 33.0 | gdacs | curated |
 | 2025-07-16 | 2025-08-20 | 2025 South Korea floods | South Korea | KOR | Sancheong, Gapyeong | flash | Three successive record rainfall episodes | 23 | 9 missing | - | 35.41 | 127.87 | area | curated |
 | 2025-07-16 | 2025-07-16 | Heavy rainfall and flash floods | Thailand | THA | - | unclassified | not recorded by source | - | - | - | 13.05 | 101.5 | country | ifrc |
+| 2025-07-25 | 2025-07-26 | Illinois floods, 25 July 2025 | United States | USA | Cook, Du Page, Ogle, Will | compound | Heavy rain | - | $200m damage | - | 41.808 | -88.317 | area | noaa |
 | 2025-07-27 | 2025-07-27 | Nigeria - Flood | Nigeria | NGA | - | unclassified | not recorded by source | - | - | - | 9.05 | 8.65 | country | ifrc |
 | 2025-08-02 | 2025-08-02 | Inondations Guinee Equatoriale | Equatorial Guinea | GNQ | - | unclassified | not recorded by source | - | - | - | 1.15 | 8.5 | country | ifrc |
 | 2025-08-05 | 2025-08-07 | 2025 Uttarakhand flash flood (Dharali) | India | IND | Dharali, Uttarkashi (Kheer Ganga) | glof | Cloudburst or glacial outburst; debris flow | 5+ | 100+ missing | - | 31.02 | 78.66 | place | curated |
@@ -438,6 +470,7 @@
 | 2025-08-14 | 2025-08-16 | 2025 Kishtwar flash flood (Chositi) | India | IND | Kishtwar, Jammu and Kashmir | flash | Cloudburst over a pilgrimage route | 68 | 36 missing | - | 33.5 | 76.2 | place | curated |
 | 2025-08-14 | 2025-08-26 | 2025 Pakistan monsoon floods | Pakistan | PAK | Buner, Swat, KP and Punjab | compound | Pre-monsoon then monsoon; flash and riverine | 1,037+ | 209+ missing | Orange | 34.0 | 71.48 | gdacs | curated |
 | 2025-08-16 | 2025-10-09 | 2025 India-Pakistan floods | India; Pakistan | IND;PAK | Punjab, Himachal, J&K (Chenab, Ravi, Sutlej) | riverine | Extreme monsoon over mountain headwaters | - | Worst Punjab flood since 1988 | Orange | 31.37 | 76.62 | gdacs | curated |
+| 2025-08-17 | 2025-08-17 | Illinois floods, 17 August 2025 | United States | USA | Cook, Du Page, Kane, Kendall | flash | Heavy rain | - | $288m damage | - | 41.789 | -87.934 | place | noaa |
 | 2025-08-18 | 2025-08-18 | Mauritania: Floods / River Flood 2025 | Mauritania | MRT | - | unclassified | not recorded by source | - | - | - | 21.0 | -10.95 | country | ifrc |
 | 2025-08-24 | 2025-08-24 | Flood impact from Tropical storm Kajiki | Thailand | THA | - | unclassified | not recorded by source | - | - | - | 13.05 | 101.5 | country | ifrc |
 | 2025-08-26 | 2025-08-26 | Flood impact by Tropical Storm Kajiki | Lao People's Democratic Republic | LAO | - | unclassified | not recorded by source | - | - | - | 18.25 | 103.85 | country | ifrc |
@@ -452,6 +485,7 @@
 | 2025-09-23 | 2025-09-24 | Ragasa barrier-lake outburst, Hualien | Taiwan | TWN | Guangfu, Hualien (Matai'an Creek) | glof | Landslide-dammed lake burst during the typhoon | 18+ | - | - | 23.66 | 121.42 | place | curated |
 | 2025-09-23 | 2025-09-25 | Super Typhoon Ragasa floods | China; Hong Kong; Philippines | CHN;HKG;PHL | Guangdong, Hong Kong, Luzon | compound | Category 5 typhoon rainfall and surge | - | - | Red | 22.35 | 114.18 | gdacs | curated |
 | 2025-09-25 | 2025-10-16 | 2025 Northern Vietnam floods | Vietnam | VNM | Red River delta, Thai Nguyen, Bac Ninh | riverine | Cyclones Ragasa, Bualoi and Matmo in succession | - | - | - | 21.3 | 105.9 | area | curated |
+| 2025-09-25 | 2025-09-27 | Arizona floods, 25 September 2025 | United States | USA | Gila, Maricopa, Pinal, Yuma | flash | Heavy rain | 4 | $26m damage | - | 33.433 | -111.796 | area | noaa |
 | 2025-09-27 | 2025-09-27 | Impact of the storm BUALOI | Thailand | THA | - | unclassified | not recorded by source | - | - | - | 13.05 | 101.5 | country | ifrc |
 | 2025-09-28 | 2025-09-28 | Cambodia flood, September 2025 | Cambodia | KHM | - | unclassified | not recorded by source | - | - | - | 12.55 | 105.0 | country | ifrc |
 | 2025-09-28 | 2025-09-28 | Impact of BUALOI tropical storm | Lao People's Democratic Republic | LAO | - | unclassified | not recorded by source | - | - | - | 18.25 | 103.85 | country | ifrc |
@@ -503,6 +537,7 @@
 | 2026-03-01 | 2026-05-31 | 2026 Kenya floods | Kenya | KEN | Nairobi, central Kenya | pluvial-urban | Intense overnight rain; rivers overflowed | 112 | - | - | -1.29 | 36.82 | area | curated |
 | 2026-03-01 | 2026-03-31 | 2026 Oman floods | Oman | OMN | northern governorates | flash | Heavy rainfall on wadis | 10 | 1 missing | - | 23.4 | 57.8 | area | curated |
 | 2026-03-01 | 2026-03-31 | March 2026 Hawaii floods | United States | USA | Hawaii (statewide) | flash | Two successive Kona storms | 0 | USD 1bn+ | - | 20.8 | -156.5 | area | curated |
+| 2026-03-04 | 2026-03-09 | Indiana floods, 4 March 2026 | United States | USA | Bartholomew, Jackson, Lawrence, Martin | riverine | Heavy rain | 4 | - | - | 38.9 | -86.255 | place | noaa |
 | 2026-03-09 | 2026-03-11 | March 2026 Ethiopia floods | Ethiopia | ETH | Southern Nations, Omo basin | riverine | Belg season rainfall | - | - | Orange | 6.17 | 37.26 | gdacs | curated |
 | 2026-03-10 | 2026-03-10 | QLD Central Coast Flood | Australia | AUS | - | unclassified | not recorded by source | - | - | - | -26.55 | 133.45 | country | ifrc |
 | 2026-03-11 | 2026-03-11 | Tucumán | Argentina | ARG | - | unclassified | not recorded by source | - | - | - | -38.4 | -63.6 | country | ifrc |
@@ -512,6 +547,7 @@
 | 2026-03-25 | 2026-04-14 | 2026 Afghanistan floods | Afghanistan | AFG | Helmand, Farah | flash | Spring rains on bare catchments | - | - | Orange | 32.1 | 63.95 | gdacs | curated |
 | 2026-03-25 | 2026-03-25 | Floods in Bukama Territory, Haut Lomami Province | Democratic Republic of Congo | COD | - | unclassified | not recorded by source | - | - | - | -4.05 | 21.75 | country | ifrc |
 | 2026-03-27 | 2026-03-29 | 2026 Dagestan flood | Russia | RUS | Makhachkala, coastal Dagestan | flash | Anomalous rainfall and landslides | 7 | Largest in the region in 100 yr | - | 42.98 | 47.5 | place | curated |
+| 2026-04-03 | 2026-04-30 | Michigan floods, 3 April 2026 | United States | USA | Alcona, Alpena, Antrim, Arenac | snowmelt | Heavy rain on snowpack | - | $446m damage | - | 44.882 | -84.879 | area | noaa |
 | 2026-04-05 | 2026-04-05 | Floods in Kahele Territory, South Kivu Province, Democratic Republic of Congo | Democratic Republic of Congo | COD | - | unclassified | not recorded by source | - | - | - | -4.05 | 21.75 | country | ifrc |
 | 2026-04-07 | 2026-04-07 | Floods in the town of Kindu, Maniema province in the DRC | Democratic Republic of Congo | COD | - | unclassified | not recorded by source | - | - | - | -4.05 | 21.75 | country | ifrc |
 | 2026-04-15 | 2026-04-15 | Floods in the province of Tshopo in the Democratic Republic of Congo | Democratic Republic of Congo | COD | - | unclassified | not recorded by source | - | - | - | -4.05 | 21.75 | country | ifrc |
@@ -526,8 +562,10 @@
 | 2026-05-25 | 2026-05-25 | Afghanistan Flash Floods- May-2026 | Afghanistan | AFG | - | unclassified | not recorded by source | - | - | - | 33.95 | 67.7 | country | ifrc |
 | 2026-06-01 | 2026-09-30 | 2026 Chittagong floods | Bangladesh | BGD | Satkania, Banshkhali, Cox's Bazar | compound | Monsoon rain plus upstream hill torrents | 50+ | 800,000+ affected | - | 22.1 | 92.0 | area | curated |
 | 2026-06-06 | 2026-07-14 | June 2026 northwest China floods | China | CHN | Gansu, upper Yellow River | riverine | Heavy early-season rainfall | - | - | Orange | 35.7 | 103.28 | gdacs | curated |
+| 2026-06-13 | 2026-06-14 | Missouri floods, 13 June 2026 | United States | USA | Barry, Barton, Dallas, Douglas | compound | Heavy rain | 5 | 1 injured | - | 37.35 | -93.331 | area | noaa |
 | 2026-06-25 | 2026-06-30 | 2026 Ghana floods | Ghana | GHA | Accra, Weija, Spintex | pluvial-urban | Intense rain on a choked drainage network | - | - | - | 5.6 | -0.19 | place | curated |
 | 2026-06-27 | 2026-06-27 | Heavy Rain and Floods in Samegrelo and Zemo Svaneti Region | Georgia | GEO | - | unclassified | not recorded by source | - | - | - | 42.3 | 43.3 | country | ifrc |
+| 2026-06-27 | 2026-06-28 | Kentucky floods, 27 June 2026 | United States | USA | Barren, Bullitt, Butler, Clinton | flash | Heavy rain | 5 | 1 injured | - | 37.597 | -85.433 | area | noaa |
 | 2026-06-29 | 2026-06-29 | Benin flood, June 2026 | Benin | BEN | - | unclassified | not recorded by source | - | - | - | 9.3 | 2.35 | country | ifrc |
 | 2026-07-01 | 2026-07-01 | Flooding Caused by Heavy Rainfall | Lao People's Democratic Republic | LAO | - | unclassified | not recorded by source | - | - | - | 18.25 | 103.85 | country | ifrc |
 | 2026-07-01 | 2026-07-01 | Typhoon No. 1 (Maysak) and Floods | Viet Nam | VNM | - | unclassified | not recorded by source | - | - | - | 15.8 | 105.8 | country | ifrc |
@@ -535,7 +573,9 @@
 | 2026-07-02 | 2026-07-02 | Rise in the levels of the Paraná River due to the opening of Itaipu gates | Paraguay | PRY | - | unclassified | not recorded by source | - | - | - | -23.45 | -58.45 | country | ifrc |
 | 2026-07-03 | 2026-07-03 | PAN: Flood -07-2026 Caused by heavy rains | Panama | PAN | - | unclassified | not recorded by source | - | - | - | 8.45 | -80.1 | country | ifrc |
 | 2026-07-11 | 2026-07-11 | TJK: Flood and Mudflow Ayni district | Tajikistan | TJK | - | unclassified | not recorded by source | - | - | - | 38.85 | 71.25 | country | ifrc |
+| 2026-07-13 | 2026-07-25 | Texas floods, 13 July 2026 | United States | USA | Bandera, Bexar, Blanco, Comal | flash | Heavy rain | 3 | $172m damage | - | 29.772 | -99.202 | area | noaa |
 | 2026-07-16 | 2026-07-16 | Heavy Rainfall, Flash Floods and Landslides in Northern Viet Nam | Viet Nam | VNM | - | unclassified | not recorded by source | - | - | - | 15.8 | 105.8 | country | ifrc |
+| 2026-07-17 | 2026-07-22 | Utah floods, 17 July 2026 | United States | USA | Beaver, Emery, Iron, Kane | flash | Heavy rain over a burn scar | 5 | 5 injured; $26m damage | - | 38.053 | -112.369 | area | noaa |
 | 2026-07-19 | 2026-08-10 | 2026 Assam floods | India | IND | Sivasagar, Jorhat, Golaghat; Nagaland | compound | Cloudburst over Mon district plus monsoon surge | 100+ | 700,000+ displaced | - | 26.8 | 94.3 | area | curated |
 | 2026-07-20 | 2026-07-20 | Afghanistan: Nuristan Flood, 2026 | Afghanistan | AFG | - | unclassified | not recorded by source | - | - | - | 33.95 | 67.7 | country | ifrc |
 | 2026-07-25 | 2026-07-31 | July 2026 Yangtze floods | China | CHN | Hubei, Three Gorges reach | riverine | Record meiyu rainfall | - | - | Red | 30.83 | 110.97 | gdacs | curated |
@@ -547,6 +587,7 @@
 | 2026-08-13 | 2026-08-18 | 2026 Chiba flood | Japan | JPN | Chiba Prefecture, Kanto | flash | Record torrential rainband | 13+ | 30 injured | - | 35.5 | 140.2 | place | curated |
 | 2026-08-14 | 2026-08-14 | Nigeria: Flood – Lafia, Nasarawa State | Nigeria | NGA | - | unclassified | not recorded by source | - | - | - | 9.05 | 8.65 | country | ifrc |
 | 2026-08-15 | 2026-08-15 | Floods due to the passage of Tropical Waves | Costa Rica | CRI | - | unclassified | not recorded by source | - | - | - | 9.65 | -84.25 | country | ifrc |
+| 2026-08-15 | 2026-08-16 | Hawaii floods, 15 August 2026 | United States | USA | Hawaii, Honolulu, Kauai, Maui | compound | Tropical system rainfall | 2 | 1 injured; $140m damage | - | 21.174 | -157.35 | area | noaa |
 | 2026-08-16 | 2026-08-16 | Bocas del Toro Floods | Panama | PAN | - | unclassified | not recorded by source | - | - | - | 8.45 | -80.1 | country | ifrc |
 | 2026-08-17 | 2026-08-17 | Flood – Ondo State, Nigeria | Nigeria | NGA | - | unclassified | not recorded by source | - | - | - | 9.05 | 8.65 | country | ifrc |
 | 2026-08-19 | 2026-08-19 | Liberia : Floods - 08-2026 | Liberia | LBR | - | unclassified | not recorded by source | - | - | - | 6.45 | -9.4 | country | ifrc |

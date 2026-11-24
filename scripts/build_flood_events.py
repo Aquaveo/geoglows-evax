@@ -13,6 +13,7 @@ import csv
 import json
 import sys
 from datetime import date, timedelta
+from math import cos, hypot, radians
 from pathlib import Path
 
 # flood_type vocabulary -- the dominant generating mechanism, not the weather:
@@ -463,6 +464,49 @@ def duplicate_of(ev: dict, curated: list[list]) -> str | None:
     return best
 
 
+def km_between(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
+    dy = (lat2 - lat1) * 111.0
+    dx = (lon2 - lon1) * 111.0 * cos(radians((lat1 + lat2) / 2))
+    return hypot(dx, dy)
+
+
+# How far from an existing row a NOAA episode may sit and still be the same
+# flood, by how well that row is located. A country centroid carries no usable
+# position, so those are matched on dates alone.
+MATCH_KM = {"place": 150, "area": 400, "basin": 800, "gdacs": 300}
+
+
+def noaa_duplicate_of(ep: dict, rows: list[list]) -> str | None:
+    """The existing event this NOAA episode restates, if any.
+
+    Within one country, country overlap is no evidence at all -- two US floods
+    in the same week are routinely 3,000 km apart -- so this matches on
+    distance instead, with the radius scaled to how precisely the existing row
+    is placed, plus the NOAA episode's own spread.
+
+    The spread term matters: Hurricane Ian is pinned at Fort Myers, but NOAA's
+    Florida episode for it is a statewide centroid several hundred km away.
+    Comparing a point to a point misses it; comparing the regions they each
+    stand for does not.
+    """
+    pad = timedelta(days=3)
+    e_start, e_end = date.fromisoformat(ep["start"]), date.fromisoformat(ep["end"])
+    for r in rows:
+        if "USA" not in r[ISOS].split(";"):
+            continue
+        if not (date.fromisoformat(r[START]) - pad <= e_end
+                and e_start <= date.fromisoformat(r[END]) + pad):
+            continue
+        if r[CSRC] == "country":
+            return r[2]
+        if r[LAT] is None:
+            continue
+        reach = MATCH_KM.get(r[CSRC], 300) + ep.get("spread_km", 0)
+        if km_between(ep["lat"], ep["lon"], r[LAT], r[LON]) <= reach:
+            return r[2]
+    return None
+
+
 def main() -> int:
     out_dir = Path(__file__).resolve().parent.parent
     coords = json.loads((out_dir / "scripts" / "flood_event_coords.json").read_text())
@@ -517,6 +561,35 @@ def main() -> int:
         (out_dir / "scripts" / "ifrc_merge_audit.json").write_text(
             json.dumps(audit, indent=1) + "\n")
 
+    # Merge the significant US episodes from NOAA Storm Events.
+    noaa_path = out_dir / "scripts" / "noaa_flood_events.json"
+    noaa_audit, noaa_added = [], 0
+    if noaa_path.exists():
+        existing = list(rows)
+        for ep in json.loads(noaa_path.read_text()):
+            dup = noaa_duplicate_of(ep, existing)
+            noaa_audit.append({"episode_id": ep["episode_id"], "start": ep["start"],
+                               "name": ep["name"], "deaths": ep["deaths"],
+                               "merged_as": None if dup else "new",
+                               "duplicate_of": dup})
+            if dup:
+                continue
+            sev = []
+            if ep["injuries"]:
+                sev.append(f"{ep['injuries']:,} injured")
+            if ep["damage_usd"] >= 1e6:
+                sev.append(f"${ep['damage_usd'] / 1e6:,.0f}m damage")
+            where = ", ".join(ep["counties"][:4]) or ", ".join(ep["states"])
+            rows.append([
+                ep["start"], ep["end"], ep["name"], "United States", "USA",
+                where, ep["flood_type"], ep["cause"],
+                str(ep["deaths"]) if ep["deaths"] else "", "; ".join(sev), "",
+                ep["lat"], ep["lon"], ep["precision"], "noaa",
+            ])
+            noaa_added += 1
+        (out_dir / "scripts" / "noaa_merge_audit.json").write_text(
+            json.dumps(noaa_audit, indent=1) + "\n")
+
     rows.sort(key=lambda r: (r[START], r[2]))
 
     problems = [r for r in rows if r[LAT] is not None and not in_country(r[LAT], r[LON], r[ISOS])]
@@ -540,16 +613,27 @@ def main() -> int:
     md_path = out_dir / "flood-events-2021-2026.md"
     with md_path.open("w", encoding="utf-8") as fh:
         fh.write("# Global flood events, 26 Oct 2021 - 26 Oct 2026\n\n")
+        n_ifrc = sum(1 for r in rows if r[SRC] == "ifrc")
+        n_noaa = sum(1 for r in rows if r[SRC] == "noaa")
         fh.write(
-            f"{len(rows)} events from two registers, which are not equivalent "
+            f"{len(rows)} events from three registers, which are not equivalent "
             f"and should usually be filtered apart on `source`.\n\n"
-            f"- **curated ({len(cur)})** - GDACS/GloFAS plus Wikipedia. Carries "
-            "flood type, cause, death tolls and a located coordinate.\n"
-            f"- **ifrc ({len(rows) - len(cur)})** - IFRC GO operations register, "
+            f"- **curated ({len(cur)})** - GDACS/GloFAS plus Wikipedia, global. "
+            "Carries flood type, cause, death tolls and a located coordinate.\n"
+            f"- **ifrc ({n_ifrc})** - IFRC GO operations register, "
             "bulk-imported. Broad country-and-date coverage, especially in "
             "Africa, Central America and small island states, but the source "
             "records no flood type, no cause, no death toll and no location "
-            "below country level. Those rows are coverage, not detail.\n\n")
+            "below country level. Those rows are coverage, not detail.\n"
+            f"- **noaa ({n_noaa})** - NOAA Storm Events, United States only, "
+            "public domain. The richest rows here: flood type and cause come "
+            "from NOAA's own fields and the coordinate is a real event "
+            "centroid. Only episodes with at least 3 deaths or $50m in damage "
+            "are included, out of 8,065 in the window, so the US is not "
+            "over-represented by virtue of reporting better than anywhere "
+            "else.\n\n"
+            "US rows therefore come from two registers at different severity "
+            "floors; do not read US flood frequency off this table.\n\n")
         fh.write("| Start | End | Event | Countries | ISO3 | Region / basin | Type | Cause | Deaths | Displaced / affected | GDACS | Lat | Lon | Coord | Source |\n")
         fh.write("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n")
         for r in rows:
@@ -575,7 +659,13 @@ def main() -> int:
         print(f"IFRC GO: {len(audit)} records, {dupes} matched a curated event, "
               f"{collapsed} collapsed as same-day twins, {added} added "
               "-> scripts/ifrc_merge_audit.json")
-    tally("by flood_type (curated only)", lambda r: r[6], cur)
+    if noaa_audit:
+        nd = sum(1 for a in noaa_audit if a["duplicate_of"])
+        print(f"NOAA: {len(noaa_audit)} episodes above threshold, {nd} matched an "
+              f"existing event, {noaa_added} added -> scripts/noaa_merge_audit.json")
+    classified = [r for r in rows if r[6] and r[6] != "unclassified"]
+    tally("by flood_type (classified rows: curated + noaa)", lambda r: r[6], classified)
+    tally("by source", lambda r: r[SRC], rows)
     tally("by coord_source", lambda r: r[CSRC], rows)
     gd = sum(1 for r in cur if r[10])
     print(f"detected by GDACS/GloFAS: {gd}/{len(cur)} curated "

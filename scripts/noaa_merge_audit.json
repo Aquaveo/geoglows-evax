@@ -1,0 +1,490 @@
+[
+ {
+  "episode_id": "164514",
+  "start": "2021-11-12",
+  "name": "Washington floods, 12 November 2021",
+  "deaths": 1,
+  "merged_as": null,
+  "duplicate_of": "2021 Pacific Northwest floods"
+ },
+ {
+  "episode_id": "168231",
+  "start": "2022-03-22",
+  "name": "Alabama floods, 22 March 2022",
+  "deaths": 3,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "169771",
+  "start": "2022-06-13",
+  "name": "Wisconsin floods, 13 June 2022",
+  "deaths": 3,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "170069",
+  "start": "2022-07-21",
+  "name": "New Mexico floods, 21 July 2022",
+  "deaths": 3,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "172018",
+  "start": "2022-07-26",
+  "name": "Missouri floods, 26 July 2022",
+  "deaths": 2,
+  "merged_as": null,
+  "duplicate_of": "July-August 2022 United States floods"
+ },
+ {
+  "episode_id": "172563",
+  "start": "2022-07-27",
+  "name": "Kentucky floods, 27 July 2022",
+  "deaths": 40,
+  "merged_as": null,
+  "duplicate_of": "2022 Appalachian floods"
+ },
+ {
+  "episode_id": "173247",
+  "start": "2022-08-21",
+  "name": "Texas floods, 21 August 2022",
+  "deaths": 1,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "174569",
+  "start": "2022-09-27",
+  "name": "Florida floods, 27 September 2022",
+  "deaths": 6,
+  "merged_as": null,
+  "duplicate_of": "Hurricane Ian"
+ },
+ {
+  "episode_id": "175023",
+  "start": "2022-11-08",
+  "name": "California floods, 8 November 2022",
+  "deaths": 3,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "177003",
+  "start": "2023-01-01",
+  "name": "California floods, 1 January 2023",
+  "deaths": 3,
+  "merged_as": null,
+  "duplicate_of": "2022-2023 California floods"
+ },
+ {
+  "episode_id": "177450",
+  "start": "2023-01-01",
+  "name": "California floods, 1 January 2023",
+  "deaths": 0,
+  "merged_as": null,
+  "duplicate_of": "2022-2023 California floods"
+ },
+ {
+  "episode_id": "179034",
+  "start": "2023-03-21",
+  "name": "Arizona floods, 21 March 2023",
+  "deaths": 3,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "178556",
+  "start": "2023-03-23",
+  "name": "Missouri floods, 23 March 2023",
+  "deaths": 3,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "179586",
+  "start": "2023-04-12",
+  "name": "Michigan floods, 12 April 2023",
+  "deaths": 0,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "184328",
+  "start": "2023-07-02",
+  "name": "Illinois floods, 2 July 2023",
+  "deaths": 0,
+  "merged_as": null,
+  "duplicate_of": "July 2023 Chicago area flood"
+ },
+ {
+  "episode_id": "182143",
+  "start": "2023-07-09",
+  "name": "Vermont floods, 9 July 2023",
+  "deaths": 2,
+  "merged_as": null,
+  "duplicate_of": "July 2023 Northeastern US floods"
+ },
+ {
+  "episode_id": "180829",
+  "start": "2023-07-15",
+  "name": "Pennsylvania floods, 15 July 2023",
+  "deaths": 7,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "184940",
+  "start": "2023-08-19",
+  "name": "California floods, 19 August 2023",
+  "deaths": 0,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "183571",
+  "start": "2023-09-17",
+  "name": "Illinois floods, 17 September 2023",
+  "deaths": 0,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "186788",
+  "start": "2023-11-20",
+  "name": "Alaska floods, 20 November 2023",
+  "deaths": 6,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "188407",
+  "start": "2024-01-13",
+  "name": "Maine floods, 13 January 2024",
+  "deaths": 0,
+  "merged_as": null,
+  "duplicate_of": "2024 Portland, Maine flood"
+ },
+ {
+  "episode_id": "191899",
+  "start": "2024-06-20",
+  "name": "Iowa floods, 20 June 2024",
+  "deaths": 2,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "191894",
+  "start": "2024-06-20",
+  "name": "South Dakota floods, 20 June 2024",
+  "deaths": 1,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "194347",
+  "start": "2024-07-10",
+  "name": "Vermont floods, 10 July 2024",
+  "deaths": 3,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "195718",
+  "start": "2024-08-09",
+  "name": "New York floods, 9 August 2024",
+  "deaths": 0,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "196195",
+  "start": "2024-08-18",
+  "name": "Connecticut floods, 18 August 2024",
+  "deaths": 3,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "196874",
+  "start": "2024-09-11",
+  "name": "Louisiana floods, 11 September 2024",
+  "deaths": 0,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "196694",
+  "start": "2024-09-25",
+  "name": "North Carolina floods, 25 September 2024",
+  "deaths": 77,
+  "merged_as": null,
+  "duplicate_of": "Hurricane Helene"
+ },
+ {
+  "episode_id": "195887",
+  "start": "2024-09-25",
+  "name": "Tennessee floods, 25 September 2024",
+  "deaths": 17,
+  "merged_as": null,
+  "duplicate_of": "Hurricane Helene"
+ },
+ {
+  "episode_id": "195584",
+  "start": "2024-09-26",
+  "name": "Virginia floods, 26 September 2024",
+  "deaths": 1,
+  "merged_as": null,
+  "duplicate_of": "Hurricane Helene"
+ },
+ {
+  "episode_id": "195886",
+  "start": "2024-09-26",
+  "name": "Virginia floods, 26 September 2024",
+  "deaths": 0,
+  "merged_as": null,
+  "duplicate_of": "Hurricane Helene"
+ },
+ {
+  "episode_id": "195468",
+  "start": "2024-09-27",
+  "name": "North Carolina floods, 27 September 2024",
+  "deaths": 3,
+  "merged_as": null,
+  "duplicate_of": "Hurricane Helene"
+ },
+ {
+  "episode_id": "197213",
+  "start": "2024-10-09",
+  "name": "Florida floods, 9 October 2024",
+  "deaths": 0,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "195881",
+  "start": "2024-10-19",
+  "name": "New Mexico floods, 19 October 2024",
+  "deaths": 2,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "196444",
+  "start": "2024-11-04",
+  "name": "Missouri floods, 4 November 2024",
+  "deaths": 4,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "196734",
+  "start": "2024-11-04",
+  "name": "Missouri floods, 4 November 2024",
+  "deaths": 3,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "199803",
+  "start": "2025-02-15",
+  "name": "Kentucky floods, 15 February 2025",
+  "deaths": 6,
+  "merged_as": null,
+  "duplicate_of": "February 2025 North American storm complex"
+ },
+ {
+  "episode_id": "204261",
+  "start": "2025-02-15",
+  "name": "Kentucky floods, 15 February 2025",
+  "deaths": 7,
+  "merged_as": null,
+  "duplicate_of": "February 2025 North American storm complex"
+ },
+ {
+  "episode_id": "199157",
+  "start": "2025-02-15",
+  "name": "West Virginia floods, 15 February 2025",
+  "deaths": 3,
+  "merged_as": null,
+  "duplicate_of": "February 2025 North American storm complex"
+ },
+ {
+  "episode_id": "200858",
+  "start": "2025-03-27",
+  "name": "Texas floods, 27 March 2025",
+  "deaths": 3,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "201140",
+  "start": "2025-04-03",
+  "name": "Kentucky floods, 3 April 2025",
+  "deaths": 3,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "204035",
+  "start": "2025-06-11",
+  "name": "Texas floods, 11 June 2025",
+  "deaths": 13,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "204840",
+  "start": "2025-06-14",
+  "name": "West Virginia floods, 14 June 2025",
+  "deaths": 9,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "205003",
+  "start": "2025-07-01",
+  "name": "Texas floods, 1 July 2025",
+  "deaths": 6,
+  "merged_as": null,
+  "duplicate_of": "July 2025 Central Texas floods"
+ },
+ {
+  "episode_id": "204934",
+  "start": "2025-07-04",
+  "name": "Texas floods, 4 July 2025",
+  "deaths": 117,
+  "merged_as": null,
+  "duplicate_of": "July 2025 Central Texas floods"
+ },
+ {
+  "episode_id": "204671",
+  "start": "2025-07-06",
+  "name": "North Carolina floods, 6 July 2025",
+  "deaths": 6,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "202810",
+  "start": "2025-07-08",
+  "name": "New Mexico floods, 8 July 2025",
+  "deaths": 3,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "203833",
+  "start": "2025-07-25",
+  "name": "Illinois floods, 25 July 2025",
+  "deaths": 0,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "205295",
+  "start": "2025-08-09",
+  "name": "Wisconsin floods, 9 August 2025",
+  "deaths": 2,
+  "merged_as": null,
+  "duplicate_of": "2025 Milwaukee area floods"
+ },
+ {
+  "episode_id": "206260",
+  "start": "2025-08-17",
+  "name": "Illinois floods, 17 August 2025",
+  "deaths": 0,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "207295",
+  "start": "2025-09-25",
+  "name": "Arizona floods, 25 September 2025",
+  "deaths": 4,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "210078",
+  "start": "2026-03-04",
+  "name": "Indiana floods, 4 March 2026",
+  "deaths": 4,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "210954",
+  "start": "2026-03-20",
+  "name": "Hawaii floods, 20 March 2026",
+  "deaths": 0,
+  "merged_as": null,
+  "duplicate_of": "March 2026 Hawaii floods"
+ },
+ {
+  "episode_id": "213286",
+  "start": "2026-04-03",
+  "name": "Michigan floods, 3 April 2026",
+  "deaths": 0,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "213168",
+  "start": "2026-06-13",
+  "name": "Missouri floods, 13 June 2026",
+  "deaths": 5,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "215973",
+  "start": "2026-06-27",
+  "name": "Kentucky floods, 27 June 2026",
+  "deaths": 5,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "215718",
+  "start": "2026-07-13",
+  "name": "Texas floods, 13 July 2026",
+  "deaths": 3,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "215958",
+  "start": "2026-07-17",
+  "name": "Utah floods, 17 July 2026",
+  "deaths": 5,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "215142",
+  "start": "2026-08-12",
+  "name": "Indiana floods, 12 August 2026",
+  "deaths": 3,
+  "merged_as": null,
+  "duplicate_of": "2026 Indiana floods"
+ },
+ {
+  "episode_id": "215448",
+  "start": "2026-08-15",
+  "name": "Hawaii floods, 15 August 2026",
+  "deaths": 2,
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
+  "episode_id": "217585",
+  "start": "2026-08-29",
+  "name": "Arizona floods, 29 August 2026",
+  "deaths": 3,
+  "merged_as": null,
+  "duplicate_of": "2026 Grand Canyon flood"
+ }
+]

@@ -1,0 +1,1565 @@
+[
+ {
+  "cause": "Heavy rain on snowpack",
+  "counties": [
+   "Clallam",
+   "Lewis",
+   "San Juan",
+   "Skagit",
+   "Snohomish",
+   "Whatcom"
+  ],
+  "damage_usd": 54921000,
+  "deaths": 1,
+  "end": "2021-11-19",
+  "episode_id": "164514",
+  "events": 6,
+  "flood_type": "snowmelt",
+  "injuries": 0,
+  "lat": 48.106,
+  "lon": -122.273,
+  "name": "Washington floods, 12 November 2021",
+  "precision": "area",
+  "spread_km": 168,
+  "start": "2021-11-12",
+  "states": [
+   "Washington"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Calhoun",
+   "Jefferson",
+   "Shelby",
+   "Talladega",
+   "Tuscaloosa"
+  ],
+  "damage_usd": 0,
+  "deaths": 3,
+  "end": "2022-03-23",
+  "episode_id": "168231",
+  "events": 5,
+  "flood_type": "flash",
+  "injuries": 0,
+  "lat": 33.392,
+  "lon": -86.727,
+  "name": "Alabama floods, 22 March 2022",
+  "precision": "area",
+  "spread_km": 92,
+  "start": "2022-03-22",
+  "states": [
+   "Alabama"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Milwaukee"
+  ],
+  "damage_usd": 0,
+  "deaths": 3,
+  "end": "2022-06-13",
+  "episode_id": "169771",
+  "events": 1,
+  "flood_type": "riverine",
+  "injuries": 0,
+  "lat": 42.978,
+  "lon": -87.947,
+  "name": "Wisconsin floods, 13 June 2022",
+  "precision": "place",
+  "spread_km": 0,
+  "start": "2022-06-13",
+  "states": [
+   "Wisconsin"
+  ]
+ },
+ {
+  "cause": "Heavy rain over a burn scar",
+  "counties": [
+   "Mora",
+   "San Miguel"
+  ],
+  "damage_usd": 2500000,
+  "deaths": 3,
+  "end": "2022-07-21",
+  "episode_id": "170069",
+  "events": 2,
+  "flood_type": "flash",
+  "injuries": 0,
+  "lat": 35.955,
+  "lon": -105.42,
+  "name": "New Mexico floods, 21 July 2022",
+  "precision": "place",
+  "spread_km": 13,
+  "start": "2022-07-21",
+  "states": [
+   "New Mexico"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Audrain",
+   "Lincoln",
+   "Montgomery",
+   "St. Charles",
+   "St. Louis",
+   "St. Louis (C)"
+  ],
+  "damage_usd": 145075000,
+  "deaths": 2,
+  "end": "2022-07-26",
+  "episode_id": "172018",
+  "events": 7,
+  "flood_type": "flash",
+  "injuries": 0,
+  "lat": 38.908,
+  "lon": -91.167,
+  "name": "Missouri floods, 26 July 2022",
+  "precision": "area",
+  "spread_km": 89,
+  "start": "2022-07-26",
+  "states": [
+   "Missouri"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Bell",
+   "Breathitt",
+   "Clay",
+   "Estill",
+   "Floyd",
+   "Harlan"
+  ],
+  "damage_usd": 35000,
+  "deaths": 40,
+  "end": "2022-07-30",
+  "episode_id": "172563",
+  "events": 29,
+  "flood_type": "flash",
+  "injuries": 0,
+  "lat": 37.37,
+  "lon": -83.274,
+  "name": "Kentucky floods, 27 July 2022",
+  "precision": "area",
+  "spread_km": 86,
+  "start": "2022-07-27",
+  "states": [
+   "Kentucky"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Dallas",
+   "Ellis",
+   "Johnson",
+   "Kaufman",
+   "Tarrant",
+   "Van Zandt"
+  ],
+  "damage_usd": 1352720000,
+  "deaths": 1,
+  "end": "2022-08-22",
+  "episode_id": "173247",
+  "events": 34,
+  "flood_type": "flash",
+  "injuries": 0,
+  "lat": 32.672,
+  "lon": -96.842,
+  "name": "Texas floods, 21 August 2022",
+  "precision": "area",
+  "spread_km": 91,
+  "start": "2022-08-21",
+  "states": [
+   "Texas"
+  ]
+ },
+ {
+  "cause": "Tropical system rainfall",
+  "counties": [
+   "Brevard",
+   "Indian River",
+   "Lake",
+   "Martin",
+   "Okeechobee",
+   "Orange"
+  ],
+  "damage_usd": 1044000000,
+  "deaths": 6,
+  "end": "2022-09-30",
+  "episode_id": "174569",
+  "events": 18,
+  "flood_type": "compound",
+  "injuries": 0,
+  "lat": 28.378,
+  "lon": -81.038,
+  "name": "Florida floods, 27 September 2022",
+  "precision": "area",
+  "spread_km": 156,
+  "start": "2022-09-27",
+  "states": [
+   "Florida"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Orange",
+   "Riverside",
+   "San Bernardino",
+   "San Diego"
+  ],
+  "damage_usd": 10000,
+  "deaths": 3,
+  "end": "2022-11-08",
+  "episode_id": "175023",
+  "events": 14,
+  "flood_type": "compound",
+  "injuries": 0,
+  "lat": 33.855,
+  "lon": -117.268,
+  "name": "California floods, 8 November 2022",
+  "precision": "area",
+  "spread_km": 121,
+  "start": "2022-11-08",
+  "states": [
+   "California"
+  ]
+ },
+ {
+  "cause": "Dam or levee failure",
+  "counties": [
+   "Sacramento"
+  ],
+  "damage_usd": 134000000,
+  "deaths": 3,
+  "end": "2023-01-01",
+  "episode_id": "177003",
+  "events": 4,
+  "flood_type": "dam-failure",
+  "injuries": 0,
+  "lat": 38.392,
+  "lon": -121.284,
+  "name": "California floods, 1 January 2023",
+  "precision": "place",
+  "spread_km": 17,
+  "start": "2023-01-01",
+  "states": [
+   "California"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Colusa",
+   "Glenn",
+   "Sacramento",
+   "San Joaquin",
+   "Tehama",
+   "Yolo"
+  ],
+  "damage_usd": 272190000,
+  "deaths": 0,
+  "end": "2023-01-17",
+  "episode_id": "177450",
+  "events": 6,
+  "flood_type": "riverine",
+  "injuries": 0,
+  "lat": 39.164,
+  "lon": -122.08,
+  "name": "California floods, 1 January 2023",
+  "precision": "area",
+  "spread_km": 147,
+  "start": "2023-01-01",
+  "states": [
+   "California"
+  ]
+ },
+ {
+  "cause": "Heavy rain on snowpack",
+  "counties": [
+   "Apache",
+   "Coconino",
+   "Gila",
+   "Navajo",
+   "Yavapai"
+  ],
+  "damage_usd": 0,
+  "deaths": 3,
+  "end": "2023-03-26",
+  "episode_id": "179034",
+  "events": 9,
+  "flood_type": "snowmelt",
+  "injuries": 0,
+  "lat": 34.695,
+  "lon": -111.087,
+  "name": "Arizona floods, 21 March 2023",
+  "precision": "area",
+  "spread_km": 172,
+  "start": "2023-03-21",
+  "states": [
+   "Arizona"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Barry",
+   "Camden",
+   "Christian",
+   "Dent",
+   "Douglas",
+   "Greene"
+  ],
+  "damage_usd": 28000,
+  "deaths": 3,
+  "end": "2023-03-25",
+  "episode_id": "178556",
+  "events": 90,
+  "flood_type": "compound",
+  "injuries": 2,
+  "lat": 37.045,
+  "lon": -92.86,
+  "name": "Missouri floods, 23 March 2023",
+  "precision": "area",
+  "spread_km": 163,
+  "start": "2023-03-23",
+  "states": [
+   "Missouri"
+  ]
+ },
+ {
+  "cause": "Heavy rain on snowpack",
+  "counties": [
+   "Baraga",
+   "Delta",
+   "Dickinson",
+   "Gogebic",
+   "Houghton",
+   "Iron"
+  ],
+  "damage_usd": 56930000,
+  "deaths": 0,
+  "end": "2023-04-25",
+  "episode_id": "179586",
+  "events": 9,
+  "flood_type": "snowmelt",
+  "injuries": 0,
+  "lat": 46.387,
+  "lon": -88.128,
+  "name": "Michigan floods, 12 April 2023",
+  "precision": "area",
+  "spread_km": 202,
+  "start": "2023-04-12",
+  "states": [
+   "Michigan"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Cook",
+   "Du Page",
+   "Will"
+  ],
+  "damage_usd": 500000000,
+  "deaths": 0,
+  "end": "2023-07-02",
+  "episode_id": "184328",
+  "events": 4,
+  "flood_type": "flash",
+  "injuries": 0,
+  "lat": 41.843,
+  "lon": -87.865,
+  "name": "Illinois floods, 2 July 2023",
+  "precision": "place",
+  "spread_km": 30,
+  "start": "2023-07-02",
+  "states": [
+   "Illinois"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Caledonia",
+   "Essex",
+   "Orleans",
+   "Washington",
+   "Windsor"
+  ],
+  "damage_usd": 137106000,
+  "deaths": 2,
+  "end": "2023-07-11",
+  "episode_id": "182143",
+  "events": 10,
+  "flood_type": "flash",
+  "injuries": 0,
+  "lat": 44.207,
+  "lon": -72.437,
+  "name": "Vermont floods, 9 July 2023",
+  "precision": "area",
+  "spread_km": 108,
+  "start": "2023-07-09",
+  "states": [
+   "Vermont"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Bucks"
+  ],
+  "damage_usd": 0,
+  "deaths": 7,
+  "end": "2023-07-15",
+  "episode_id": "180829",
+  "events": 2,
+  "flood_type": "flash",
+  "injuries": 0,
+  "lat": 40.297,
+  "lon": -74.894,
+  "name": "Pennsylvania floods, 15 July 2023",
+  "precision": "place",
+  "spread_km": 5,
+  "start": "2023-07-15",
+  "states": [
+   "Pennsylvania"
+  ]
+ },
+ {
+  "cause": "Tropical system rainfall",
+  "counties": [
+   "Inyo",
+   "San Bernardino"
+  ],
+  "damage_usd": 512081000,
+  "deaths": 0,
+  "end": "2023-08-21",
+  "episode_id": "184940",
+  "events": 25,
+  "flood_type": "flash",
+  "injuries": 0,
+  "lat": 35.251,
+  "lon": -116.766,
+  "name": "California floods, 19 August 2023",
+  "precision": "area",
+  "spread_km": 247,
+  "start": "2023-08-19",
+  "states": [
+   "California"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Cook"
+  ],
+  "damage_usd": 50000000,
+  "deaths": 0,
+  "end": "2023-09-18",
+  "episode_id": "183571",
+  "events": 3,
+  "flood_type": "compound",
+  "injuries": 0,
+  "lat": 41.732,
+  "lon": -87.572,
+  "name": "Illinois floods, 17 September 2023",
+  "precision": "place",
+  "spread_km": 19,
+  "start": "2023-09-17",
+  "states": [
+   "Illinois"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Craig Coastal",
+   "Wrangell Channels"
+  ],
+  "damage_usd": 2151000,
+  "deaths": 6,
+  "end": "2023-11-20",
+  "episode_id": "186788",
+  "events": 2,
+  "flood_type": "flash",
+  "injuries": 1,
+  "lat": 56.236,
+  "lon": -133.04,
+  "name": "Alaska floods, 20 November 2023",
+  "precision": "place",
+  "spread_km": 44,
+  "start": "2023-11-20",
+  "states": [
+   "Alaska"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Coastal Cumberland",
+   "Coastal Waldo",
+   "Coastal York",
+   "Cumberland",
+   "Knox",
+   "Lincoln"
+  ],
+  "damage_usd": 76250000,
+  "deaths": 0,
+  "end": "2024-01-13",
+  "episode_id": "188407",
+  "events": 8,
+  "flood_type": "coastal",
+  "injuries": 0,
+  "lat": 43.435,
+  "lon": -70.422,
+  "name": "Maine floods, 13 January 2024",
+  "precision": "place",
+  "spread_km": 29,
+  "start": "2024-01-13",
+  "states": [
+   "Maine"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Buena Vista",
+   "Cherokee",
+   "Clay",
+   "Dickinson",
+   "Ida",
+   "Lyon"
+  ],
+  "damage_usd": 60760000,
+  "deaths": 2,
+  "end": "2024-06-30",
+  "episode_id": "191899",
+  "events": 50,
+  "flood_type": "riverine",
+  "injuries": 0,
+  "lat": 43.006,
+  "lon": -95.945,
+  "name": "Iowa floods, 20 June 2024",
+  "precision": "area",
+  "spread_km": 92,
+  "start": "2024-06-20",
+  "states": [
+   "Iowa"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Aurora",
+   "Bon Homme",
+   "Brookings",
+   "Brule",
+   "Charles Mix",
+   "Clay"
+  ],
+  "damage_usd": 101125000,
+  "deaths": 1,
+  "end": "2024-06-30",
+  "episode_id": "191894",
+  "events": 72,
+  "flood_type": "riverine",
+  "injuries": 0,
+  "lat": 43.445,
+  "lon": -97.277,
+  "name": "South Dakota floods, 20 June 2024",
+  "precision": "area",
+  "spread_km": 188,
+  "start": "2024-06-20",
+  "states": [
+   "South Dakota"
+  ]
+ },
+ {
+  "cause": "Tropical system rainfall",
+  "counties": [
+   "Addison",
+   "Caledonia",
+   "Chittenden",
+   "Essex",
+   "Lamoille",
+   "Orange"
+  ],
+  "damage_usd": 12650000,
+  "deaths": 3,
+  "end": "2024-07-11",
+  "episode_id": "194347",
+  "events": 26,
+  "flood_type": "flash",
+  "injuries": 0,
+  "lat": 44.465,
+  "lon": -72.454,
+  "name": "Vermont floods, 10 July 2024",
+  "precision": "area",
+  "spread_km": 90,
+  "start": "2024-07-10",
+  "states": [
+   "Vermont"
+  ]
+ },
+ {
+  "cause": "Tropical system rainfall",
+  "counties": [
+   "Broome",
+   "Delaware",
+   "Otsego",
+   "Seneca",
+   "Steuben",
+   "Yates"
+  ],
+  "damage_usd": 66328000,
+  "deaths": 0,
+  "end": "2024-08-09",
+  "episode_id": "195718",
+  "events": 40,
+  "flood_type": "flash",
+  "injuries": 0,
+  "lat": 42.241,
+  "lon": -76.815,
+  "name": "New York floods, 9 August 2024",
+  "precision": "area",
+  "spread_km": 168,
+  "start": "2024-08-09",
+  "states": [
+   "New York"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Fairfield",
+   "New Haven"
+  ],
+  "damage_usd": 820000,
+  "deaths": 3,
+  "end": "2024-08-18",
+  "episode_id": "196195",
+  "events": 34,
+  "flood_type": "flash",
+  "injuries": 0,
+  "lat": 41.363,
+  "lon": -73.259,
+  "name": "Connecticut floods, 18 August 2024",
+  "precision": "place",
+  "spread_km": 46,
+  "start": "2024-08-18",
+  "states": [
+   "Connecticut"
+  ]
+ },
+ {
+  "cause": "Tropical system rainfall",
+  "counties": [
+   "Ascension",
+   "Assumption",
+   "Jefferson",
+   "Lafourche",
+   "Orleans",
+   "St. Charles"
+  ],
+  "damage_usd": 128600000,
+  "deaths": 0,
+  "end": "2024-09-12",
+  "episode_id": "196874",
+  "events": 9,
+  "flood_type": "flash",
+  "injuries": 1,
+  "lat": 30.052,
+  "lon": -90.568,
+  "name": "Louisiana floods, 11 September 2024",
+  "precision": "area",
+  "spread_km": 60,
+  "start": "2024-09-11",
+  "states": [
+   "Louisiana"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Alexander",
+   "Avery",
+   "Buncombe",
+   "Burke",
+   "Cabarrus",
+   "Caldwell"
+  ],
+  "damage_usd": 1586326500,
+  "deaths": 77,
+  "end": "2024-09-29",
+  "episode_id": "196694",
+  "events": 56,
+  "flood_type": "compound",
+  "injuries": 0,
+  "lat": 35.572,
+  "lon": -82.142,
+  "name": "North Carolina floods, 25 September 2024",
+  "precision": "area",
+  "spread_km": 144,
+  "start": "2024-09-25",
+  "states": [
+   "North Carolina"
+  ]
+ },
+ {
+  "cause": "Tropical system rainfall",
+  "counties": [
+   "Blount",
+   "Carter",
+   "Cocke",
+   "Greene",
+   "Hamblen",
+   "Hamilton"
+  ],
+  "damage_usd": 151544300,
+  "deaths": 17,
+  "end": "2024-09-29",
+  "episode_id": "195887",
+  "events": 33,
+  "flood_type": "compound",
+  "injuries": 0,
+  "lat": 36.006,
+  "lon": -83.118,
+  "name": "Tennessee floods, 25 September 2024",
+  "precision": "area",
+  "spread_km": 222,
+  "start": "2024-09-25",
+  "states": [
+   "Tennessee"
+  ]
+ },
+ {
+  "cause": "Tropical system rainfall",
+  "counties": [
+   "Bath",
+   "Galax (C)",
+   "Giles",
+   "Grayson",
+   "Pulaski",
+   "Radford (C)"
+  ],
+  "damage_usd": 103975000,
+  "deaths": 1,
+  "end": "2024-09-30",
+  "episode_id": "195584",
+  "events": 14,
+  "flood_type": "compound",
+  "injuries": 0,
+  "lat": 36.897,
+  "lon": -80.996,
+  "name": "Virginia floods, 26 September 2024",
+  "precision": "area",
+  "spread_km": 153,
+  "start": "2024-09-26",
+  "states": [
+   "Virginia"
+  ]
+ },
+ {
+  "cause": "Tropical system rainfall",
+  "counties": [
+   "Norton (C)",
+   "Russell",
+   "Washington",
+   "Wise"
+  ],
+  "damage_usd": 120000000,
+  "deaths": 0,
+  "end": "2024-09-27",
+  "episode_id": "195886",
+  "events": 6,
+  "flood_type": "flash",
+  "injuries": 0,
+  "lat": 36.824,
+  "lon": -82.117,
+  "name": "Virginia floods, 26 September 2024",
+  "precision": "place",
+  "spread_km": 55,
+  "start": "2024-09-26",
+  "states": [
+   "Virginia"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Alleghany",
+   "Ashe",
+   "Watauga",
+   "Wilkes"
+  ],
+  "damage_usd": 374000000,
+  "deaths": 3,
+  "end": "2024-09-28",
+  "episode_id": "195468",
+  "events": 4,
+  "flood_type": "flash",
+  "injuries": 4,
+  "lat": 36.291,
+  "lon": -81.594,
+  "name": "North Carolina floods, 27 September 2024",
+  "precision": "place",
+  "spread_km": 33,
+  "start": "2024-09-27",
+  "states": [
+   "North Carolina"
+  ]
+ },
+ {
+  "cause": "Tropical system rainfall",
+  "counties": [
+   "Brevard",
+   "Indian River",
+   "Lake",
+   "Orange",
+   "Osceola",
+   "Seminole"
+  ],
+  "damage_usd": 295400000,
+  "deaths": 0,
+  "end": "2024-10-10",
+  "episode_id": "197213",
+  "events": 14,
+  "flood_type": "compound",
+  "injuries": 0,
+  "lat": 28.351,
+  "lon": -81.105,
+  "name": "Florida floods, 9 October 2024",
+  "precision": "area",
+  "spread_km": 117,
+  "start": "2024-10-09",
+  "states": [
+   "Florida"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Chaves",
+   "San Miguel"
+  ],
+  "damage_usd": 510500000,
+  "deaths": 2,
+  "end": "2024-10-22",
+  "episode_id": "195881",
+  "events": 8,
+  "flood_type": "compound",
+  "injuries": 0,
+  "lat": 33.688,
+  "lon": -104.625,
+  "name": "New Mexico floods, 19 October 2024",
+  "precision": "area",
+  "spread_km": 227,
+  "start": "2024-10-19",
+  "states": [
+   "New Mexico"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Dent",
+   "Douglas",
+   "Howell",
+   "Oregon",
+   "Ozark",
+   "Phelps"
+  ],
+  "damage_usd": 53562500,
+  "deaths": 4,
+  "end": "2024-11-08",
+  "episode_id": "196444",
+  "events": 34,
+  "flood_type": "compound",
+  "injuries": 0,
+  "lat": 37.152,
+  "lon": -92.075,
+  "name": "Missouri floods, 4 November 2024",
+  "precision": "area",
+  "spread_km": 113,
+  "start": "2024-11-04",
+  "states": [
+   "Missouri"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Crawford",
+   "Iron",
+   "Jefferson",
+   "Reynolds",
+   "St. Louis",
+   "St. Louis (C)"
+  ],
+  "damage_usd": 420000,
+  "deaths": 3,
+  "end": "2024-11-05",
+  "episode_id": "196734",
+  "events": 8,
+  "flood_type": "flash",
+  "injuries": 0,
+  "lat": 38.213,
+  "lon": -90.673,
+  "name": "Missouri floods, 4 November 2024",
+  "precision": "area",
+  "spread_km": 94,
+  "start": "2024-11-04",
+  "states": [
+   "Missouri"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Adair",
+   "Allen",
+   "Anderson",
+   "Casey",
+   "Cumberland",
+   "Hardin"
+  ],
+  "damage_usd": 130000,
+  "deaths": 6,
+  "end": "2025-02-17",
+  "episode_id": "199803",
+  "events": 29,
+  "flood_type": "flash",
+  "injuries": 0,
+  "lat": 37.426,
+  "lon": -85.899,
+  "name": "Kentucky floods, 15 February 2025",
+  "precision": "area",
+  "spread_km": 161,
+  "start": "2025-02-15",
+  "states": [
+   "Kentucky"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Bell",
+   "Breathitt",
+   "Clay",
+   "Estill",
+   "Floyd",
+   "Harlan"
+  ],
+  "damage_usd": 0,
+  "deaths": 7,
+  "end": "2025-02-19",
+  "episode_id": "204261",
+  "events": 106,
+  "flood_type": "compound",
+  "injuries": 0,
+  "lat": 37.233,
+  "lon": -83.353,
+  "name": "Kentucky floods, 15 February 2025",
+  "precision": "area",
+  "spread_km": 139,
+  "start": "2025-02-15",
+  "states": [
+   "Kentucky"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Boone",
+   "Cabell",
+   "Fayette",
+   "Jackson",
+   "Kanawha",
+   "Lincoln"
+  ],
+  "damage_usd": 15000000,
+  "deaths": 3,
+  "end": "2025-02-19",
+  "episode_id": "199157",
+  "events": 64,
+  "flood_type": "riverine",
+  "injuries": 0,
+  "lat": 38.105,
+  "lon": -81.873,
+  "name": "West Virginia floods, 15 February 2025",
+  "precision": "area",
+  "spread_km": 177,
+  "start": "2025-02-15",
+  "states": [
+   "West Virginia"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Cameron",
+   "Hidalgo",
+   "Starr",
+   "Willacy"
+  ],
+  "damage_usd": 157000000,
+  "deaths": 3,
+  "end": "2025-03-30",
+  "episode_id": "200858",
+  "events": 14,
+  "flood_type": "compound",
+  "injuries": 0,
+  "lat": 26.261,
+  "lon": -97.97,
+  "name": "Texas floods, 27 March 2025",
+  "precision": "area",
+  "spread_km": 71,
+  "start": "2025-03-27",
+  "states": [
+   "Texas"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Adair",
+   "Anderson",
+   "Barren",
+   "Bullitt",
+   "Butler",
+   "Casey"
+  ],
+  "damage_usd": 30000,
+  "deaths": 3,
+  "end": "2025-04-06",
+  "episode_id": "201140",
+  "events": 53,
+  "flood_type": "flash",
+  "injuries": 0,
+  "lat": 37.581,
+  "lon": -85.658,
+  "name": "Kentucky floods, 3 April 2025",
+  "precision": "area",
+  "spread_km": 144,
+  "start": "2025-04-03",
+  "states": [
+   "Kentucky"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Atascosa",
+   "Bexar",
+   "Comal",
+   "Gillespie",
+   "Guadalupe",
+   "Hays"
+  ],
+  "damage_usd": 23100000,
+  "deaths": 13,
+  "end": "2025-06-12",
+  "episode_id": "204035",
+  "events": 22,
+  "flood_type": "flash",
+  "injuries": 0,
+  "lat": 29.675,
+  "lon": -98.465,
+  "name": "Texas floods, 11 June 2025",
+  "precision": "area",
+  "spread_km": 107,
+  "start": "2025-06-11",
+  "states": [
+   "Texas"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Ohio"
+  ],
+  "damage_usd": 2500000,
+  "deaths": 9,
+  "end": "2025-06-14",
+  "episode_id": "204840",
+  "events": 2,
+  "flood_type": "flash",
+  "injuries": 0,
+  "lat": 40.09,
+  "lon": -80.64,
+  "name": "West Virginia floods, 14 June 2025",
+  "precision": "place",
+  "spread_km": 4,
+  "start": "2025-06-14",
+  "states": [
+   "West Virginia"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Burnet",
+   "Comal",
+   "Guadalupe",
+   "Travis",
+   "Williamson"
+  ],
+  "damage_usd": 38500000,
+  "deaths": 6,
+  "end": "2025-07-05",
+  "episode_id": "205003",
+  "events": 21,
+  "flood_type": "flash",
+  "injuries": 0,
+  "lat": 30.528,
+  "lon": -98.081,
+  "name": "Texas floods, 1 July 2025",
+  "precision": "area",
+  "spread_km": 99,
+  "start": "2025-07-01",
+  "states": [
+   "Texas"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Bandera",
+   "Kendall",
+   "Kerr",
+   "Llano",
+   "Real"
+  ],
+  "damage_usd": 205000000,
+  "deaths": 117,
+  "end": "2025-07-04",
+  "episode_id": "204934",
+  "events": 23,
+  "flood_type": "flash",
+  "injuries": 0,
+  "lat": 30.035,
+  "lon": -99.283,
+  "name": "Texas floods, 4 July 2025",
+  "precision": "area",
+  "spread_km": 101,
+  "start": "2025-07-04",
+  "states": [
+   "Texas"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Alamance",
+   "Chatham",
+   "Durham",
+   "Hoke",
+   "Moore",
+   "Orange"
+  ],
+  "damage_usd": 38095000,
+  "deaths": 6,
+  "end": "2025-07-07",
+  "episode_id": "204671",
+  "events": 28,
+  "flood_type": "flash",
+  "injuries": 0,
+  "lat": 35.793,
+  "lon": -79.21,
+  "name": "North Carolina floods, 6 July 2025",
+  "precision": "area",
+  "spread_km": 100,
+  "start": "2025-07-06",
+  "states": [
+   "North Carolina"
+  ]
+ },
+ {
+  "cause": "Heavy rain over a burn scar",
+  "counties": [
+   "Lincoln"
+  ],
+  "damage_usd": 50000000,
+  "deaths": 3,
+  "end": "2025-07-08",
+  "episode_id": "202810",
+  "events": 1,
+  "flood_type": "flash",
+  "injuries": 2,
+  "lat": 33.377,
+  "lon": -105.727,
+  "name": "New Mexico floods, 8 July 2025",
+  "precision": "place",
+  "spread_km": 0,
+  "start": "2025-07-08",
+  "states": [
+   "New Mexico"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Cook",
+   "Du Page",
+   "Ogle",
+   "Will",
+   "Winnebago"
+  ],
+  "damage_usd": 200036000,
+  "deaths": 0,
+  "end": "2025-07-26",
+  "episode_id": "203833",
+  "events": 8,
+  "flood_type": "compound",
+  "injuries": 0,
+  "lat": 41.808,
+  "lon": -88.317,
+  "name": "Illinois floods, 25 July 2025",
+  "precision": "area",
+  "spread_km": 77,
+  "start": "2025-07-25",
+  "states": [
+   "Illinois"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Milwaukee",
+   "Ozaukee",
+   "Washington",
+   "Waukesha"
+  ],
+  "damage_usd": 172138000,
+  "deaths": 2,
+  "end": "2025-08-13",
+  "episode_id": "205295",
+  "events": 17,
+  "flood_type": "compound",
+  "injuries": 2,
+  "lat": 43.198,
+  "lon": -88.043,
+  "name": "Wisconsin floods, 9 August 2025",
+  "precision": "place",
+  "spread_km": 43,
+  "start": "2025-08-09",
+  "states": [
+   "Wisconsin"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Cook",
+   "Du Page",
+   "Kane",
+   "Kendall",
+   "Will"
+  ],
+  "damage_usd": 288315000,
+  "deaths": 0,
+  "end": "2025-08-17",
+  "episode_id": "206260",
+  "events": 14,
+  "flood_type": "flash",
+  "injuries": 0,
+  "lat": 41.789,
+  "lon": -87.934,
+  "name": "Illinois floods, 17 August 2025",
+  "precision": "place",
+  "spread_km": 38,
+  "start": "2025-08-17",
+  "states": [
+   "Illinois"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Gila",
+   "Maricopa",
+   "Pinal",
+   "Yuma"
+  ],
+  "damage_usd": 25725000,
+  "deaths": 4,
+  "end": "2025-09-27",
+  "episode_id": "207295",
+  "events": 42,
+  "flood_type": "flash",
+  "injuries": 0,
+  "lat": 33.433,
+  "lon": -111.796,
+  "name": "Arizona floods, 25 September 2025",
+  "precision": "area",
+  "spread_km": 255,
+  "start": "2025-09-25",
+  "states": [
+   "Arizona"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Bartholomew",
+   "Jackson",
+   "Lawrence",
+   "Martin"
+  ],
+  "damage_usd": 115000,
+  "deaths": 4,
+  "end": "2026-03-09",
+  "episode_id": "210078",
+  "events": 4,
+  "flood_type": "riverine",
+  "injuries": 0,
+  "lat": 38.9,
+  "lon": -86.255,
+  "name": "Indiana floods, 4 March 2026",
+  "precision": "place",
+  "spread_km": 56,
+  "start": "2026-03-04",
+  "states": [
+   "Indiana"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Hawaii",
+   "Honolulu",
+   "Maui"
+  ],
+  "damage_usd": 1032100000,
+  "deaths": 0,
+  "end": "2026-03-23",
+  "episode_id": "210954",
+  "events": 5,
+  "flood_type": "flash",
+  "injuries": 10,
+  "lat": 21.112,
+  "lon": -156.969,
+  "name": "Hawaii floods, 20 March 2026",
+  "precision": "area",
+  "spread_km": 251,
+  "start": "2026-03-20",
+  "states": [
+   "Hawaii"
+  ]
+ },
+ {
+  "cause": "Heavy rain on snowpack",
+  "counties": [
+   "Alcona",
+   "Alpena",
+   "Antrim",
+   "Arenac",
+   "Benzie",
+   "Charlevoix"
+  ],
+  "damage_usd": 446000000,
+  "deaths": 0,
+  "end": "2026-04-30",
+  "episode_id": "213286",
+  "events": 25,
+  "flood_type": "snowmelt",
+  "injuries": 0,
+  "lat": 44.882,
+  "lon": -84.879,
+  "name": "Michigan floods, 3 April 2026",
+  "precision": "area",
+  "spread_km": 210,
+  "start": "2026-04-03",
+  "states": [
+   "Michigan"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Barry",
+   "Barton",
+   "Dallas",
+   "Douglas",
+   "Greene",
+   "Jasper"
+  ],
+  "damage_usd": 70000,
+  "deaths": 5,
+  "end": "2026-06-14",
+  "episode_id": "213168",
+  "events": 46,
+  "flood_type": "compound",
+  "injuries": 1,
+  "lat": 37.35,
+  "lon": -93.331,
+  "name": "Missouri floods, 13 June 2026",
+  "precision": "area",
+  "spread_km": 119,
+  "start": "2026-06-13",
+  "states": [
+   "Missouri"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Barren",
+   "Bullitt",
+   "Butler",
+   "Clinton",
+   "Cumberland",
+   "Edmonson"
+  ],
+  "damage_usd": 0,
+  "deaths": 5,
+  "end": "2026-06-28",
+  "episode_id": "215973",
+  "events": 43,
+  "flood_type": "flash",
+  "injuries": 1,
+  "lat": 37.597,
+  "lon": -85.433,
+  "name": "Kentucky floods, 27 June 2026",
+  "precision": "area",
+  "spread_km": 129,
+  "start": "2026-06-27",
+  "states": [
+   "Kentucky"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Bandera",
+   "Bexar",
+   "Blanco",
+   "Comal",
+   "Dimmit",
+   "Edwards"
+  ],
+  "damage_usd": 172130000,
+  "deaths": 3,
+  "end": "2026-07-25",
+  "episode_id": "215718",
+  "events": 83,
+  "flood_type": "flash",
+  "injuries": 0,
+  "lat": 29.772,
+  "lon": -99.202,
+  "name": "Texas floods, 13 July 2026",
+  "precision": "area",
+  "spread_km": 255,
+  "start": "2026-07-13",
+  "states": [
+   "Texas"
+  ]
+ },
+ {
+  "cause": "Heavy rain over a burn scar",
+  "counties": [
+   "Beaver",
+   "Emery",
+   "Iron",
+   "Kane",
+   "Piute",
+   "Sevier"
+  ],
+  "damage_usd": 25860500,
+  "deaths": 5,
+  "end": "2026-07-22",
+  "episode_id": "215958",
+  "events": 25,
+  "flood_type": "flash",
+  "injuries": 5,
+  "lat": 38.053,
+  "lon": -112.369,
+  "name": "Utah floods, 17 July 2026",
+  "precision": "area",
+  "spread_km": 196,
+  "start": "2026-07-17",
+  "states": [
+   "Utah"
+  ]
+ },
+ {
+  "cause": "Heavy rain",
+  "counties": [
+   "Delaware",
+   "Hamilton",
+   "Henry",
+   "Madison",
+   "Marion",
+   "Rush"
+  ],
+  "damage_usd": 305250000,
+  "deaths": 3,
+  "end": "2026-08-16",
+  "episode_id": "215142",
+  "events": 6,
+  "flood_type": "riverine",
+  "injuries": 0,
+  "lat": 40.024,
+  "lon": -85.694,
+  "name": "Indiana floods, 12 August 2026",
+  "precision": "place",
+  "spread_km": 38,
+  "start": "2026-08-12",
+  "states": [
+   "Indiana"
+  ]
+ },
+ {
+  "cause": "Tropical system rainfall",
+  "counties": [
+   "Hawaii",
+   "Honolulu",
+   "Kauai",
+   "Maui"
+  ],
+  "damage_usd": 140100000,
+  "deaths": 2,
+  "end": "2026-08-16",
+  "episode_id": "215448",
+  "events": 4,
+  "flood_type": "compound",
+  "injuries": 1,
+  "lat": 21.174,
+  "lon": -157.35,
+  "name": "Hawaii floods, 15 August 2026",
+  "precision": "area",
+  "spread_km": 267,
+  "start": "2026-08-15",
+  "states": [
+   "Hawaii"
+  ]
+ },
+ {
+  "cause": "Heavy rain over a burn scar",
+  "counties": [
+   "Coconino"
+  ],
+  "damage_usd": 0,
+  "deaths": 3,
+  "end": "2026-08-29",
+  "episode_id": "217585",
+  "events": 5,
+  "flood_type": "flash",
+  "injuries": 0,
+  "lat": 36.102,
+  "lon": -112.106,
+  "name": "Arizona floods, 29 August 2026",
+  "precision": "place",
+  "spread_km": 9,
+  "start": "2026-08-29",
+  "states": [
+   "Arizona"
+  ]
+ }
+]
