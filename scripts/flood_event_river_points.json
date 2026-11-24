@@ -1,43 +1,503 @@
 {
- "_README": "Hand-placed points ON the channel that flooded, for events where the event centroid does not sit on it. GDACS centroids are flood-AREA centroids, so a tight search around one often lands on a tributary -- Cyclone Freddy picked a 186 km2 stream when the Shire flooded, Chad picked 905 km2 when the Chari is ~600,000. These points override the event coordinate for reach matching only; the event's own lat/lon in the CSV is unchanged. Chosen for riverine and compound events where forecast verification is meaningful. Add entries here to improve coverage; the matcher prefers this file wherever an event appears in it.",
- "2021-2022 Malaysian floods": {"lat": 3.07, "lon": 101.52, "river": "Klang at Shah Alam"},
- "2022 Appalachian floods": {"lat": 37.25, "lon": -83.19, "river": "North Fork Kentucky at Hazard"},
- "2022 Chad floods": {"lat": 12.11, "lon": 15.05, "river": "Chari at N'Djamena"},
- "2022 India-Bangladesh floods (Sylhet)": {"lat": 24.9, "lon": 91.87, "river": "Surma at Sylhet"},
- "2022 Nigeria floods": {"lat": 6.14, "lon": 6.78, "river": "Niger at Onitsha"},
- "2022 Pakistan floods": {"lat": 27.7, "lon": 68.85, "river": "Indus at Sukkur"},
- "2022 Silchar floods": {"lat": 24.82, "lon": 92.8, "river": "Barak at Silchar"},
- "2022 eastern Australia floods": {"lat": -28.81, "lon": 153.28, "river": "Wilsons River at Lismore"},
- "2022 south eastern Australia floods": {"lat": -36.13, "lon": 144.75, "river": "Murray at Echuca"},
- "2023 Beijing-Tianjin-Hebei floods": {"lat": 39.49, "lon": 115.98, "river": "Yongding at Zhuozhou"},
- "2023 Emilia-Romagna floods": {"lat": 44.29, "lon": 11.88, "river": "Lamone at Faenza"},
- "2023 Kenya floods": {"lat": -0.45, "lon": 39.65, "river": "Tana at Garissa"},
- "2023 North India floods": {"lat": 28.66, "lon": 77.23, "river": "Yamuna at Delhi"},
- "2023 Slovenia floods": {"lat": 46.23, "lon": 15.27, "river": "Savinja at Celje"},
- "2023 Somalia El Nino floods": {"lat": 4.74, "lon": 45.2, "river": "Shabelle at Beledweyne"},
- "2024 Central European floods (Storm Boris)": {"lat": 50.67, "lon": 17.93, "river": "Oder at Opole"},
- "2024 Chad floods": {"lat": 12.11, "lon": 15.05, "river": "Chari at N'Djamena"},
- "2024 China Yangtze and Dongting floods": {"lat": 29.37, "lon": 113.13, "river": "Yangtze at Yueyang"},
- "2024 India monsoon floods": {"lat": 26.18, "lon": 91.75, "river": "Brahmaputra at Guwahati"},
- "2024 Kenya-Tanzania floods": {"lat": -0.45, "lon": 39.65, "river": "Tana at Garissa"},
- "2024 Nepal floods": {"lat": 27.68, "lon": 85.31, "river": "Bagmati at Kathmandu"},
- "2024 Nigeria floods": {"lat": 7.8, "lon": 6.74, "river": "Niger-Benue confluence at Lokoja"},
- "2024 Rio Grande do Sul floods": {"lat": -30.03, "lon": -51.23, "river": "Guaiba at Porto Alegre"},
- "2024 Spanish floods (Valencia DANA)": {"lat": 39.42, "lon": -0.42, "river": "Barranco del Poyo at Paiporta"},
- "2024 Tanzania floods": {"lat": -7.99, "lon": 38.76, "river": "Rufiji at Utete"},
- "2024 Vijayawada floods": {"lat": 16.51, "lon": 80.61, "river": "Krishna at Vijayawada"},
- "2024 West African floods": {"lat": 7.8, "lon": 6.74, "river": "Niger-Benue confluence at Lokoja"},
- "2024-2025 SE and South Asia floods": {"lat": 6.1, "lon": 102.24, "river": "Kelantan at Kota Bharu"},
- "2025 Central Vietnam floods": {"lat": 16.47, "lon": 107.58, "river": "Huong (Perfume) at Hue"},
- "2025 India-Pakistan floods": {"lat": 32.67, "lon": 74.46, "river": "Chenab at Marala"},
- "2025 Northern Vietnam floods": {"lat": 21.04, "lon": 105.85, "river": "Red River at Hanoi"},
- "2025 Pakistan monsoon floods": {"lat": 34.01, "lon": 71.98, "river": "Kabul at Nowshera"},
- "2025-26 Mozambique floods": {"lat": -24.52, "lon": 33.0, "river": "Limpopo at Chokwe"},
- "2026 Assam floods": {"lat": 27.48, "lon": 94.91, "river": "Brahmaputra at Dibrugarh"},
- "2026 Chittagong floods": {"lat": 22.33, "lon": 91.83, "river": "Karnaphuli at Chattogram"},
- "2026 Nepal-Tibet floods": {"lat": 27.96, "lon": 85.18, "river": "Trishuli at Betrawati"},
- "Cyclone Ditwah": {"lat": 7.26, "lon": 80.6, "river": "Mahaweli at Peradeniya"},
- "Cyclone Freddy": {"lat": -16.03, "lon": 34.8, "river": "Shire at Chikwawa"},
- "Hurricane Helene": {"lat": 35.6, "lon": -82.57, "river": "French Broad at Asheville"},
- "June 2025 South Africa floods": {"lat": -31.59, "lon": 28.78, "river": "Mthatha River at Mthatha"}
+ "2021 Bosnia and Herzegovina floods": {
+  "lat": 44.2,
+  "lon": 17.91,
+  "river": "Bosna at Zenica"
+ },
+ "2021-2022 Malaysian floods": {
+  "lat": 3.07,
+  "lon": 101.52,
+  "river": "Klang at Shah Alam"
+ },
+ "2022 Adamawa State flood": {
+  "lat": 9.33,
+  "lon": 12.4,
+  "river": "Benue at Yola"
+ },
+ "2022 Afghanistan floods": {
+  "lat": 34.52,
+  "lon": 69.18,
+  "river": "Kabul River at Kabul"
+ },
+ "2022 Appalachian floods": {
+  "lat": 37.25,
+  "lon": -83.19,
+  "river": "North Fork Kentucky at Hazard"
+ },
+ "2022 Chad floods": {
+  "lat": 12.11,
+  "lon": 15.05,
+  "river": "Chari at N'Djamena"
+ },
+ "2022 Greek floods": {
+  "lat": 35.33,
+  "lon": 25.1,
+  "river": "Giofyros at Heraklion"
+ },
+ "2022 India-Bangladesh floods (Sylhet)": {
+  "lat": 24.9,
+  "lon": 91.87,
+  "river": "Surma at Sylhet"
+ },
+ "2022 Iranian floods": {
+  "lat": 36.43,
+  "lon": 52.35,
+  "river": "Haraz at Amol"
+ },
+ "2022 Malaysian east coast floods": {
+  "lat": 6.1,
+  "lon": 102.24,
+  "river": "Kelantan at Kota Bharu"
+ },
+ "2022 New South Wales floods": {
+  "lat": -33.6,
+  "lon": 150.82,
+  "river": "Hawkesbury at Windsor"
+ },
+ "2022 Nigeria floods": {
+  "lat": 6.14,
+  "lon": 6.78,
+  "river": "Niger at Onitsha"
+ },
+ "2022 Pakistan floods": {
+  "lat": 27.7,
+  "lon": 68.85,
+  "river": "Indus at Sukkur"
+ },
+ "2022 Silchar floods": {
+  "lat": 24.82,
+  "lon": 92.8,
+  "river": "Barak at Silchar"
+ },
+ "2022 Sudan floods": {
+  "lat": 15.6,
+  "lon": 32.53,
+  "river": "Blue Nile at Khartoum"
+ },
+ "2022 Suriname floods": {
+  "lat": 4.11,
+  "lon": -54.67,
+  "river": "Tapanahony at Drietabbetje"
+ },
+ "2022 eastern Australia floods": {
+  "lat": -28.81,
+  "lon": 153.28,
+  "river": "Wilsons River at Lismore"
+ },
+ "2022 south eastern Australia floods": {
+  "lat": -36.13,
+  "lon": 144.75,
+  "river": "Murray at Echuca"
+ },
+ "2022-2023 California floods": {
+  "lat": 36.91,
+  "lon": -121.75,
+  "river": "Pajaro at Watsonville"
+ },
+ "2023 Afghanistan floods": {
+  "lat": 34.52,
+  "lon": 69.18,
+  "river": "Kabul River at Kabul"
+ },
+ "2023 Akosombo Dam spillage": {
+  "lat": 6.0,
+  "lon": 0.59,
+  "river": "Volta at Sogakope"
+ },
+ "2023 Beijing-Tianjin-Hebei floods": {
+  "lat": 39.49,
+  "lon": 115.98,
+  "river": "Yongding at Zhuozhou"
+ },
+ "2023 Emilia-Romagna floods": {
+  "lat": 44.29,
+  "lon": 11.88,
+  "river": "Lamone at Faenza"
+ },
+ "2023 Haiti floods": {
+  "lat": 18.58,
+  "lon": -72.28,
+  "river": "Riviere Grise at Port-au-Prince"
+ },
+ "2023 Himalayan floods": {
+  "lat": 31.71,
+  "lon": 76.93,
+  "river": "Beas at Mandi"
+ },
+ "2023 Kenya floods": {
+  "lat": -0.45,
+  "lon": 39.65,
+  "river": "Tana at Garissa"
+ },
+ "2023 North India floods": {
+  "lat": 28.66,
+  "lon": 77.23,
+  "river": "Yamuna at Delhi"
+ },
+ "2023 Nova Scotia floods": {
+  "lat": 44.73,
+  "lon": -63.66,
+  "river": "Sackville River at Bedford"
+ },
+ "2023 Pacific Northwest floods": {
+  "lat": 48.42,
+  "lon": -122.33,
+  "river": "Skagit at Mount Vernon"
+ },
+ "2023 Rio Grande do Sul floods": {
+  "lat": -29.17,
+  "lon": -51.87,
+  "river": "Taquari at Mucum"
+ },
+ "2023 Slovenia floods": {
+  "lat": 46.23,
+  "lon": 15.27,
+  "river": "Savinja at Celje"
+ },
+ "2023 Somalia El Nino floods": {
+  "lat": 4.74,
+  "lon": 45.2,
+  "river": "Shabelle at Beledweyne"
+ },
+ "2023 Western Cape floods": {
+  "lat": -33.65,
+  "lon": 19.45,
+  "river": "Breede at Worcester"
+ },
+ "2023 southern New Zealand floods": {
+  "lat": -46.1,
+  "lon": 168.94,
+  "river": "Mataura at Gore"
+ },
+ "2024 Armenia-Georgia floods": {
+  "lat": 41.1,
+  "lon": 44.66,
+  "river": "Debed at Alaverdi"
+ },
+ "2024 British Columbia floods": {
+  "lat": 49.38,
+  "lon": -121.44,
+  "river": "Fraser at Hope"
+ },
+ "2024 Central European floods (Storm Boris)": {
+  "lat": 50.67,
+  "lon": 17.93,
+  "river": "Oder at Opole"
+ },
+ "2024 Chad floods": {
+  "lat": 12.11,
+  "lon": 15.05,
+  "river": "Chari at N'Djamena"
+ },
+ "2024 China Yangtze and Dongting floods": {
+  "lat": 29.37,
+  "lon": 113.13,
+  "river": "Yangtze at Yueyang"
+ },
+ "2024 India monsoon floods": {
+  "lat": 26.18,
+  "lon": 91.75,
+  "river": "Brahmaputra at Guwahati"
+ },
+ "2024 Jivitputrika drownings": {
+  "lat": 25.62,
+  "lon": 85.18,
+  "river": "Ganges at Patna"
+ },
+ "2024 Kenya-Tanzania floods": {
+  "lat": -0.45,
+  "lon": 39.65,
+  "river": "Tana at Garissa"
+ },
+ "2024 Nepal floods": {
+  "lat": 27.68,
+  "lon": 85.31,
+  "river": "Bagmati at Kathmandu"
+ },
+ "2024 New Zealand East Coast floods": {
+  "lat": -39.04,
+  "lon": 177.42,
+  "river": "Wairoa River at Wairoa"
+ },
+ "2024 Nigeria floods": {
+  "lat": 7.8,
+  "lon": 6.74,
+  "river": "Niger-Benue confluence at Lokoja"
+ },
+ "2024 Otago floods": {
+  "lat": -45.87,
+  "lon": 170.5,
+  "river": "Water of Leith at Dunedin"
+ },
+ "2024 Pakistan floods": {
+  "lat": 34.78,
+  "lon": 72.36,
+  "river": "Swat at Mingora"
+ },
+ "2024 Papua New Guinea floods": {
+  "lat": -4.06,
+  "lon": 144.07,
+  "river": "Sepik at Angoram"
+ },
+ "2024 Rio Grande do Sul floods": {
+  "lat": -30.03,
+  "lon": -51.23,
+  "river": "Guaiba at Porto Alegre"
+ },
+ "2024 Spanish floods (Valencia DANA)": {
+  "lat": 39.42,
+  "lon": -0.42,
+  "river": "Barranco del Poyo at Paiporta"
+ },
+ "2024 Sumatra flash floods": {
+  "lat": -0.95,
+  "lon": 100.35,
+  "river": "Batang Anai near Padang"
+ },
+ "2024 Switzerland floods": {
+  "lat": 46.29,
+  "lon": 7.53,
+  "river": "Rhone at Sierre"
+ },
+ "2024 Tanzania floods": {
+  "lat": -7.99,
+  "lon": 38.76,
+  "river": "Rufiji at Utete"
+ },
+ "2024 Vijayawada floods": {
+  "lat": 16.51,
+  "lon": 80.61,
+  "river": "Krishna at Vijayawada"
+ },
+ "2024 West African floods": {
+  "lat": 7.8,
+  "lon": 6.74,
+  "river": "Niger-Benue confluence at Lokoja"
+ },
+ "2024 Yemen floods": {
+  "lat": 14.8,
+  "lon": 43.3,
+  "river": "Wadi Surdud near Hodeidah"
+ },
+ "2024 southern Germany floods": {
+  "lat": 48.72,
+  "lon": 10.78,
+  "river": "Danube at Donauworth"
+ },
+ "2024-2025 SE and South Asia floods": {
+  "lat": 6.1,
+  "lon": 102.24,
+  "river": "Kelantan at Kota Bharu"
+ },
+ "2025 Botswana floods": {
+  "lat": -24.65,
+  "lon": 25.92,
+  "river": "Notwane at Gaborone"
+ },
+ "2025 Central Vietnam floods": {
+  "lat": 16.47,
+  "lon": 107.58,
+  "river": "Huong (Perfume) at Hue"
+ },
+ "2025 India-Pakistan floods": {
+  "lat": 32.67,
+  "lon": 74.46,
+  "river": "Chenab at Marala"
+ },
+ "2025 New South Wales floods": {
+  "lat": -31.9,
+  "lon": 152.46,
+  "river": "Manning River at Taree"
+ },
+ "2025 Northern Vietnam floods": {
+  "lat": 21.04,
+  "lon": 105.85,
+  "river": "Red River at Hanoi"
+ },
+ "2025 Pacific Northwest floods": {
+  "lat": 48.42,
+  "lon": -122.33,
+  "river": "Skagit at Mount Vernon"
+ },
+ "2025 Pakistan monsoon floods": {
+  "lat": 34.01,
+  "lon": 71.98,
+  "river": "Kabul at Nowshera"
+ },
+ "2025 Queensland floods": {
+  "lat": -18.65,
+  "lon": 146.16,
+  "river": "Herbert River at Ingham"
+ },
+ "2025 South Korea floods": {
+  "lat": 35.41,
+  "lon": 127.87,
+  "river": "Nam River at Sancheong"
+ },
+ "2025-26 Mozambique floods": {
+  "lat": -25.03,
+  "lon": 33.63,
+  "river": "Limpopo at Xai-Xai"
+ },
+ "2026 Albanian floods": {
+  "lat": 41.07,
+  "lon": 19.66,
+  "river": "Shkumbin at Rrogozhine"
+ },
+ "2026 Angola floods": {
+  "lat": -12.43,
+  "lon": 13.55,
+  "river": "Catumbela at Benguela"
+ },
+ "2026 Assam floods": {
+  "lat": 26.9,
+  "lon": 94.29,
+  "river": "Brahmaputra upstream of Jorhat"
+ },
+ "2026 Chittagong floods": {
+  "lat": 22.33,
+  "lon": 91.83,
+  "river": "Karnaphuli at Chattogram"
+ },
+ "2026 Indiana floods": {
+  "lat": 39.75,
+  "lon": -86.2,
+  "river": "White River at Indianapolis"
+ },
+ "2026 Kenya floods": {
+  "lat": -1.28,
+  "lon": 36.85,
+  "river": "Nairobi River at Nairobi"
+ },
+ "2026 Malawi floods": {
+  "lat": -16.03,
+  "lon": 34.8,
+  "river": "Shire at Chikwawa"
+ },
+ "2026 Nepal-Tibet floods": {
+  "lat": 27.96,
+  "lon": 85.18,
+  "river": "Trishuli at Betrawati"
+ },
+ "2026 Zimbabwe floods": {
+  "lat": -19.82,
+  "lon": 32.37,
+  "river": "Save at Birchenough Bridge"
+ },
+ "2026 Zona da Mata floods": {
+  "lat": -21.76,
+  "lon": -43.35,
+  "river": "Paraibuna at Juiz de Fora"
+ },
+ "Cyclone Ditwah": {
+  "lat": 7.26,
+  "lon": 80.6,
+  "river": "Mahaweli at Peradeniya"
+ },
+ "Cyclone Freddy": {
+  "lat": -16.03,
+  "lon": 34.8,
+  "river": "Shire at Chikwawa"
+ },
+ "Cyclone Gabrielle": {
+  "lat": -39.42,
+  "lon": 176.87,
+  "river": "Esk River at Napier"
+ },
+ "Cyclone Robyn floods": {
+  "lat": -2.99,
+  "lon": 104.76,
+  "river": "Musi at Palembang"
+ },
+ "Cyclone Seth flooding": {
+  "lat": -25.54,
+  "lon": 152.7,
+  "river": "Mary River at Maryborough"
+ },
+ "February 2024 California atmospheric rivers": {
+  "lat": 33.8,
+  "lon": -118.2,
+  "river": "Los Angeles River at Long Beach"
+ },
+ "February 2025 North American storm complex": {
+  "lat": 37.25,
+  "lon": -83.19,
+  "river": "North Fork Kentucky at Hazard"
+ },
+ "February 2026 New Zealand storms": {
+  "lat": -40.35,
+  "lon": 175.61,
+  "river": "Manawatu at Palmerston North"
+ },
+ "Hurricane Fiona": {
+  "lat": 18.39,
+  "lon": -66.25,
+  "river": "Rio La Plata at Toa Alta"
+ },
+ "Hurricane Helene": {
+  "lat": 35.6,
+  "lon": -82.57,
+  "river": "French Broad at Asheville"
+ },
+ "January 2026 New Zealand storms": {
+  "lat": -37.67,
+  "lon": 175.15,
+  "river": "Waikato at Ngaruawahia"
+ },
+ "July 2023 Northeastern US floods": {
+  "lat": 44.26,
+  "lon": -72.58,
+  "river": "Winooski at Montpelier"
+ },
+ "July-August 2022 United States floods": {
+  "lat": 38.63,
+  "lon": -90.2,
+  "river": "Mississippi at St. Louis"
+ },
+ "June 2024 South African storm complex": {
+  "lat": -29.85,
+  "lon": 31.02,
+  "river": "uMngeni at Durban"
+ },
+ "June 2025 South Africa floods": {
+  "lat": -31.59,
+  "lon": 28.78,
+  "river": "Mthatha River at Mthatha"
+ },
+ "Late December 2021 Bahia floods": {
+  "lat": -14.79,
+  "lon": -39.28,
+  "river": "Rio Cachoeira at Itabuna"
+ },
+ "May 2025 Mid-Atlantic US flood": {
+  "lat": 37.27,
+  "lon": -79.94,
+  "river": "Roanoke at Roanoke"
+ },
+ "October 2025 Mexican floods": {
+  "lat": 20.53,
+  "lon": -97.46,
+  "river": "Cazones at Poza Rica"
+ },
+ "Storm Babet": {
+  "lat": 56.73,
+  "lon": -2.66,
+  "river": "South Esk at Brechin"
+ },
+ "Storm Daniel - Thessaly floods": {
+  "lat": 39.64,
+  "lon": 22.42,
+  "river": "Pineios at Larissa"
+ },
+ "Tropical Storm Ma-on (Florita)": {
+  "lat": 17.61,
+  "lon": 121.73,
+  "river": "Cagayan at Tuguegarao"
+ },
+ "Winter 2025 New Zealand floods": {
+  "lat": -41.11,
+  "lon": 172.99,
+  "river": "Motueka at Motueka"
+ },
+ "_README": "Hand-placed points ON the channel that flooded, for events where the event centroid does not sit on it. GDACS centroids are flood-AREA centroids, so a tight search around one often lands on a tributary -- Cyclone Freddy picked a 186 km2 stream when the Shire flooded, Chad picked 905 km2 when the Chari is ~600,000. These points override the event coordinate for reach matching only; the event's own lat/lon in the CSV is unchanged. Chosen for riverine and compound events where forecast verification is meaningful. Add entries here to improve coverage; the matcher prefers this file wherever an event appears in it."
 }

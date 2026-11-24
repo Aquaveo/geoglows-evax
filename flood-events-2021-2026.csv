@@ -1,6 +1,6 @@
 start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,cause,deaths,displaced_or_affected,gdacs_alert,lat,lon,coord_source,source,rfs_river_ids,rfs_pick_basis,rfs_dist_km,rfs_drainage_km2
 2021-11-01,2021-11-30,2021 South India floods,India; Sri Lanka,IND;LKA,"Tamil Nadu, Andhra Pradesh",pluvial-urban,,Depression BOB 05 and NE monsoon low,41,,Orange,15.92,80.19,gdacs,curated,440258238;440277501;440276125,at-location,18.1,601
-2021-11-04,2021-11-11,2021 Bosnia and Herzegovina floods,Bosnia and Herzegovina,BIH,nationwide,flash,,Heavy rainfall,0,,,44.0,17.9,area,curated,220449374;220464511;220390209,largest-in-area,98.9,9656
+2021-11-04,2021-11-11,2021 Bosnia and Herzegovina floods,Bosnia and Herzegovina,BIH,nationwide,flash,,Heavy rainfall,0,,,44.0,17.9,area,curated,220343468;220342092;220336589,channel-point,4.8,4130
 2021-11-05,2021-11-05,Indonesia: West Kalimantan Floods,Indonesia,IDN,,unclassified,,not recorded by source,,,,-2.5,118.0,country,ifrc,,,,
 2021-11-09,2021-11-09,Indonesia: Central Kalimantan Province Floods 09/11,Indonesia,IDN,,unclassified,,not recorded by source,,,,-2.5,118.0,country,ifrc,,,,
 2021-11-13,2021-11-16,2021 Pacific Northwest floods,Canada; United States,CAN;USA,"Fraser Valley, Sumas Prairie; Washington",riverine,,Pineapple Express atmospheric river,5,,,49.05,-122.3,place,curated,720167795;720165811;720219377,at-location,10.0,237959
@@ -13,9 +13,9 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2021-12-05,2021-12-05,South Africa Floods 6/12/2021,South Africa,ZAF,,unclassified,,not recorded by source,,,,-28.55,24.7,country,ifrc,,,,
 2021-12-15,2021-12-15,Brazil - Floods,Brazil,BRA,,unclassified,,not recorded by source,,,,-14.35,-54.35,country,ifrc,,,,
 2021-12-16,2022-01-10,2021-2022 Malaysian floods,Malaysia,MYS,"Peninsular Malaysia, 8 states",riverine,,Tropical Depression 29W landfall,54,"71,000 displaced",Orange,4.81,100.98,gdacs,curated,430091075;430090051;430089027,channel-point,4.1,1058
-2021-12-24,2022-01-05,Late December 2021 Bahia floods,Brazil,BRA,Bahia,riverine,,Record rainfall,21,"62,800 displaced",,-14.8,-39.6,area,curated,630206106;630205290;630219163,largest-in-area,89.1,55415
+2021-12-24,2022-01-05,Late December 2021 Bahia floods,Brazil,BRA,Bahia,riverine,,Record rainfall,21,"62,800 displaced",,-14.8,-39.6,area,curated,630207756;630206940;630204493,channel-point,3.5,4106
 2021-12-28,2021-12-28,Bolivia - inundaciones municipio de Sucre 1069 familias damnificadas,Bolivia,BOL,,unclassified,,not recorded by source,,,,-16.3,-63.55,country,ifrc,,,,
-2021-12-28,2022-01-10,Cyclone Seth flooding,Australia,AUS,SE Queensland,flash,,Degenerated tropical cyclone remnant low,5,,,-25.5,152.7,area,curated,541796180;541802901;541819030,largest-in-area,88.4,32945
+2021-12-28,2022-01-10,Cyclone Seth flooding,Australia,AUS,SE Queensland,flash,,Degenerated tropical cyclone remnant low,5,,,-25.5,152.7,area,curated,541676596;541675252;541687347,channel-point,3.2,8783
 2021-12-28,2021-12-28,Sao Tome and Principe : Floods 28/12/2021,Sao Tome and Principe,STP,,unclassified,,not recorded by source,,,,0.9,6.95,country,ifrc,,,,
 2022-01-01,2022-01-01,"Iran,flash flood 01/01/2022","Iran, Islamic Republic of",IRN,,unclassified,flash,not recorded by source,,,,32.4,53.7,country,ifrc,,,,
 2022-01-04,2022-01-04,"Inundaciones en Izabal, Guatemala",Guatemala,GTM,,unclassified,,not recorded by source,,,,15.8,-90.25,country,ifrc,,,,
@@ -31,9 +31,9 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2022-02-01,2022-02-01,Jamaica: Floods (2022-02-01),Jamaica,JAM,,unclassified,,not recorded by source,,,,18.1,-77.25,country,ifrc,,,,
 2022-02-15,2022-02-16,2022 Petropolis floods,Brazil,BRA,"Petropolis, Rio de Janeiro",flash,,258 mm in 3 h on steep urban slopes,231,,,-22.51,-43.18,place,curated,630081541;630080725;630061142,at-location,8.6,125
 2022-02-22,2022-05-10,2022 eastern Australia floods,Australia,AUS,"SE Queensland, NSW (Brisbane, Lismore)",riverine,,La Nina record rainfall on saturated ground,27,,,-28.2,153.1,area,curated,541706291;541799026;541682098,channel-point,5.0,1434
-2022-02-25,2022-03-05,2022 Malaysian east coast floods,Malaysia,MYS,"Kelantan, Terengganu",riverine,,Continuous monsoon rainfall,,"9,000+ displaced",,5.3,102.3,area,curated,430076646;430075622;430105323,largest-in-area,93.1,12163
+2022-02-25,2022-03-05,2022 Malaysian east coast floods,Malaysia,MYS,"Kelantan, Terengganu",riverine,,Continuous monsoon rainfall,,"9,000+ displaced",,5.3,102.3,area,curated,430076646;430055138,channel-point,4.0,12163
 2022-02-26,2022-03-10,Destruction of the Kozarovychi Dam,Ukraine,UKR,"Irpin River, Kyiv Oblast",dam-failure,,Deliberate breach to halt an advance,,"2,800 ha inundated",,50.63,30.32,place,curated,220444824;220439321;220450330,at-location,9.2,3390
-2022-03-01,2022-03-31,2022 Suriname floods,Suriname,SUR,eastern interior,riverine,,La Nina suppressed the short dry season,,,,4.3,-54.5,area,curated,610436191;610416832;610501313,largest-in-area,97.2,62331
+2022-03-01,2022-03-31,2022 Suriname floods,Suriname,SUR,eastern interior,riverine,,La Nina suppressed the short dry season,,,,4.3,-54.5,area,curated,610416013;610415133;610414253,channel-point,4.8,18957
 2022-03-01,2022-03-01,Ecuador - Inundaciones en Cotopaxi-Guayas-Los Ríos-El Oro-Loja,Ecuador,ECU,,unclassified,,not recorded by source,,,,-1.8,-83.65,country,ifrc,,,,
 2022-03-15,2022-03-15,Lluvias e inundaciones,Chile,CHL,,unclassified,,not recorded by source,,,,-36.7,-71.1,country,ifrc,,,,
 2022-03-19,2022-03-19,Tunisia Floods,Tunisia,TUN,,unclassified,,not recorded by source,,,,33.9,9.6,country,ifrc,,,,
@@ -53,7 +53,7 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2022-04-28,2022-04-28,Uganda - Eastern Region: Floods 04/2022,Uganda,UGA,,unclassified,,not recorded by source,,,,1.4,32.3,country,ifrc,,,,
 2022-04-29,2022-04-29,Uganda - Eastern Region: Floods 04/2022,Uganda,UGA,,unclassified,,not recorded by source,,,,1.4,32.3,country,ifrc,,,,
 2022-04-30,2022-04-30,Uganda - Eastern Region: Floods 04/2022,Uganda,UGA,,unclassified,,not recorded by source,,,,1.4,32.3,country,ifrc,,,,
-2022-05-01,2022-08-31,2022 Afghanistan floods,Afghanistan,AFG,"Parwan, Logar, Khost",flash,,Seasonal downpours on bare catchments,670,,,34.3,69.5,area,curated,440505111;440502359;440465206,largest-in-area,99.7,73074
+2022-05-01,2022-08-31,2022 Afghanistan floods,Afghanistan,AFG,"Parwan, Logar, Khost",flash,,Seasonal downpours on bare catchments,670,,,34.3,69.5,area,curated,440412914;440411538;440368884,channel-point,1.0,2477
 2022-05-02,2022-05-02,Uganda - Eastern Region: Floods 05/2022,Uganda,UGA,,unclassified,,not recorded by source,,,,1.4,32.3,country,ifrc,,,,
 2022-05-03,2022-05-03,Uganda - Eastern Region: Floods 05/2022,Uganda,UGA,,unclassified,,not recorded by source,,,,1.4,32.3,country,ifrc,,,,
 2022-05-05,2022-05-05,"Flood in Tajikistan, 5-6 May 2022",Tajikistan,TJK,,unclassified,,not recorded by source,,,,38.85,71.25,country,ifrc,,,,
@@ -63,7 +63,7 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2022-05-22,2022-05-22,Guyana Floods May 2022,Guyana,GUY,,unclassified,,not recorded by source,,,,4.85,-58.9,country,ifrc,,,,
 2022-05-23,2022-05-23,Inondations suite aux pluies diluviennes à Principe,Sao Tome and Principe,STP,,unclassified,,not recorded by source,,,,0.9,6.95,country,ifrc,,,,
 2022-05-26,2022-06-14,2022 China southern floods,China,CHN,"Guangdong, Jiangxi (Pearl, Bei)",riverine,,Prolonged meiyu front rainfall,,,Orange,23.75,114.7,gdacs,curated,420604884;420603860;420591571,at-location,19.6,15700
-2022-06-01,2022-10-31,2022 Sudan floods,Sudan,SDN,Blue and White Nile,riverine,,Seasonal Nile flood,,"314,500 affected",,15.6,32.5,area,curated,160512082;160495731;160493395,largest-in-area,94.9,1943313
+2022-06-01,2022-10-31,2022 Sudan floods,Sudan,SDN,Blue and White Nile,riverine,,Seasonal Nile flood,,"314,500 affected",,15.6,32.5,area,curated,160477069;160475901;160524958,channel-point,4.9,1633335
 2022-06-02,2022-06-02,Belize Flood Hazard - June 2022,Belize,BLZ,,unclassified,,not recorded by source,,,,17.15,-88.35,country,ifrc,,,,
 2022-06-04,2022-06-04,"Floods in the cities of Ash Shihr and Mukalla, Hadhramout Governorate, Yemen",Yemen,YEM,,unclassified,,not recorded by source,,,,15.55,48.55,country,ifrc,,,,
 2022-06-10,2022-06-20,2022 Montana floods,United States,USA,"Yellowstone River, Yellowstone NP",snowmelt,,Rain-on-snow freshet,1,,,45.4,-110.6,place,curated,760734221;760732557;760695951,at-location,6.7,9342
@@ -74,13 +74,13 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2022-06-19,2022-07-10,2022 Silchar floods,India,IND,"Silchar, Assam (Barak River)",dam-failure,,Dyke breach at Bethkundi,200+,"5,400,000 affected",,24.83,92.78,place,curated,441121980;441149501;441066944,channel-point,3.2,19065
 2022-06-22,2022-06-22,heavy rains and strong wind,Georgia,GEO,,unclassified,,not recorded by source,,,,42.3,43.3,country,ifrc,,,,
 2022-07-01,2022-09-30,2022 Chad floods,Chad,TCD,"N'Djamena, Chari-Logone",riverine,,Heaviest rains since 1990,22,"442,000 affected",,12.11,15.05,place,curated,180404793;180403833;180402873,channel-point,1.7,499074
-2022-07-01,2022-07-15,2022 New South Wales floods,Australia,AUS,"Hawkesbury-Nepean, Sydney",riverine,,East coast low on saturated catchments,1,"85,000 displaced",,-33.6,150.8,area,curated,541116460;541115116;541113772,largest-in-area,50.2,23193
+2022-07-01,2022-07-15,2022 New South Wales floods,Australia,AUS,"Hawkesbury-Nepean, Sydney",riverine,,East coast low on saturated catchments,1,"85,000 displaced",,-33.6,150.8,area,curated,541065389;541064045;541107052,channel-point,3.4,13738
 2022-07-07,2022-07-07,Heavy rains in Shahen District -Al-Mahra Governorate -Yemen,Yemen,YEM,,unclassified,,not recorded by source,,,,15.55,48.55,country,ifrc,,,,
 2022-07-08,2022-07-09,2022 Amarnath floods,India,IND,"Amarnath, Jammu and Kashmir",flash,,Cloudburst over a pilgrimage camp,16,40+ missing,,34.21,75.5,place,curated,440389534;440359263;440357887,at-location,9.1,244
 2022-07-21,2022-07-21,"New Mexico floods, 21 July 2022",United States,USA,"Mora, San Miguel",flash,,Heavy rain over a burn scar,3,$2m damage,,35.955,-105.42,place,noaa,760543584;760533599;760558558,at-location,6.3,298
-2022-07-22,2022-08-05,2022 Iranian floods,Iran,IRN,"Mazandaran, Yazd, Fars (21 provinces)",flash,,Historic convective rainfall on arid terrain,95,200+ missing,,32.5,54.0,area,curated,291271803;291270427;291269051,largest-in-area,20.5,23732
+2022-07-22,2022-08-05,2022 Iranian floods,Iran,IRN,"Mazandaran, Yazd, Fars (21 provinces)",flash,,Historic convective rainfall on arid terrain,95,200+ missing,,32.5,54.0,area,curated,280338582;280294798;280330511,channel-point,10.5,3346
 2022-07-23,2022-07-23,Heavy rains in Yemen led to deaths and damage,Yemen,YEM,,unclassified,,not recorded by source,,,,15.55,48.55,country,ifrc,,,,
-2022-07-24,2022-08-01,July-August 2022 United States floods,United States,USA,"St. Louis, E. Kentucky, Las Vegas",flash,,Repeated training thunderstorms,38,,,38.63,-90.2,area,curated,760728144;760738125;760736461,largest-in-area,96.7,1912783
+2022-07-24,2022-08-01,July-August 2022 United States floods,United States,USA,"St. Louis, E. Kentucky, Las Vegas",flash,,Repeated training thunderstorms,38,,,38.63,-90.2,area,curated,760773016;760684821;760759700,channel-point,4.9,1883432
 2022-07-26,2022-08-01,2022 Appalachian floods,United States,USA,"E. Kentucky, SW Virginia, S. West Virginia",flash,,Training storms over steep hollows,45,,,37.3,-83.0,area,curated,760651646;760656640;760616705,channel-point,3.7,1194
 2022-07-26,2022-07-29,2022 United Arab Emirates floods,UAE,ARE,"Fujairah, Kalba, Ras Al Khaimah",flash,,Heaviest rainfall in decades,7,,,25.12,56.34,place,curated,290420436;290375029;290354390,at-location,7.1,59
 2022-07-30,2022-07-30,Inondation dans plusieurs régions en Mauritanie,Mauritania,MRT,,unclassified,,not recorded by source,,,,21.0,-10.95,country,ifrc,,,,
@@ -97,10 +97,10 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2022-08-17,2022-08-17,Floods in the rural territory of Lubutu province of Maniema,Democratic Republic of Congo,COD,,unclassified,,not recorded by source,,,,-4.05,21.75,country,ifrc,,,,
 2022-08-21,2022-08-22,"Texas floods, 21 August 2022",United States,USA,"Dallas, Ellis, Johnson, Kaufman",flash,,Heavy rain,1,"$1,353m damage",,32.672,-96.842,area,noaa,770606547;770610706;770621105,largest-in-area,98.8,66783
 2022-08-23,2022-08-23,"Floods in the provinces of Maniema, Sud-Ubangi and Haut-Uele",Democratic Republic of Congo,COD,,unclassified,,not recorded by source,,,,-4.05,21.75,country,ifrc,,,,
-2022-08-23,2022-08-28,Tropical Storm Ma-on (Florita),Philippines,PHL,Luzon,compound,,Tropical storm rainfall,7,,,17.0,121.7,area,curated,520066479;520053792;520052816,largest-in-area,99.6,22467
+2022-08-23,2022-08-28,Tropical Storm Ma-on (Florita),Philippines,PHL,Luzon,compound,,Tropical storm rainfall,7,,,17.0,121.7,area,curated,520073320;520067465;520065514,channel-point,4.2,20422
 2022-08-27,2022-09-03,2022 Niger State floods,Nigeria,NGA,"Niger River, central Nigeria",riverine,,Seasonal rainfall,,,Orange,8.73,5.76,gdacs,curated,140768434;140766978;140765522,at-location,17.6,1663759
 2022-08-29,2022-08-29,BEN: Flood 2022,Benin,BEN,,unclassified,,not recorded by source,,,,9.3,2.35,country,ifrc,,,,
-2022-09-01,2022-09-30,2022 Adamawa State flood,Nigeria,NGA,"Adamawa, Benue River",compound,,"Heavy rain, river overflow, dam spill",25,"6,600,000 exposed",,9.2,12.48,area,curated,140775658;140730521;140774202,largest-in-area,95.5,164539
+2022-09-01,2022-09-30,2022 Adamawa State flood,Nigeria,NGA,"Adamawa, Benue River",compound,,"Heavy rain, river overflow, dam spill",25,"6,600,000 exposed",,9.2,12.48,area,curated,140785864;140551449;140549993,channel-point,2.4,102459
 2022-09-02,2022-09-02,Inondation à Bani,Mali,MLI,,unclassified,,not recorded by source,,,,17.55,-4.0,country,ifrc,,,,
 2022-09-02,2022-09-02,Plovdiv Floods,Bulgaria,BGR,,unclassified,,not recorded by source,,,,42.75,25.5,country,ifrc,,,,
 2022-09-05,2022-09-05,Heavy rains and strong winds,Sri Lanka,LKA,,unclassified,,not recorded by source,,,,7.9,80.75,country,ifrc,,,,
@@ -109,7 +109,7 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2022-09-14,2022-09-14,Guinea: 2022 Kankan floods,Guinea,GIN,,unclassified,,not recorded by source,,,,9.9,-11.35,country,ifrc,,,,
 2022-09-14,2022-09-16,Typhoon Muifa flooding,China; Taiwan,CHN;TWN,"Shanghai, Zhejiang",compound,,Typhoon Muifa landfall rainfall and surge,,,Red,31.23,121.47,gdacs,curated,420775598;420784815;420783791,at-location,18.9,25266
 2022-09-15,2022-09-16,2022 Marche flood,Italy,ITA,"Senigallia, Misa River",flash,,"Self-regenerating storm, 420 mm in 8 h",12,,,43.71,13.22,place,curated,210226228;210222005;210210390,at-location,6.0,445
-2022-09-16,2022-09-24,Hurricane Fiona,Puerto Rico; Dominican Rep.; Canada,PRI;DOM;CAN,Puerto Rico; Atlantic Canada,compound,,Tropical cyclone rainfall and surge,29,USD 3bn,,18.2,-66.5,area,curated,780105496;780103191;780105112,largest-in-area,71.7,793
+2022-09-16,2022-09-24,Hurricane Fiona,Puerto Rico; Dominican Rep.; Canada,PRI;DOM;CAN,Puerto Rico; Atlantic Canada,compound,,Tropical cyclone rainfall and surge,29,USD 3bn,,18.2,-66.5,area,curated,780119321;780118937;780108955,channel-point,4.5,540
 2022-09-20,2022-09-20,Heavy Rains,Honduras,HND,,unclassified,,not recorded by source,,,,14.75,-86.25,country,ifrc,,,,
 2022-09-24,2022-09-24,Tropical Storm Ian,Jamaica,JAM,,unclassified,compound,not recorded by source,,,,18.1,-77.25,country,ifrc,,,,
 2022-09-26,2022-09-26,EL SALVADOR STRATIFIED ALERT FOR RAINS,El Salvador,SLV,,unclassified,compound,not recorded by source,,,,13.8,-88.9,country,ifrc,,,,
@@ -119,7 +119,7 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2022-10-06,2022-10-06,Monsoon Floods 2022,Thailand,THA,,unclassified,compound,not recorded by source,,"485,906 affected",,13.05,101.5,country,ifrc,,,,
 2022-10-14,2022-10-14,Flash Floods,Sri Lanka,LKA,,unclassified,flash,not recorded by source,,,,7.9,80.75,country,ifrc,,,,
 2022-10-15,2022-10-20,2022 Balrampur floods,India,IND,"Balrampur, Uttar Pradesh (Rapti)",riverine,,Late heavy rainfall,,"1,300 villages affected",,27.43,82.18,place,curated,441187911;441186535;441185159,at-location,5.0,9747
-2022-10-15,2022-10-16,2022 Greek floods,Greece,GRC,Crete,flash,,"Thunderstorm, 150 mm in under 12 h",2,,,35.3,24.9,area,curated,210101042;210099986;210153843,largest-in-area,30.5,546
+2022-10-15,2022-10-16,2022 Greek floods,Greece,GRC,Crete,flash,,"Thunderstorm, 150 mm in under 12 h",2,,,35.3,24.9,area,curated,210101027;210110532;210111590,channel-point,3.1,179
 2022-10-17,2022-10-17,TGO:Flood - 2022-10,Togo,TGO,,unclassified,,not recorded by source,,,,8.6,0.85,country,ifrc,,,,
 2022-10-17,2022-10-29,Tropical Storm Nalgae (Paeng),Philippines,PHL,"Maguindanao, Bicol",compound,,"Tropical storm rainfall, debris flows",,,Orange,12.75,122.73,gdacs,curated,520050071;520049095;520012984,at-location,36.3,68
 2022-10-20,2022-10-20,Floods 2022,Central African Republic,CAF,,unclassified,riverine,not recorded by source,,"24,758 affected",,6.65,20.95,country,ifrc,,,,
@@ -140,12 +140,12 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2022-12-12,2022-12-12,in Antalya,Türkiye,TUR,,unclassified,,not recorded by source,,,,39.0,35.25,country,ifrc,,,,
 2022-12-25,2022-12-25,monsoon flood,Malaysia,MYS,,unclassified,,not recorded by source,,,,4.1,109.45,country,ifrc,,,,
 2022-12-27,2022-12-28,2022 Jordan floods,Jordan,JOR,Petra,flash,,Historic rainstorm in a slot canyon,,"1,700 evacuated",,30.32,35.45,place,curated,290874254;290872878;290871502,at-location,9.8,141
-2022-12-31,2023-03-25,2022-2023 California floods,United States,USA,"Central Coast, Sacramento, Pajaro",compound,,"Nine atmospheric rivers, levee breaches",22+,,,36.9,-121.7,area,curated,710817744;710793937;710718546,largest-in-area,97.7,45423
+2022-12-31,2023-03-25,2022-2023 California floods,United States,USA,"Central Coast, Sacramento, Pajaro",compound,,"Nine atmospheric rivers, levee breaches",22+,,,36.9,-121.7,area,curated,710698745;710696761;710694777,channel-point,3.5,3724
 2023-01-19,2023-01-19,Serbia January Floods 2023,Serbia,SRB,,unclassified,flash,not recorded by source,,,,44.2,20.95,country,ifrc,,,,
 2023-01-22,2023-01-22,"Zambia flood, January 2023",Zambia,ZMB,,unclassified,riverine,not recorded by source,,,,-13.15,27.85,country,ifrc,,,,
 2023-01-27,2023-02-01,2023 Auckland Anniversary floods,New Zealand,NZL,"Auckland, upper North Island",pluvial-urban,,Atmospheric river; wettest day on record,4,,,-36.85,174.76,place,curated,570015491;570014467;570015494,at-location,8.9,190
 2023-02-02,2023-02-02,Winter Season 2023,Ecuador,ECU,,unclassified,,not recorded by source,,,,-1.8,-83.65,country,ifrc,,,,
-2023-02-12,2023-02-16,Cyclone Gabrielle,New Zealand,NZL,"Hawke's Bay, Gisborne (Esk, Tutaekuri)",riverine,,Ex-tropical cyclone on saturated catchments,11,NZD 14bn,,-39.4,176.85,area,curated,570095473;570088304;570087280,largest-in-area,61.2,3362
+2023-02-12,2023-02-16,Cyclone Gabrielle,New Zealand,NZL,"Hawke's Bay, Gisborne (Esk, Tutaekuri)",riverine,,Ex-tropical cyclone on saturated catchments,11,NZD 14bn,,-39.4,176.85,area,curated,570067842;570073985;570056580,channel-point,2.6,253
 2023-02-12,2023-02-12,Tropical Cyclone Freddy Response,Mozambique,MOZ,,unclassified,compound,not recorded by source,,,,-18.65,35.55,country,ifrc,,,,
 2023-02-18,2023-02-20,2023 Sao Paulo floods and landslides,Brazil,BRA,"Sao Sebastiao, Sao Paulo coast",flash,,"682 mm in 24 h, record for Brazil",65,58 missing,,-23.8,-45.41,place,curated,630007328;630011407;630004882,at-location,8.8,425
 2023-02-21,2023-03-15,Cyclone Freddy,Malawi; Mozambique; Madagascar,MWI;MOZ;MDG,"Shire River, Blantyre",compound,,Longest-lived tropical cyclone on record,"1,434","2,300,000 affected",Orange,-15.31,35.33,gdacs,curated,120717638;120666052;120694339,channel-point,4.2,133734
@@ -178,7 +178,7 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2023-05-25,2023-05-25,Floods Quilmes 2023,Argentina,ARG,,unclassified,pluvial-urban,not recorded by source,,,,-38.4,-63.6,country,ifrc,,,,
 2023-05-30,2023-05-30,30-05-2023,Bosnia and Herzegovina,BIH,,unclassified,,not recorded by source,,,,43.9,17.7,country,ifrc,,,,
 2023-06-01,2023-06-30,2023 Samoa floods,Samoa,WSM,Savai'i,flash,,300 mm in 24 h,,,,-13.63,-172.43,area,curated,,,,
-2023-06-02,2023-06-06,2023 Haiti floods,Haiti,HTI,western departments,flash,,Heavy rains on deforested terrain,51,18 missing,,18.55,-72.4,area,curated,780057855;780049025;780048641,largest-in-area,87.2,8527
+2023-06-02,2023-06-06,2023 Haiti floods,Haiti,HTI,western departments,flash,,Heavy rains on deforested terrain,51,18 missing,,18.55,-72.4,area,curated,780053653;780014102;780008340,channel-point,1.2,23
 2023-06-04,2023-06-04,Emerald Floods,Ecuador,ECU,,unclassified,,not recorded by source,,,,-1.8,-83.65,country,ifrc,,,,
 2023-06-06,2023-06-20,Destruction of the Kakhovka Dam,Ukraine,UKR,"Lower Dnipro, Kherson Oblast",dam-failure,,Wartime breach of a major hydro dam,59-300,80 settlements flooded,,46.78,33.37,place,curated,220654259;220652883;220661137,at-location,4.4,538820
 2023-06-11,2023-06-11,Amuru-kilak,Uganda,UGA,,unclassified,,not recorded by source,,,,1.4,32.3,country,ifrc,,,,
@@ -194,12 +194,12 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2023-07-05,2023-07-06,Storm Poly,Netherlands; Germany,NLD;DEU,Benelux,pluvial-urban,,Rare summer European windstorm,2,,,52.4,4.9,area,curated,230524848;230559667;230487858,largest-in-area,74.9,163181
 2023-07-07,2023-07-15,2023 North India floods,India,IND,"Himachal Pradesh, Punjab, Delhi (Beas, Yamuna)",riverine,,Monsoon surge meeting a western disturbance,422,38 missing,Orange,31.82,77.35,gdacs,curated,441216754;441189233;440986961,channel-point,4.9,37780
 2023-07-07,2023-07-07,in Western Black Sea Flood,Türkiye,TUR,,unclassified,,not recorded by source,,,,39.0,35.25,country,ifrc,,,,
-2023-07-09,2023-07-29,July 2023 Northeastern US floods,United States,USA,"Vermont, New York",flash,,Slow-moving storms on saturated ground,11,,,44.26,-72.58,area,curated,740378734;740324979;740367992,largest-in-area,96.6,17371
+2023-07-09,2023-07-29,July 2023 Northeastern US floods,United States,USA,"Vermont, New York",flash,,Slow-moving storms on saturated ground,11,,,44.26,-72.58,area,curated,740349206;740412375;740404311,channel-point,4.8,1103
 2023-07-13,2023-07-20,2023 South Korea floods,South Korea,KOR,"N. Chungcheong, N. Gyeongsang (Osong)",compound,,Heaviest seasonal rain on record; underpass flooded,47,3 missing,,36.62,127.33,place,curated,410073572;410068450;410067426,at-location,8.6,1624
 2023-07-15,2023-07-15,"Pennsylvania floods, 15 July 2023",United States,USA,Bucks,flash,,Heavy rain,7,,,40.297,-74.894,place,noaa,750113831;750140470;750139878,at-location,9.1,19006
 2023-07-19,2023-07-19,FLOODS FAKO,Cameroon,CMR,,unclassified,,not recorded by source,,,,7.35,12.3,country,ifrc,,,,
-2023-07-20,2023-07-25,2023 Afghanistan floods,Afghanistan,AFG,seven provinces,flash,,Heavy seasonal rain,31,41 missing,,34.5,69.0,area,curated,440436306;440434930;440392273,largest-in-area,99.9,31431
-2023-07-22,2023-08-05,2023 Nova Scotia floods,Canada,CAN,"Halifax, West Hants",flash,,250 mm in 24 h,4,,,44.9,-63.8,area,curated,740428439;740371994;740359899,largest-in-area,53.1,2230
+2023-07-20,2023-07-25,2023 Afghanistan floods,Afghanistan,AFG,seven provinces,flash,,Heavy seasonal rain,31,41 missing,,34.5,69.0,area,curated,440412914;440411538;440368884,channel-point,1.0,2477
+2023-07-22,2023-08-05,2023 Nova Scotia floods,Canada,CAN,"Halifax, West Hants",flash,,250 mm in 24 h,4,,,44.9,-63.8,area,curated,740311547;740304825;740303481,channel-point,4.7,173
 2023-07-29,2023-08-10,2023 Beijing-Tianjin-Hebei floods,China,CHN,"Beijing, Zhuozhou, Hebei (Hai He)",riverine,,Typhoon Doksuri remnants; heaviest rain in 140 yr,81+,"1,500,000 evacuated",,39.49,115.97,area,curated,420621689;420620665;420619641,channel-point,3.1,5843
 2023-07-29,2023-07-29,Llubias de Onda del Este Afectan a Guatemala,Guatemala,GTM,,unclassified,,not recorded by source,,,,15.8,-90.25,country,ifrc,,,,
 2023-07-31,2023-07-31,Boghé Flood 2023,Mauritania,MRT,,unclassified,,not recorded by source,,,,21.0,-10.95,country,ifrc,,,,
@@ -216,7 +216,7 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2023-08-07,2023-08-07,Flash Flood and Landslide' in Chattogram Region,Bangladesh,BGD,,unclassified,flash,not recorded by source,,,,23.6,90.35,country,ifrc,,,,
 2023-08-07,2023-08-07,Mongolia floods,Mongolia,MNG,,unclassified,flash,not recorded by source,,,,46.85,103.8,country,ifrc,,,,
 2023-08-12,2023-08-12,Zhetisu Region,Kazakhstan,KAZ,,unclassified,pluvial-urban,not recorded by source,,,,48.0,66.9,country,ifrc,,,,
-2023-08-14,2023-08-16,2023 Himalayan floods,India,IND,"Himachal Pradesh, Shimla",flash,,"300+ mm rain, landslides",72,20 missing,,31.1,77.17,area,curated,440556172;440554796;440641486,largest-in-area,98.3,61379
+2023-08-14,2023-08-16,2023 Himalayan floods,India,IND,"Himachal Pradesh, Shimla",flash,,"300+ mm rain, landslides",72,20 missing,,31.1,77.17,area,curated,440477709;440476333;440474957,channel-point,0.5,7541
 2023-08-16,2023-08-18,2023 Pakistan monsoon floods,Pakistan,PAK,"Punjab, Sutlej and Ravi",riverine,,Monsoon rains returning after 2022,159,,Orange,31.0,72.0,gdacs,curated,440604336;440602960;440616719,at-location,15.7,107790
 2023-08-17,2023-08-17,Imminent floods 2023,Niger,NER,,unclassified,,not recorded by source,,,,17.6,8.05,country,ifrc,,,,
 2023-08-19,2023-08-21,"California floods, 19 August 2023",United States,USA,"Inyo, San Bernardino",flash,,Tropical system rainfall,,$512m damage,,35.251,-116.766,area,noaa,710750374;710736488;710734504,largest-in-area,99.8,16093
@@ -225,29 +225,29 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2023-08-27,2023-08-27,"Floods/Mudflows/Landslides/Rockfalls, Tajikistan:",Tajikistan,TJK,,unclassified,,not recorded by source,,,,38.85,71.25,country,ifrc,,,,
 2023-09-01,2023-09-01,Liberia: Robertsport Floods,Liberia,LBR,,unclassified,coastal,not recorded by source,,,,6.45,-9.4,country,ifrc,,,,
 2023-09-01,2023-09-03,September 2023 southwestern US floods,United States,USA,"Nevada, Arizona, California",flash,,Monsoon thunderstorms on desert surfaces,1,"70,000 stranded",,40.78,-119.21,place,curated,710821553;710819569;710823536,at-location,9.2,973
-2023-09-04,2023-09-10,2023 Rio Grande do Sul floods,Brazil,BRA,"Taquari valley, Rio Grande do Sul",riverine,,Extratropical cyclone rainfall,47,46 missing,,-29.16,-51.87,area,curated,640554952;640553800;640552648,largest-in-area,96.4,73959
+2023-09-04,2023-09-10,2023 Rio Grande do Sul floods,Brazil,BRA,"Taquari valley, Rio Grande do Sul",riverine,,Extratropical cyclone rainfall,47,46 missing,,-29.16,-51.87,area,curated,640505374;640504222;640497309,channel-point,1.6,16519
 2023-09-05,2023-09-05,Burgas,Bulgaria,BGR,,unclassified,,not recorded by source,,,,42.75,25.5,country,ifrc,,,,
-2023-09-05,2023-09-08,Storm Daniel - Thessaly floods,Greece,GRC,"Thessaly plain, Pineios River",riverine,,"Medicane; up to 1,000 mm in 24 h",17,Farmland inundated for weeks,,39.64,22.42,area,curated,210347836;210287687;210266568,largest-in-area,99.5,25443
+2023-09-05,2023-09-08,Storm Daniel - Thessaly floods,Greece,GRC,"Thessaly plain, Pineios River",riverine,,"Medicane; up to 1,000 mm in 24 h",17,Farmland inundated for weeks,,39.64,22.42,area,curated,210277141;210275030;210276085,channel-point,1.9,6600
 2023-09-07,2023-09-09,2023 Hong Kong rainstorm,Hong Kong; China,HKG;CHN,"Hong Kong, Shenzhen, Guangxi",pluvial-urban,,Typhoon Haikui residual trough; 158 mm in 1 h,15,,,22.32,114.17,place,curated,420339710;420353021;420351997,at-location,23.7,258
 2023-09-10,2023-09-12,Storm Daniel - Derna dam failures,Libya,LBY,"Derna, Wadi Derna",dam-failure,,Medicane rainfall burst two upstream dams,"5,951+","8,000+ missing; 40,000 displaced",Red,32.76,22.64,gdacs,curated,150748379;150746395;150674978,at-location,2.1,593
 2023-09-17,2023-09-17,Bukedea-Korir,Uganda,UGA,,unclassified,,not recorded by source,,,,1.4,32.3,country,ifrc,,,,
 2023-09-17,2023-09-17,Flooding in Zagatala,Azerbaijan,AZE,,unclassified,,not recorded by source,,,,40.15,47.6,country,ifrc,,,,
 2023-09-17,2023-09-18,"Illinois floods, 17 September 2023",United States,USA,Cook,compound,,Heavy rain,,$50m damage,,41.732,-87.572,place,noaa,740111472;740102066;740100722,at-location,3.3,430
-2023-09-21,2023-09-22,2023 southern New Zealand floods,New Zealand,NZL,"Southland, Otago (Gore, Queenstown)",riverine,,Heavy orographic rain,,,,-46.1,168.94,area,curated,570043603;570049746;570051791,largest-in-area,73.0,20782
+2023-09-21,2023-09-22,2023 southern New Zealand floods,New Zealand,NZL,"Southland, Otago (Gore, Queenstown)",riverine,,Heavy orographic rain,,,,-46.1,168.94,area,curated,570095816;570074311;570097862,channel-point,3.6,4139
 2023-09-24,2023-09-25,2023 Nagpur flood,India,IND,"Nagpur, Maharashtra",pluvial-urban,,Cloudburst over the city,4,,,21.15,79.09,place,curated,440531837;440529085;440469921,at-location,9.1,125
-2023-09-24,2023-09-26,2023 Western Cape floods,South Africa,ZAF,Western Cape,riverine,,"Cut-off low, 24-25 September",11,"80,000 without power",,-33.6,19.3,area,curated,120216263;120212934;120182981,largest-in-area,98.0,8159
+2023-09-24,2023-09-26,2023 Western Cape floods,South Africa,ZAF,Western Cape,riverine,,"Cut-off low, 24-25 September",11,"80,000 without power",,-33.6,19.3,area,curated,120242866;120241202;120277809,channel-point,4.5,2359
 2023-09-25,2023-09-27,Jalisco flood (Autlan),Mexico,MEX,"Autlan de Navarro, Jalisco",flash,,Relentless rain on a steep catchment,8,9 missing,,19.77,-104.37,place,curated,710277029;710275045;710251238,at-location,9.6,284
 2023-09-28,2023-09-28,#1,Malaysia,MYS,,unclassified,,not recorded by source,,,,4.1,109.45,country,ifrc,,,,
 2023-09-28,2023-09-28,Monsson Floods and Dengue out break,Sri Lanka,LKA,,unclassified,,not recorded by source,,"75,734 affected",,7.9,80.75,country,ifrc,,,,
 2023-09-29,2023-09-30,September 2023 New York floods,United States,USA,"New York City, Brooklyn",pluvial-urban,,TS Ophelia remnants stalled over the city,0,,,40.68,-73.94,place,curated,750170058;750171830;750151114,at-location,7.9,37693
-2023-10-01,2023-10-31,2023 Akosombo Dam spillage,Ghana,GHA,"Lower Volta, Ada, Mepe",dam-failure,,Controlled spill after record reservoir inflow,,"35,000 displaced",,6.0,0.5,area,curated,140382813;140342044;140343496,largest-in-area,31.5,408031
+2023-10-01,2023-10-31,2023 Akosombo Dam spillage,Ghana,GHA,"Lower Volta, Ada, Mepe",dam-failure,,Controlled spill after record reservoir inflow,,"35,000 displaced",,6.0,0.5,area,curated,140375518;140371148;140344939,channel-point,4.4,402258
 2023-10-01,2023-10-01,EL NINO TANZANIA,"Tanzania, United Republic of",TZA,,unclassified,,not recorded by source,,,,-6.35,34.9,country,ifrc,,,,
 2023-10-04,2023-10-06,2023 Sikkim flash floods,India,IND,"Teesta River, Sikkim",glof,,South Lhonak glacial lake outburst; Teesta III dam destroyed,92+,Hydropower plant lost,,27.6,88.64,place,curated,441117733;441116357;441225060,at-location,9.4,3131
 2023-10-04,2023-12-06,2023 Somalia El Nino floods,Somalia,SOM,Shabelle and Juba (Beledweyne),riverine,,El Nino and positive IOD Deyr rains,118,"1,200,000 displaced",Orange,8.37,49.08,gdacs,curated,110895473;110894161;110926960,channel-point,4.3,193839
 2023-10-10,2023-10-10,Bago Flood 2023,Myanmar,MMR,,unclassified,,not recorded by source,,,,19.0,96.65,country,ifrc,,,,
 2023-10-12,2023-10-12,2023-10 Floods in Western Cape,South Africa,ZAF,,unclassified,,not recorded by source,,,,-28.55,24.7,country,ifrc,,,,
 2023-10-16,2023-10-16,FLOOD AND STRONG WIND,"Tanzania, United Republic of",TZA,,unclassified,,not recorded by source,,,,-6.35,34.9,country,ifrc,,,,
-2023-10-18,2023-10-22,Storm Babet,United Kingdom; Denmark; Germany,GBR;DNK;DEU,"Angus, Derbyshire, Jutland",compound,,"Slow-moving low, rainfall plus surge",8,,,56.73,-2.66,area,curated,230077499;230074234;230073146,largest-in-area,54.1,7161
+2023-10-18,2023-10-22,Storm Babet,United Kingdom; Denmark; Germany,GBR;DNK;DEU,"Angus, Derbyshire, Jutland",compound,,"Slow-moving low, rainfall plus surge",8,,,56.73,-2.66,area,curated,230056811;230088364;230085100,channel-point,4.9,623
 2023-10-23,2023-12-06,2023 Kenya floods,Kenya,KEN,"Tana River, Garissa, Nairobi",riverine,,El Nino short rains,170+,"500,000 displaced",Orange,1.44,38.43,gdacs,curated,110391806;110390494;110389182,channel-point,4.3,32453
 2023-10-23,2023-10-23,Pallisa-Chelekura Sub County,Uganda,UGA,,unclassified,,not recorded by source,,,,1.4,32.3,country,ifrc,,,,
 2023-10-24,2023-10-26,Cyclone Hamoon flooding,Bangladesh,BGD,"Chattogram, Cox's Bazar",compound,,Cyclone landfall rainfall,,,Orange,21.18,92.0,gdacs,curated,440578616;440610263;440535960,at-location,15.0,245
@@ -269,7 +269,7 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2023-11-17,2023-11-17,Dominican Republic: Floods 2023,Dominican Republic,DOM,,unclassified,pluvial-urban,not recorded by source,,"37,060 affected",,18.75,-70.2,country,ifrc,,,,
 2023-11-20,2023-11-20,"Alaska floods, 20 November 2023",United States,USA,"Craig Coastal, Wrangell Channels",flash,,Heavy rain,6,1 injured; $2m damage,,56.236,-133.04,place,noaa,720113472;720085701;720065855,at-location,8.1,88
 2023-11-28,2023-11-28,11-2023 Floods,Angola,AGO,,unclassified,,not recorded by source,,,,-11.2,17.85,country,ifrc,,,,
-2023-12-02,2023-12-06,2023 Pacific Northwest floods,United States,USA,"Western Washington, Oregon",riverine,,Atmospheric river,2,,,48.0,-122.1,area,curated,720183754;720161926;720163900,largest-in-area,39.2,7903
+2023-12-02,2023-12-06,2023 Pacific Northwest floods,United States,USA,"Western Washington, Oregon",riverine,,Atmospheric river,2,,,48.0,-122.1,area,curated,720159928;720144059;720153979,channel-point,1.5,7764
 2023-12-03,2023-12-03,"Floods in four provinces of the DRC: Nord-Ubangi, Sud-Ubangi, Haut-Uélé and Tshopo",Democratic Republic of Congo,COD,,unclassified,,not recorded by source,,,,-4.05,21.75,country,ifrc,,,,
 2023-12-17,2023-12-17,North East Monsoon,Sri Lanka,LKA,,unclassified,,not recorded by source,,,,7.9,80.75,country,ifrc,,,,
 2023-12-18,2024-01-03,2023-24 German Christmas floods,Germany,DEU,"Weser, Aller, Elbe, Lower Saxony",riverine,,Weeks of rain on saturated ground,,,Orange,52.84,9.08,gdacs,curated,230436677;230435589;230488902,at-location,19.5,40496
@@ -283,19 +283,19 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2024-01-10,2024-01-10,North East Monsoon Rains 2024,Sri Lanka,LKA,,unclassified,,not recorded by source,,,,7.9,80.75,country,ifrc,,,,
 2024-01-16,2024-01-16,Effects of Shearline and Trough of LPA,Philippines,PHL,,unclassified,,not recorded by source,,,,12.85,121.75,country,ifrc,,,,
 2024-01-25,2024-01-25,QLD Severe Weather Jan-Feb 2024,Australia,AUS,,unclassified,compound,not recorded by source,,,,-26.55,133.45,country,ifrc,,,,
-2024-02-01,2024-02-07,February 2024 California atmospheric rivers,United States,USA,"Los Angeles, Santa Barbara",flash,,Two atmospheric rivers in succession,9,,,34.05,-118.24,area,curated,710571936;710554073;710552089,largest-in-area,53.6,6949
+2024-02-01,2024-02-07,February 2024 California atmospheric rivers,United States,USA,"Los Angeles, Santa Barbara",flash,,Two atmospheric rivers in succession,9,,,34.05,-118.24,area,curated,710556054;710554070;710470740,channel-point,1.8,2385
 2024-02-03,2024-06-12,2024 Papua (Indonesia) floods,Indonesia,IDN,Central Papua highlands,riverine,,Prolonged seasonal rainfall,,,Orange,-4.49,136.51,gdacs,curated,530218090;530191943;530163058,at-location,19.2,1433
 2024-02-24,2024-02-24,BDI: Flood-02-2024,Burundi,BDI,,unclassified,,not recorded by source,,,,-3.4,29.9,country,ifrc,,,,
 2024-02-28,2024-02-28,Flood emergency - Bolivia 2024,Bolivia,BOL,,unclassified,riverine,not recorded by source,,,,-16.3,-63.55,country,ifrc,,,,
-2024-02-29,2024-09-04,2024 Pakistan floods,Pakistan,PAK,"Sindh, Balochistan, KP, Gilgit-Baltistan",flash,,Unseasonal heavy rainfall,100,,,30.0,68.0,area,curated,441187825;441183696;441182320,largest-in-area,66.0,24539
+2024-02-29,2024-09-04,2024 Pakistan floods,Pakistan,PAK,"Sindh, Balochistan, KP, Gilgit-Baltistan",flash,,Unseasonal heavy rainfall,100,,,30.0,68.0,area,curated,440357861;440356485;440355109,channel-point,3.0,5104
 2024-02-29,2024-02-29,Jijel Floods,Algeria,DZA,,unclassified,,not recorded by source,,,,28.05,1.7,country,ifrc,,,,
 2024-03-03,2024-03-03,Flash Floods - Currents,Argentina,ARG,,unclassified,flash,not recorded by source,,,,-38.4,-63.6,country,ifrc,,,,
 2024-03-06,2024-09-04,2024 Afghanistan-Pakistan floods,Afghanistan; Pakistan,AFG;PAK,"Baghlan, Ghor, Khyber Pakhtunkhwa",flash,,Unusually heavy rain on bare catchments,"1,084",40 missing,Orange,35.93,64.62,gdacs,curated,470147736;470134297;470141018,at-location,17.2,3388
-2024-03-07,2024-03-13,2024 Sumatra flash floods,Indonesia,IDN,"West Sumatra, North Sumatra",flash,,Higher-than-normal monsoon rainfall,26,USD 10.5m,,-1.2,100.5,area,curated,510056952;510055576;510054200,largest-in-area,97.4,6794
+2024-03-07,2024-03-13,2024 Sumatra flash floods,Indonesia,IDN,"West Sumatra, North Sumatra",flash,,Higher-than-normal monsoon rainfall,26,USD 10.5m,,-1.2,100.5,area,curated,510047351;510045975;510000568,channel-point,1.1,149
 2024-03-13,2024-03-13,TS Filipo Flooding,Mozambique,MOZ,,unclassified,compound,not recorded by source,,,,-18.65,35.55,country,ifrc,,,,
 2024-03-15,2024-03-15,Flood Gualeguay - Entre Ríos,Argentina,ARG,,unclassified,,not recorded by source,,,,-38.4,-63.6,country,ifrc,,,,
 2024-03-17,2024-05-03,2024 Burundi floods,Burundi,BDI,"Lake Tanganyika, Rusizi plain",riverine,,Record lake level and El Nino rains,,"300,000 displaced",Orange,-2.97,29.19,gdacs,curated,130714677;130699267;130685570,at-location,16.3,11919
-2024-03-18,2024-03-22,2024 Papua New Guinea floods,Papua New Guinea,PNG,"East Sepik, Morobe",compound,,Torrential rain combined with king tides,23,,,-5.2,145.2,area,curated,530205702;530202952;530185065,largest-in-area,98.6,16086
+2024-03-18,2024-03-22,2024 Papua New Guinea floods,Papua New Guinea,PNG,"East Sepik, Morobe",compound,,Torrential rain combined with king tides,23,,,-5.2,145.2,area,curated,530197403;530183644;530201533,channel-point,3.1,77315
 2024-03-19,2024-03-19,Floods La Plata,Argentina,ARG,,unclassified,,not recorded by source,,,,-38.4,-63.6,country,ifrc,,,,
 2024-03-21,2024-03-21,"Uruguay flood, March 2024",Uruguay,URY,,unclassified,,not recorded by source,,,,-32.5,-55.8,country,ifrc,,,,
 2024-03-24,2024-03-24,Maputo Floods,Mozambique,MOZ,,unclassified,compound,not recorded by source,,,,-18.65,35.55,country,ifrc,,,,
@@ -319,10 +319,10 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2024-05-07,2024-05-07,"Uruguay flood, May 2024",Uruguay,URY,,unclassified,,not recorded by source,,,,-32.5,-55.8,country,ifrc,,,,
 2024-05-11,2024-05-20,2024 West Sumatra floods,Indonesia,IDN,"Agam, Tanah Datar (Mt Marapi)",compound,,Flash floods carrying cold lahars,67,20 missing,,-0.38,100.47,place,curated,510007404;510006028;510004644,at-location,9.0,9
 2024-05-22,2024-05-22,Flood Grand Lomé,Togo,TGO,,unclassified,,not recorded by source,,,,8.6,0.85,country,ifrc,,,,
-2024-05-26,2024-05-28,2024 Armenia-Georgia floods,Armenia; Georgia,ARM;GEO,"Debed, Aghstev, Tashir rivers",riverine,,Heavy rainfall; bridges collapsed,4,269 evacuated,,41.1,44.66,area,curated,280432851;280431699;280423634,largest-in-area,99.2,34412
+2024-05-26,2024-05-28,2024 Armenia-Georgia floods,Armenia; Georgia,ARM;GEO,"Debed, Aghstev, Tashir rivers",riverine,,Heavy rainfall; bridges collapsed,4,269 evacuated,,41.1,44.66,area,curated,280408657;280407505;280406353,channel-point,3.0,2968
 2024-06-01,2024-09-30,2024 West African floods,Nigeria; Niger; Chad; Mali; Cameroon,NGA;NER;TCD;MLI;CMR,Niger and Benue basins,riverine,,Exceptional West African monsoon,"1,500+","1,000,000+ displaced",,12.0,9.0,basin,curated,140633097;140689878;140713173,channel-point,2.8,2031146
-2024-06-01,2024-06-10,2024 southern Germany floods,Germany,DEU,"Bavaria, Baden-Wurttemberg (Danube)",riverine,,Record June rainfall; several dams failed,9,"3,000+ displaced",,48.6,10.8,area,curated,220688503;220687127;220685752,largest-in-area,99.9,26475
-2024-06-01,2024-06-05,June 2024 South African storm complex,South Africa,ZAF,"Eastern Cape, KwaZulu-Natal",compound,,Cut-off low with embedded tornadoes,23+,5+ missing,,-30.6,30.1,area,curated,120450702;120449038;120439053,largest-in-area,98.0,8434
+2024-06-01,2024-06-10,2024 southern Germany floods,Germany,DEU,"Bavaria, Baden-Wurttemberg (Danube)",riverine,,Record June rainfall; several dams failed,9,"3,000+ displaced",,48.6,10.8,area,curated,220705031;220672008;220670632,channel-point,3.5,14199
+2024-06-01,2024-06-05,June 2024 South African storm complex,South Africa,ZAF,"Eastern Cape, KwaZulu-Natal",compound,,Cut-off low with embedded tornadoes,23+,5+ missing,,-30.6,30.1,area,curated,120458938;120487225;120419006,channel-point,4.4,4729
 2024-06-10,2024-09-16,2024 India monsoon floods,India,IND,"Assam, Bihar, Gujarat (Brahmaputra, Ganga)",riverine,,Monsoon rainfall,"1,878+","351,000+ displaced",Orange,27.13,80.86,gdacs,curated,441048992;441152191;441142558,channel-point,4.4,437232
 2024-06-10,2024-06-10,"Nepal: Floods EAP, 2024",Nepal,NPL,,unclassified,flash,not recorded by source,,,,28.4,84.15,country,ifrc,,,,
 2024-06-11,2024-06-11,Hydrometeorological Event,Chile,CHL,,unclassified,,not recorded by source,,,,-36.7,-71.1,country,ifrc,,,,
@@ -337,11 +337,11 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2024-06-18,2024-06-18,Flood in Ulaanbaatar No.1,Mongolia,MNG,,unclassified,riverine,not recorded by source,,,,46.85,103.8,country,ifrc,,,,
 2024-06-20,2024-06-30,"Iowa floods, 20 June 2024",United States,USA,"Buena Vista, Cherokee, Clay, Dickinson",riverine,,Heavy rain,2,$61m damage,,43.006,-95.945,area,noaa,760553092;760646274;760684545,largest-in-area,96.6,872330
 2024-06-20,2024-06-30,"South Dakota floods, 20 June 2024",United States,USA,"Aurora, Bon Homme, Brookings, Brule",riverine,,Heavy rain,1,$101m damage,,43.445,-97.277,area,noaa,760566369;760564705;760619615,largest-in-area,97.7,844733
-2024-06-21,2024-06-30,2024 Switzerland floods,Switzerland,CHE,"Valais, Ticino, Graubunden",flash,,"Storm series, debris flows, A13 severed",18,,,46.3,8.3,area,curated,210194452;210212403;210211347,largest-in-area,99.8,7838
-2024-06-24,2024-06-28,2024 New Zealand East Coast floods,New Zealand,NZL,"Hawke's Bay, Gisborne, Wairoa",riverine,,Torrential rain,,400 properties flooded,,-39.03,177.42,area,curated,570095473;570088304;570087280,largest-in-area,4.2,3362
+2024-06-21,2024-06-30,2024 Switzerland floods,Switzerland,CHE,"Valais, Ticino, Graubunden",flash,,"Storm series, debris flows, A13 severed",18,,,46.3,8.3,area,curated,210188072;210187016;210239815,channel-point,1.3,3064
+2024-06-24,2024-06-28,2024 New Zealand East Coast floods,New Zealand,NZL,"Hawke's Bay, Gisborne, Wairoa",riverine,,Torrential rain,,400 properties flooded,,-39.03,177.42,area,curated,570095473;570088304;570087280,channel-point,3.1,3362
 2024-07-01,2024-07-01,2024 Floods Simplified Early Action Protocol,Burundi,BDI,,unclassified,,not recorded by source,,,,-3.4,29.9,country,ifrc,,,,
 2024-07-01,2024-12-31,2024 South Sudan floods,South Sudan,SSD,"Sudd, White Nile, Warrap",riverine,,Sustained Lake Victoria overflow,,"735,000 impacted",,8.5,30.0,basin,curated,,,,
-2024-07-01,2024-08-31,2024 Yemen floods,Yemen,YEM,"Hodeidah, Marib, Taiz",flash,,Heavy rainfall on arid terrain,100+,Thousands displaced,,14.8,44.3,area,curated,290248921;290247545;290246169,largest-in-area,96.9,10143
+2024-07-01,2024-08-31,2024 Yemen floods,Yemen,YEM,"Hodeidah, Marib, Taiz",flash,,Heavy rainfall on arid terrain,100+,Thousands displaced,,14.8,44.3,area,curated,290214544;290211791;290210415,channel-point,2.5,500
 2024-07-01,2024-07-01,TJK: Flood-Mudflows,Tajikistan,TJK,,unclassified,,not recorded by source,,,,38.85,71.25,country,ifrc,,,,
 2024-07-03,2024-07-03,Hurricane Beryl,Costa Rica,CRI,,unclassified,compound,not recorded by source,,,,9.65,-84.25,country,ifrc,,,,
 2024-07-04,2024-07-05,2024 Lekki flood,Nigeria,NGA,"Lekki, Lagos State",pluvial-urban,,Heavy rain on reclaimed coastal land,,,,6.44,3.55,place,curated,140534184;140531271;140529815,at-location,9.5,34171
@@ -370,16 +370,16 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2024-09-16,2024-09-16,"Sierra Leone flood, September 2024",Sierra Leone,SLE,,unclassified,,not recorded by source,,,,8.5,-11.8,country,ifrc,,,,
 2024-09-17,2024-09-17,West Coast,Malaysia,MYS,,unclassified,,not recorded by source,,,,4.1,109.45,country,ifrc,,,,
 2024-09-24,2024-10-02,Hurricane Helene,United States; Mexico; Cuba,USA;MEX;CUB,"Western North Carolina, Big Bend FL",compound,,"Orographic rainfall ahead of landfall, plus surge",253,USD 78bn,,35.6,-82.55,area,curated,760585214;760658432;760583553,channel-point,1.9,2304
-2024-09-26,2024-09-27,2024 Jivitputrika drownings,India,IND,"Bihar, 15 districts",riverine,,Festival bathing in swollen rivers,46,,,25.6,85.1,area,curated,441098566;441097190;441137091,largest-in-area,98.4,808962
+2024-09-26,2024-09-27,2024 Jivitputrika drownings,India,IND,"Bihar, 15 districts",riverine,,Festival bathing in swollen rivers,46,,,25.6,85.1,area,curated,441115065;441113689;441112313,channel-point,2.7,749941
 2024-09-26,2024-09-28,2024 Nepal floods,Nepal,NPL,"Kathmandu valley, Bagmati, Koshi",riverine,,Heaviest rainfall recorded since 1970,300+,50+ missing,Orange,28.38,84.0,gdacs,curated,441000767;441094334;441092958,channel-point,4.8,622
 2024-09-29,2024-09-29,Panama Flood,Panama,PAN,,unclassified,,not recorded by source,,,,8.45,-80.1,country,ifrc,,,,
-2024-10-02,2024-10-05,2024 Otago floods,New Zealand,NZL,"Dunedin, North Otago, Clutha",pluvial-urban,,Two months of rain in three days,,,,-45.87,170.5,area,curated,570043603;570049746;570051791,largest-in-area,75.2,20782
+2024-10-02,2024-10-05,2024 Otago floods,New Zealand,NZL,"Dunedin, North Otago, Clutha",pluvial-urban,,Two months of rain in three days,,,,-45.87,170.5,area,curated,570081467;570080443;570078396,channel-point,2.5,46
 2024-10-03,2024-10-05,2024 Bosnia and Herzegovina floods,Bosnia and Herzegovina,BIH,"Jablanica, Konjic, Kiseljak",compound,,Atmospheric river; quarry debris flow,27,,Orange,45.12,17.0,gdacs,curated,220478250;220454857;220476874,at-location,18.8,32903
 2024-10-09,2024-10-10,"Florida floods, 9 October 2024",United States,USA,"Brevard, Indian River, Lake, Orange",compound,,Tropical system rainfall,,$295m damage,,28.351,-81.105,area,noaa,750056113;750057890;750057298,largest-in-area,99.8,8333
 2024-10-10,2024-10-10,BFA Floods 2024,Burkina Faso,BFA,,unclassified,,not recorded by source,,,,12.25,-1.6,country,ifrc,,,,
 2024-10-12,2024-10-12,Hajigabul,Azerbaijan,AZE,,unclassified,,not recorded by source,,,,40.15,47.6,country,ifrc,,,,
 2024-10-13,2024-10-13,"Benin flood, October 2024",Benin,BEN,,unclassified,riverine,not recorded by source,,,,9.3,2.35,country,ifrc,,,,
-2024-10-18,2024-10-20,2024 British Columbia floods,Canada,CAN,Southwestern British Columbia,flash,,"Atmospheric river, debris flows",4,,,49.4,-121.6,area,curated,720213419;720191593;720189609,largest-in-area,98.1,241376
+2024-10-18,2024-10-20,2024 British Columbia floods,Canada,CAN,Southwestern British Columbia,flash,,"Atmospheric river, debris flows",4,,,49.4,-121.6,area,curated,720165784;720163800;720163796,channel-point,2.8,226836
 2024-10-19,2024-10-19,Belize potential Floods,Belize,BLZ,,unclassified,compound,not recorded by source,,,,17.15,-88.35,country,ifrc,,,,
 2024-10-19,2024-10-22,"New Mexico floods, 19 October 2024",United States,USA,"Chaves, San Miguel",compound,,Heavy rain,2,$510m damage,,33.688,-104.625,area,noaa,770482754;770481714;770480674,largest-in-area,97.1,44762
 2024-10-20,2024-10-26,Cyclone Dana floods,India,IND,"Odisha, West Bengal",compound,,Cyclone landfall rainfall and surge,,,Red,20.54,84.69,gdacs,curated,440628184;440626808;440604791,at-location,19.9,126399
@@ -392,7 +392,7 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2024-11-09,2024-11-09,Flash Flooding,Grenada,GRD,,unclassified,flash,not recorded by source,,,,12.15,-61.6,country,ifrc,,,,
 2024-11-10,2024-11-10,"Floods in Choco, La Guajira, Santander, Cundinamarca, Antioquia",Colombia,COL,,unclassified,compound,not recorded by source,,,,4.6,-72.95,country,ifrc,,,,
 2024-11-15,2024-11-15,Tormenta Tropical Sara,Guatemala,GTM,,unclassified,compound,not recorded by source,,,,15.8,-90.25,country,ifrc,,,,
-2024-11-20,2024-11-30,Cyclone Robyn floods,Indonesia,IDN,"Sumatra, Java",flash,,Tropical cyclone rainfall,41,4 missing,,-3.0,104.0,area,curated,510131448;510117689;510116313,largest-in-area,97.9,55497
+2024-11-20,2024-11-30,Cyclone Robyn floods,Indonesia,IDN,"Sumatra, Java",flash,,Tropical cyclone rainfall,41,4 missing,,-3.0,104.0,area,curated,510132827;510123196;510121820,channel-point,1.3,55338
 2024-11-23,2024-11-23,Storm Bert,United Kingdom,GBR,,unclassified,,not recorded by source,,,,55.35,-3.45,country,ifrc,,,,
 2024-11-24,2024-11-24,TANZANIA TARIME FLOODS,"Tanzania, United Republic of",TZA,,unclassified,,not recorded by source,,,,-6.35,34.9,country,ifrc,,,,
 2024-11-25,2025-02-28,2024-2025 SE and South Asia floods,Malaysia; Thailand; Indonesia; Sri Lanka,MYS;THA;IDN;LKA,"Kelantan, Narathiwat, Aceh",riverine,,La Nina monsoon surge and Cyclone Fengal,"1,200+",,,5.5,100.5,basin,curated,430076646;430055138,channel-point,4.0,12163
@@ -402,13 +402,13 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2025-01-01,2025-04-17,2025 Bolivia floods,Bolivia,BOL,"all nine departments; Beni, La Paz",riverine,,Prolonged anomalous wet season,55+,National emergency,Orange,-16.51,-68.11,gdacs,curated,620312147;620292882;620319025,at-location,19.6,669
 2025-01-12,2025-01-14,2025 Vale do Aco floods,Brazil,BRA,"Ipatinga, Minas Gerais",flash,,Stationary ZCAS convection,12,,,-19.47,-42.54,place,curated,630181806;630180990;630175279,at-location,8.2,24490
 2025-01-20,2025-01-22,2025 Pekalongan flood and landslide,Indonesia,IDN,"Pekalongan, Central Java",flash,,"Heavy rain, landslide onto buildings",25,2 missing,,-6.89,109.68,place,curated,510124879;510152401;510127631,at-location,8.7,343
-2025-01-26,2025-04-30,2025 Queensland floods,Australia,AUS,"Townsville, Ingham, western Qld",riverine,,Slow tropical low; record Herbert River peak,33,"2 direct, 31 from disease outbreak",,-19.0,146.4,area,curated,541240918;541230165;541228821,largest-in-area,99.7,27649
+2025-01-26,2025-04-30,2025 Queensland floods,Australia,AUS,"Townsville, Ingham, western Qld",riverine,,Slow tropical low; record Herbert River peak,33,"2 direct, 31 from disease outbreak",,-19.0,146.4,area,curated,541172324,channel-point,2.1,8113
 2025-02-05,2025-02-05,Lenkaran,Azerbaijan,AZE,,unclassified,pluvial-urban,not recorded by source,,,,40.15,47.6,country,ifrc,,,,
 2025-02-06,2025-02-06,Mtwara Floods In Tanzania,"Tanzania, United Republic of",TZA,,unclassified,,not recorded by source,,,,-6.35,34.9,country,ifrc,,,,
 2025-02-06,2025-02-06,"Viet Nam: Flood, 2025",Viet Nam,VNM,,unclassified,,not recorded by source,,,,15.8,105.8,country,ifrc,,,,
 2025-02-14,2025-02-14,2025 Floods and environmental pollution,Ecuador,ECU,,unclassified,,not recorded by source,,"500,000 affected",,-1.8,-83.65,country,ifrc,,,,
-2025-02-15,2025-02-17,February 2025 North American storm complex,United States,USA,"Kentucky, West Virginia, Virginia",flash,,Storm system with tornadoes and flash flooding,19,,,37.4,-82.9,area,curated,760738099;760706485;760698167,largest-in-area,97.9,10588
-2025-02-17,2025-02-24,2025 Botswana floods,Botswana,BWA,"Gaborone, Francistown, Ghanzi",pluvial-urban,,Days of severe rainfall; dams overflowed,,Schools closed nationwide,,-24.65,25.91,area,curated,120643271;120646600;120708169,largest-in-area,99.3,16196
+2025-02-15,2025-02-17,February 2025 North American storm complex,United States,USA,"Kentucky, West Virginia, Virginia",flash,,Storm system with tornadoes and flash flooding,19,,,37.4,-82.9,area,curated,760651646;760656640;760616705,channel-point,3.7,1194
+2025-02-17,2025-02-24,2025 Botswana floods,Botswana,BWA,"Gaborone, Francistown, Ghanzi",pluvial-urban,,Days of severe rainfall; dams overflowed,,Schools closed nationwide,,-24.65,25.91,area,curated,120651630;120661615;120556785,channel-point,3.8,4600
 2025-02-18,2025-02-18,"Timor Leste: Flood sEAP, 2025",Timor-Leste,TLS,,unclassified,,not recorded by source,,,,-8.85,125.7,country,ifrc,,,,
 2025-03-03,2025-03-03,"Floodings in Jambi, Jakarta, Banten and West Java - Update #1",Indonesia,IDN,,unclassified,,not recorded by source,,,,-2.5,118.0,country,ifrc,,,,
 2025-03-07,2025-03-10,2025 Bahia Blanca floods,Argentina,ARG,"Bahia Blanca, Buenos Aires Province",flash,,"400 mm in 8 h, a year's rain in one day",17,200+ unaccounted,,-38.72,-62.27,place,curated,650357151;650351552;650350752,at-location,5.2,3088
@@ -423,12 +423,12 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2025-04-28,2025-04-28,"Floods, landslides in urban and rural areas",Dominican Republic,DOM,,unclassified,,not recorded by source,,,,18.75,-70.2,country,ifrc,,,,
 2025-04-30,2025-04-30,South Africa floods,South Africa,ZAF,,unclassified,flash,not recorded by source,,,,-28.55,24.7,country,ifrc,,,,
 2025-05-01,2025-05-14,May 2025 DR Congo floods,DR Congo,COD,"Maniema, Kasai",riverine,,Heavy seasonal rain,,,Orange,-3.27,27.87,gdacs,curated,130706132;130704420;130726674,at-location,19.7,5849
-2025-05-12,2025-05-16,May 2025 Mid-Atlantic US flood,United States,USA,"North Carolina, Virginia, Pennsylvania",flash,,Slow-moving system,1,,,37.5,-79.0,area,curated,750129884;750128700;750118637,largest-in-area,99.6,17341
+2025-05-12,2025-05-16,May 2025 Mid-Atlantic US flood,United States,USA,"North Carolina, Virginia, Pennsylvania",flash,,Slow-moving system,1,,,37.5,-79.0,area,curated,750113911;750113319;750112727,channel-point,3.2,1029
 2025-05-14,2025-05-14,Algeria,Algeria,DZA,,unclassified,flash,not recorded by source,,,,28.05,1.7,country,ifrc,,,,
 2025-05-14,2025-05-14,KYELA FLOODS IN MBEYA REGION TANZANIA,"Tanzania, United Republic of",TZA,,unclassified,pluvial-urban,not recorded by source,,,,-6.35,34.9,country,ifrc,,,,
 2025-05-15,2025-05-15,Flooding and Landslides in Rural and Urban Areas,Dominican Republic,DOM,,unclassified,,not recorded by source,,,,18.75,-70.2,country,ifrc,,,,
 2025-05-17,2025-05-17,Severe flooding in the Metropolitan Area of Buenos Aires (AMBA),Argentina,ARG,,unclassified,,not recorded by source,,"250,000 affected",,-38.4,-63.6,country,ifrc,,,,
-2025-05-19,2025-05-25,2025 New South Wales floods,Australia,AUS,"Mid North Coast, Taree (Manning River)",riverine,,Stationary coastal trough; record peaks,5,"50,000 isolated",,-31.9,152.46,area,curated,541727883;541726539;541725195,largest-in-area,96.8,10911
+2025-05-19,2025-05-25,2025 New South Wales floods,Australia,AUS,"Mid North Coast, Taree (Manning River)",riverine,,Stationary coastal trough; record peaks,5,"50,000 isolated",,-31.9,152.46,area,curated,541512875;541452397;541557226,channel-point,4.9,7854
 2025-05-28,2025-05-30,2025 Mokwa flood,Nigeria,NGA,"Mokwa, Niger State",dam-failure,,"Heavy rain, dam collapse, embankment failure",500+,"600+ missing; 4,000 homes lost",Orange,9.3,5.05,gdacs,curated,140790239;140788783;140746562,at-location,10.9,1587254
 2025-05-28,2025-05-28,Floods in East Kalimantan Province,Indonesia,IDN,,unclassified,,not recorded by source,,,,-2.5,118.0,country,ifrc,,,,
 2025-05-30,2025-05-30,South West Monsson Activation,Sri Lanka,LKA,,unclassified,,not recorded by source,,,,7.9,80.75,country,ifrc,,,,
@@ -439,7 +439,7 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2025-06-14,2025-06-14,"West Virginia floods, 14 June 2025",United States,USA,Ohio,flash,,Heavy rain,9,$2m damage,,40.09,-80.64,place,noaa,760821162;760744617;760849448,at-location,10.0,65521
 2025-06-18,2025-06-18,Ocotepeque HN,Honduras,HND,,unclassified,riverine,not recorded by source,,,,14.75,-86.25,country,ifrc,,,,
 2025-06-22,2025-06-22,Floods in North Halmahera district,Indonesia,IDN,,unclassified,,not recorded by source,,,,-2.5,118.0,country,ifrc,,,,
-2025-06-26,2025-07-15,Winter 2025 New Zealand floods,New Zealand,NZL,"Tasman, Nelson, Marlborough",riverine,,Successive atmospheric rivers,1,,,-41.3,173.0,area,curated,570066933;570070006;570066935,largest-in-area,98.1,4288
+2025-06-26,2025-07-15,Winter 2025 New Zealand floods,New Zealand,NZL,"Tasman, Nelson, Marlborough",riverine,,Successive atmospheric rivers,1,,,-41.3,173.0,area,curated,570064852;570067925;570074071,channel-point,5.0,1951
 2025-07-02,2025-07-02,"Flash Floods, 2025",Lao People's Democratic Republic,LAO,,unclassified,compound,not recorded by source,,,,18.25,103.85,country,ifrc,,,,
 2025-07-03,2025-07-03,Rainy Season 2025,Colombia,COL,,unclassified,flash,not recorded by source,,,,4.6,-72.95,country,ifrc,,,,
 2025-07-04,2025-07-08,July 2025 Central Texas floods,United States,USA,"Kerr County, Guadalupe River",flash,,Mesoscale convective vortex with tropical moisture,139+,Camp Mystic; 117 deaths in Kerr Co.,,30.07,-99.33,place,curated,770583731;770582691;770581651,at-location,8.3,1202
@@ -448,7 +448,7 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2025-07-12,2025-07-23,2025 Philippine monsoon floods,Philippines,PHL,"Luzon, Metro Manila",pluvial-urban,,SW monsoon enhanced by TS Wipha and Co-May,30,,Orange,8.49,124.66,gdacs,curated,520088269;520087293;520080462,at-location,11.6,1766
 2025-07-14,2025-07-17,July 2025 Pakistan floods,Pakistan,PAK,"Khyber Pakhtunkhwa, Punjab",flash,,Monsoon cloudbursts,,,Orange,33.71,71.27,gdacs,curated,440451471;440534032;440410202,at-location,16.2,2033
 2025-07-15,2025-09-21,2025 South Sudan floods,South Sudan,SSD,"Sudd wetland, White Nile",riverine,,Sustained high Nile flows,,,Orange,9.0,33.0,gdacs,curated,160602256;160612770;160637297,at-location,18.2,1581
-2025-07-16,2025-08-20,2025 South Korea floods,South Korea,KOR,"Sancheong, Gapyeong",flash,,Three successive record rainfall episodes,23,9 missing,,35.41,127.87,area,curated,410079769;410076695;410075671,largest-in-area,95.3,19805
+2025-07-16,2025-08-20,2025 South Korea floods,South Korea,KOR,"Sancheong, Gapyeong",flash,,Three successive record rainfall episodes,23,9 missing,,35.41,127.87,area,curated,410067479;410070550;410069526,channel-point,3.8,1037
 2025-07-16,2025-07-16,Heavy rainfall and flash floods,Thailand,THA,,unclassified,flash,not recorded by source,,,,13.05,101.5,country,ifrc,,,,
 2025-07-25,2025-07-26,"Illinois floods, 25 July 2025",United States,USA,"Cook, Du Page, Ogle, Will",compound,,Heavy rain,,$200m damage,,41.808,-88.317,area,noaa,760633032;760631368;760591433,largest-in-area,97.2,31512
 2025-07-27,2025-07-27,Nigeria - Flood,Nigeria,NGA,,unclassified,,not recorded by source,,,,9.05,8.65,country,ifrc,,,,
@@ -480,7 +480,7 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2025-09-28,2025-09-28,Impact of BUALOI tropical storm,Lao People's Democratic Republic,LAO,,unclassified,compound,not recorded by source,,,,18.25,103.85,country,ifrc,,,,
 2025-10-03,2025-10-06,2025 Nepal floods,Nepal,NPL,"Ilam, Panchthar, eastern hills",flash,,Post-monsoon cloudbursts and landslides,50+,,Orange,26.94,87.92,gdacs,curated,441104006;441102630;441101252,at-location,19.5,1048
 2025-10-03,2025-10-03,Egypt: Nile River Flood,Egypt,EGY,,unclassified,,not recorded by source,,,,26.85,30.75,country,ifrc,,,,
-2025-10-06,2025-10-15,October 2025 Mexican floods,Mexico,MEX,"Veracruz, Hidalgo, Puebla",compound,,Hurricane Priscilla and TS Raymond remnants,84,"17 missing; 100,000 homes",,20.5,-97.5,area,curated,770279344;770278304;770277264,largest-in-area,52.4,7619
+2025-10-06,2025-10-15,October 2025 Mexican floods,Mexico,MEX,"Veracruz, Hidalgo, Puebla",compound,,Hurricane Priscilla and TS Raymond remnants,84,"17 missing; 100,000 homes",,20.5,-97.5,area,curated,770228381;770243982;770242942,channel-point,3.6,1581
 2025-10-07,2025-10-07,Floods in the localities of Sibut and Carnot,Central African Republic,CAF,,unclassified,,not recorded by source,,,,6.65,20.95,country,ifrc,,,,
 2025-10-16,2025-12-06,2025 Central Vietnam floods,Vietnam,VNM,"Hue, Da Nang, Hoi An",riverine,,Record rainfall from stacked systems,,,,16.2,108.1,area,curated,430509471;430533024;430419359,channel-point,1.4,1588
 2025-10-25,2025-10-25,Indirect effects of Hurricane Melissa,Costa Rica,CRI,,unclassified,compound,not recorded by source,,,,9.65,-84.25,country,ifrc,,,,
@@ -493,21 +493,21 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2025-11-19,2025-11-19,"FLOOD, due to torrential rains and overflowing rivers",Congo,COG,,unclassified,,not recorded by source,,,,-0.65,14.9,country,ifrc,,,,
 2025-11-25,2025-12-12,2025 Southeast Asia floods (Cyclone Senyar),Indonesia; Thailand; Malaysia,IDN;THA;MYS,"North Sumatra, Aceh, Hat Yai",compound,,Rare equatorial cyclone plus monsoon surge,"1,100-1,500",~512 missing; sources differ widely,Red,13.83,100.57,gdacs,curated,430469622;430468598;430467574,at-location,14.5,148418
 2025-11-28,2025-12-05,Cyclone Ditwah,Sri Lanka; India,LKA;IND,"Sri Lanka hill country, Tamil Nadu",compound,,"Slow-moving cyclonic storm, extreme rainfall",647,183 missing,Orange,7.21,80.64,gdacs,curated,440076993;440071490;440067364,channel-point,1.4,1083
-2025-12-01,2026-03-31,2026 Zimbabwe floods,Zimbabwe,ZWE,"nationwide, 2025-26 rainy season",riverine,,Heavy rains; rivers and streams overflowed,100+,,,-19.0,29.9,area,curated,120781012;120779348;120850901,largest-in-area,99.3,19716
-2025-12-08,2025-12-15,2025 Pacific Northwest floods,United States; Canada,USA;CAN,"Western Washington, Fraser Valley",riverine,,Among the strongest atmospheric rivers on record,2,,,48.5,-122.3,area,curated,720213432;720203511;720201527,largest-in-area,90.4,241601
+2025-12-01,2026-03-31,2026 Zimbabwe floods,Zimbabwe,ZWE,"nationwide, 2025-26 rainy season",riverine,,Heavy rains; rivers and streams overflowed,100+,,,-19.0,29.9,area,curated,120799416;120797752;120719541,channel-point,4.2,23894
+2025-12-08,2025-12-15,2025 Pacific Northwest floods,United States; Canada,USA;CAN,"Western Washington, Fraser Valley",riverine,,Among the strongest atmospheric rivers on record,2,,,48.5,-122.3,area,curated,720159928;720144059;720153979,channel-point,1.5,7764
 2025-12-10,2025-12-10,"Floods in the town of Boma, Kongo Central Province in the DRC",Democratic Republic of Congo,COD,,unclassified,,not recorded by source,,,,-4.05,21.75,country,ifrc,,,,
 2025-12-10,2025-12-10,UPDATE FLASH FLOOD,Iraq,IRQ,,unclassified,flash,not recorded by source,,,,33.2,43.65,country,ifrc,,,,
 2025-12-13,2025-12-13,Floods in Santa Cruz Bolivia,Bolivia,BOL,,unclassified,,not recorded by source,,,,-16.3,-63.55,country,ifrc,,,,
-2025-12-22,2026-01-26,2025-26 Mozambique floods,Mozambique,MOZ,Limpopo and Incomati basins,riverine,,Weeks of rain overwhelmed reservoirs,146,Hundreds of thousands affected,Orange,-20.16,34.74,gdacs,curated,120408676;120368744;120367080,channel-point,0.8,48
+2025-12-22,2026-01-26,2025-26 Mozambique floods,Mozambique,MOZ,Limpopo and Incomati basins,riverine,,Weeks of rain overwhelmed reservoirs,146,Hundreds of thousands affected,Orange,-20.16,34.74,gdacs,curated,120693254;120595079;120613379,channel-point,4.0,408594
 2025-12-28,2025-12-28,Flood in Kilosa Morogoro region,"Tanzania, United Republic of",TZA,,unclassified,,not recorded by source,,,,-6.35,34.9,country,ifrc,,,,
 2025-12-30,2025-12-30,Floods displace over 377 families in Lunda and Lumezi Districts of Eastern province in Zambia,Zambia,ZMB,,unclassified,,not recorded by source,,,,-13.15,27.85,country,ifrc,,,,
-2026-01-01,2026-03-31,2026 Malawi floods,Malawi,MWI,southern agricultural districts,riverine,,Heavy rainfall,40+,"160,000 affected",,-16.2,34.9,area,curated,120712711;120689413;120687749,largest-in-area,97.2,1127333
+2026-01-01,2026-03-31,2026 Malawi floods,Malawi,MWI,southern agricultural districts,riverine,,Heavy rainfall,40+,"160,000 affected",,-16.2,34.9,area,curated,120717638;120666052;120694339,channel-point,4.2,133734
 2026-01-02,2026-01-02,AFghanistan: Flash Floods 2026,Afghanistan,AFG,,unclassified,flash,not recorded by source,,,,33.95,67.7,country,ifrc,,,,
 2026-01-06,2026-01-06,Floods and snowfall,Bosnia and Herzegovina,BIH,,unclassified,flash,not recorded by source,,,,43.9,17.7,country,ifrc,,,,
 2026-01-09,2026-01-09,East Malysia Monsoon Flood,Malaysia,MYS,,unclassified,,not recorded by source,,,,4.1,109.45,country,ifrc,,,,
 2026-01-09,2026-01-09,Widespread flooding affecting multiple regencies in Central Java,Indonesia,IDN,,unclassified,,not recorded by source,,,,-2.5,118.0,country,ifrc,,,,
-2026-01-10,2026-01-20,2026 Albanian floods,Albania,ALB,"Durres, Vlore, Fier, Lezhe",riverine,,Days of heavy rainfall,1,,,41.5,19.5,area,curated,210378390;210423797;210459700,largest-in-area,39.8,18148
-2026-01-15,2026-01-25,January 2026 New Zealand storms,New Zealand,NZL,upper North Island,flash,,Remnants of Tropical Disturbance 05F,10,,,-36.9,175.3,area,curated,570036000;570034976;570030879,largest-in-area,74.3,13141
+2026-01-10,2026-01-20,2026 Albanian floods,Albania,ALB,"Durres, Vlore, Fier, Lezhe",riverine,,Days of heavy rainfall,1,,,41.5,19.5,area,curated,210404839;210401672;210400616,channel-point,1.0,2425
+2026-01-15,2026-01-25,January 2026 New Zealand storms,New Zealand,NZL,upper North Island,flash,,Remnants of Tropical Disturbance 05F,10,,,-36.9,175.3,area,curated,570056493;570063663;570052398,channel-point,4.4,10466
 2026-01-17,2026-01-17,Limpopo and Mpumalanga Floods,South Africa,ZAF,,unclassified,,not recorded by source,,,,-28.55,24.7,country,ifrc,,,,
 2026-01-19,2026-01-20,January 2026 Limpopo floods,Mozambique; South Africa; Zimbabwe,MOZ;ZAF;ZWE,Limpopo basin,riverine,,Regional heavy rainfall,,,Orange,-23.47,29.4,gdacs,curated,120563352;120616601;120658202,at-location,19.3,1492
 2026-01-19,2026-01-19,Tunisia,Tunisia,TUN,,unclassified,,not recorded by source,,,,33.9,9.6,country,ifrc,,,,
@@ -515,15 +515,15 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2026-01-21,2026-01-21,Floods_21/01/2026,Greece,GRC,,unclassified,,not recorded by source,,,,38.3,23.8,country,ifrc,,,,
 2026-01-29,2026-01-29,Inondations à Ksar El Kébir (Province de Larache),Morocco,MAR,,unclassified,,not recorded by source,,,,31.8,-7.05,country,ifrc,,,,
 2026-01-29,2026-01-29,Storm Leonardo,Spain,ESP,,unclassified,,not recorded by source,,,,39.9,-2.5,country,ifrc,,,,
-2026-02-01,2026-04-30,2026 Angola floods,Angola,AGO,"Cunene, Benguela, Luanda",compound,,Heavy rainfall across several provinces,71,"1,956 displaced",,-12.0,14.0,area,curated,130278703;130276991;130275279,largest-in-area,75.2,17074
+2026-02-01,2026-04-30,2026 Angola floods,Angola,AGO,"Cunene, Benguela, Luanda",compound,,Heavy rainfall across several provinces,71,"1,956 displaced",,-12.0,14.0,area,curated,130273567;130294112,channel-point,1.1,16990
 2026-02-03,2026-03-31,2026 Acre floods,Brazil,BRA,"Rio Branco, Acre River",riverine,,Prolonged Amazonian wet season,,,Orange,-9.05,-70.53,gdacs,curated,621063031;621061655;620999736,at-location,16.1,11730
 2026-02-04,2026-02-04,2026 Big Rivers Flooding,Australia,AUS,,unclassified,,not recorded by source,,,,-26.55,133.45,country,ifrc,,,,
-2026-02-10,2026-02-20,February 2026 New Zealand storms,New Zealand,NZL,"Manawatu, Tararua, Banks Peninsula",flash,,"Wet weather system, heavy rain and slips",1,,,-40.3,175.6,area,curated,570049437;570050460;570049436,largest-in-area,65.1,6545
+2026-02-10,2026-02-20,February 2026 New Zealand storms,New Zealand,NZL,"Manawatu, Tararua, Banks Peninsula",flash,,"Wet weather system, heavy rain and slips",1,,,-40.3,175.6,area,curated,570053553;570052529;570051505,channel-point,4.1,3663
 2026-02-11,2026-03-05,2026 DR Congo floods,DR Congo,COD,"North Kivu, Lake Edward",riverine,,Heavy seasonal rainfall,,,Orange,-0.56,28.71,gdacs,curated,130541610;130639193;130577558,at-location,16.4,298
 2026-02-14,2026-02-14,Flash floods North Macedonia 2026,North Macedonia,MKD,,unclassified,riverine,not recorded by source,,,,41.6,21.75,country,ifrc,,,,
-2026-02-15,2026-02-28,2026 Zona da Mata floods,Brazil,BRA,"Zona da Mata, Minas Gerais",flash,,"Extreme precipitation, landslides",73,Deadliest in Brazil since 2024,,-21.76,-43.35,area,curated,630092941;630092125;630091309,largest-in-area,97.7,34827
+2026-02-15,2026-02-28,2026 Zona da Mata floods,Brazil,BRA,"Zona da Mata, Minas Gerais",flash,,"Extreme precipitation, landslides",73,Deadliest in Brazil since 2024,,-21.76,-43.35,area,curated,630076621;630087228;630086412,channel-point,4.3,1029
 2026-02-22,2026-02-22,PER: SITUATIONAL REPORT ON RAINFALL IN TUMBES AND PIURA,Peru,PER,,unclassified,,not recorded by source,,,,-9.15,-75.0,country,ifrc,,,,
-2026-03-01,2026-05-31,2026 Kenya floods,Kenya,KEN,"Nairobi, central Kenya",pluvial-urban,,Intense overnight rain; rivers overflowed,112,,,-1.29,36.82,area,curated,110368226;110366914;110326217,largest-in-area,97.6,7160
+2026-03-01,2026-05-31,2026 Kenya floods,Kenya,KEN,"Nairobi, central Kenya",pluvial-urban,,Intense overnight rain; rivers overflowed,112,,,-1.29,36.82,area,curated,110273748;110265874;110268499,channel-point,4.3,120
 2026-03-01,2026-03-31,2026 Oman floods,Oman,OMN,northern governorates,flash,,Heavy rainfall on wadis,10,1 missing,,23.4,57.8,area,curated,290650301;290712222;290640671,largest-in-area,51.4,1644
 2026-03-01,2026-03-31,March 2026 Hawaii floods,United States,USA,Hawaii (statewide),flash,,Two successive Kona storms,0,USD 1bn+,,20.8,-156.5,area,curated,,,,
 2026-03-04,2026-03-09,"Indiana floods, 4 March 2026",United States,USA,"Bartholomew, Jackson, Lawrence, Martin",riverine,,Heavy rain,4,,,38.9,-86.255,place,noaa,760515068;760493437;760491773,at-location,9.1,110
@@ -565,14 +565,14 @@ start,end,event,countries,iso3,region_or_basin,flood_type,flood_type_inferred,ca
 2026-07-13,2026-07-25,"Texas floods, 13 July 2026",United States,USA,"Bandera, Bexar, Blanco, Comal",flash,,Heavy rain,3,$172m damage,,29.772,-99.202,area,noaa,770540030;770538990;770581631,largest-in-area,99.5,8936
 2026-07-16,2026-07-16,"Heavy Rainfall, Flash Floods and Landslides in Northern Viet Nam",Viet Nam,VNM,,unclassified,flash,not recorded by source,,,,15.8,105.8,country,ifrc,,,,
 2026-07-17,2026-07-22,"Utah floods, 17 July 2026",United States,USA,"Beaver, Emery, Iron, Kane",flash,,Heavy rain over a burn scar,5,5 injured; $26m damage,,38.053,-112.369,area,noaa,710966486;710964502;710847448,largest-in-area,99.3,9994
-2026-07-19,2026-08-10,2026 Assam floods,India,IND,"Sivasagar, Jorhat, Golaghat; Nagaland",compound,,Cloudburst over Mon district plus monsoon surge,100+,"700,000+ displaced",,26.8,94.3,area,curated,440684294,channel-point,3.8,63
+2026-07-19,2026-08-10,2026 Assam floods,India,IND,"Sivasagar, Jorhat, Golaghat; Nagaland",compound,,Cloudburst over Mon district plus monsoon surge,100+,"700,000+ displaced",,26.8,94.3,area,curated,441148032;441146656;441145280,channel-point,0.4,337478
 2026-07-20,2026-07-20,"Afghanistan: Nuristan Flood, 2026",Afghanistan,AFG,,unclassified,flash,not recorded by source,,,,33.95,67.7,country,ifrc,,,,
 2026-07-25,2026-07-31,July 2026 Yangtze floods,China,CHN,"Hubei, Three Gorges reach",riverine,,Record meiyu rainfall,,,Red,30.83,110.97,gdacs,curated,420827843;420825794;420824770,at-location,18.6,989243
 2026-07-31,2026-09-27,2026 Sichuan-Chongqing floods,China,CHN,"Sichuan basin, Jialing River",riverine,,Prolonged summer rainfall,,,Orange,31.3,108.48,gdacs,curated,420814518;420798135;420777653,at-location,17.9,4528
 2026-08-01,2026-08-01,Urban flood,Mongolia,MNG,,unclassified,compound,not recorded by source,,,,46.85,103.8,country,ifrc,,,,
 2026-08-04,2026-08-04,Uruguay River Flood,Uruguay,URY,,unclassified,,not recorded by source,,,,-32.5,-55.8,country,ifrc,,,,
 2026-08-09,2026-10-07,2026 Tamil Nadu floods,India,IND,"Cauvery delta, central Tamil Nadu",riverine,,Sustained monsoon rainfall,,,Orange,11.33,78.61,gdacs,curated,440122218;440156616;440155240,at-location,19.9,550
-2026-08-11,2026-08-20,2026 Indiana floods,United States,USA,"central and southern Indiana, Ohio, Kentucky",flash,,Repeated rounds of thunderstorms,7+,,,39.3,-86.1,area,curated,760769687;760754708;760746387,largest-in-area,96.3,232324
+2026-08-11,2026-08-20,2026 Indiana floods,United States,USA,"central and southern Indiana, Ohio, Kentucky",flash,,Repeated rounds of thunderstorms,7+,,,39.3,-86.1,area,curated,760696387;760718018;760716354,channel-point,4.5,4893
 2026-08-13,2026-08-18,2026 Chiba flood,Japan,JPN,"Chiba Prefecture, Kanto",flash,,Record torrential rainband,13+,30 injured,,35.5,140.2,place,curated,450269619;450269075;450268531,at-location,9.6,230
 2026-08-14,2026-08-14,"Nigeria: Flood – Lafia, Nasarawa State",Nigeria,NGA,,unclassified,pluvial-urban,not recorded by source,,,,9.05,8.65,country,ifrc,,,,
 2026-08-15,2026-08-15,Floods due to the passage of Tropical Waves,Costa Rica,CRI,,unclassified,,not recorded by source,,,,9.65,-84.25,country,ifrc,,,,

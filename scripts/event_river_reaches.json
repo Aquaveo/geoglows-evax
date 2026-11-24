@@ -1,35 +1,35 @@
 {
  "2021 Bosnia and Herzegovina floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 98.9,
-    "drainage_km2": 9656.5,
-    "lat": 44.8774,
-    "lon": 18.0995,
-    "river_id": 220449374,
+    "dist_km": 4.8,
+    "drainage_km2": 4130.0,
+    "lat": 44.2422,
+    "lon": 17.8979,
+    "river_id": 220343468,
     "strahler": 6
    },
    {
-    "dist_km": 96.9,
-    "drainage_km2": 9591.9,
-    "lat": 44.8631,
-    "lon": 18.0701,
-    "river_id": 220464511,
+    "dist_km": 3.9,
+    "drainage_km2": 4124.6,
+    "lat": 44.2343,
+    "lon": 17.8998,
+    "river_id": 220342092,
     "strahler": 6
    },
    {
-    "dist_km": 95.4,
-    "drainage_km2": 9570.6,
-    "lat": 44.8493,
-    "lon": 18.0709,
-    "river_id": 220390209,
+    "dist_km": 3.5,
+    "drainage_km2": 4100.1,
+    "lat": 44.2312,
+    "lon": 17.9038,
+    "river_id": 220336589,
     "strahler": 6
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Bosna at Zenica",
+  "radius_km": 5.0
  },
  "2021 Pacific Northwest floods": {
   "basis": "at-location",
@@ -128,68 +128,68 @@
   "radius_km": 5.0
  },
  "2022 Adamawa State flood": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 95.5,
-    "drainage_km2": 164539.1,
-    "lat": 9.4588,
-    "lon": 11.6501,
-    "river_id": 140775658,
-    "strahler": 8
+    "dist_km": 2.4,
+    "drainage_km2": 102458.8,
+    "lat": 9.3284,
+    "lon": 12.422,
+    "river_id": 140785864,
+    "strahler": 7
    },
    {
-    "dist_km": 89.8,
-    "drainage_km2": 164526.3,
-    "lat": 9.5012,
-    "lon": 11.7209,
-    "river_id": 140730521,
-    "strahler": 8
+    "dist_km": 2.4,
+    "drainage_km2": 132.1,
+    "lat": 9.3284,
+    "lon": 12.422,
+    "river_id": 140551449,
+    "strahler": 3
    },
    {
-    "dist_km": 83.6,
-    "drainage_km2": 164497.3,
-    "lat": 9.5148,
-    "lon": 11.7888,
-    "river_id": 140774202,
-    "strahler": 8
+    "dist_km": 4.6,
+    "drainage_km2": 75.4,
+    "lat": 9.2997,
+    "lon": 12.4291,
+    "river_id": 140549993,
+    "strahler": 2
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Benue at Yola",
+  "radius_km": 5.0
  },
  "2022 Afghanistan floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 99.7,
-    "drainage_km2": 73073.6,
-    "lat": 34.3797,
-    "lon": 70.5816,
-    "river_id": 440505111,
-    "strahler": 7
+    "dist_km": 1.0,
+    "drainage_km2": 2476.9,
+    "lat": 34.5209,
+    "lon": 69.1908,
+    "river_id": 440412914,
+    "strahler": 5
    },
    {
-    "dist_km": 97.2,
-    "drainage_km2": 72347.3,
-    "lat": 34.3927,
-    "lon": 70.5521,
-    "river_id": 440502359,
-    "strahler": 7
+    "dist_km": 2.7,
+    "drainage_km2": 2447.7,
+    "lat": 34.5087,
+    "lon": 69.1544,
+    "river_id": 440411538,
+    "strahler": 5
    },
    {
-    "dist_km": 95.7,
-    "drainage_km2": 42771.8,
-    "lat": 34.4026,
-    "lon": 70.5342,
-    "river_id": 440465206,
-    "strahler": 7
+    "dist_km": 2.9,
+    "drainage_km2": 1906.1,
+    "lat": 34.5053,
+    "lon": 69.1541,
+    "river_id": 440368884,
+    "strahler": 4
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Kabul River at Kabul",
+  "radius_km": 5.0
  },
  "2022 Amarnath floods": {
   "basis": "at-location",
@@ -480,36 +480,36 @@
   "radius_km": 20.0
  },
  "2022 Greek floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 30.5,
-    "drainage_km2": 545.7,
-    "lat": 35.0549,
-    "lon": 24.7499,
-    "river_id": 210101042,
+    "dist_km": 3.1,
+    "drainage_km2": 179.0,
+    "lat": 35.3429,
+    "lon": 25.0698,
+    "river_id": 210101027,
     "strahler": 3
    },
    {
-    "dist_km": 29.3,
-    "drainage_km2": 539.3,
-    "lat": 35.059,
-    "lon": 24.7702,
-    "river_id": 210099986,
+    "dist_km": 1.6,
+    "drainage_km2": 177.8,
+    "lat": 35.3429,
+    "lon": 25.107,
+    "river_id": 210110532,
     "strahler": 3
    },
    {
-    "dist_km": 53.0,
-    "drainage_km2": 498.3,
-    "lat": 34.9809,
-    "lon": 25.3341,
-    "river_id": 210153843,
+    "dist_km": 1.5,
+    "drainage_km2": 165.9,
+    "lat": 35.3197,
+    "lon": 25.1112,
+    "river_id": 210111590,
     "strahler": 3
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Giofyros at Heraklion",
+  "radius_km": 5.0
  },
  "2022 Haiti floods": {
   "basis": "at-location",
@@ -576,36 +576,36 @@
   "radius_km": 5.0
  },
  "2022 Iranian floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 20.5,
-    "drainage_km2": 23731.9,
-    "lat": 32.683,
-    "lon": 53.9729,
-    "river_id": 291271803,
-    "strahler": 7
+    "dist_km": 10.5,
+    "drainage_km2": 3345.9,
+    "lat": 36.3371,
+    "lon": 52.3679,
+    "river_id": 280338582,
+    "strahler": 5
    },
    {
-    "dist_km": 20.5,
-    "drainage_km2": 13915.6,
-    "lat": 32.6827,
-    "lon": 53.9732,
-    "river_id": 291270427,
-    "strahler": 7
+    "dist_km": 9.4,
+    "drainage_km2": 107.5,
+    "lat": 36.4629,
+    "lon": 52.2531,
+    "river_id": 280294798,
+    "strahler": 3
    },
    {
-    "dist_km": 20.4,
-    "drainage_km2": 13908.2,
-    "lat": 32.6831,
-    "lon": 53.9832,
-    "river_id": 291269051,
-    "strahler": 7
+    "dist_km": 8.4,
+    "drainage_km2": 98.0,
+    "lat": 36.4491,
+    "lon": 52.2589,
+    "river_id": 280330511,
+    "strahler": 3
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Haraz at Amol",
+  "radius_km": 12.0
  },
  "2022 Jordan floods": {
   "basis": "at-location",
@@ -736,10 +736,10 @@
   "radius_km": 20.0
  },
  "2022 Malaysian east coast floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 93.1,
+    "dist_km": 4.0,
     "drainage_km2": 12163.0,
     "lat": 6.1349,
     "lon": 102.2328,
@@ -747,25 +747,17 @@
     "strahler": 5
    },
    {
-    "dist_km": 82.2,
-    "drainage_km2": 12105.4,
-    "lat": 6.025,
-    "lon": 102.1561,
-    "river_id": 430075622,
-    "strahler": 5
-   },
-   {
-    "dist_km": 81.8,
-    "drainage_km2": 12089.1,
-    "lat": 6.0227,
-    "lon": 102.1602,
-    "river_id": 430105323,
-    "strahler": 5
+    "dist_km": 4.0,
+    "drainage_km2": 29.6,
+    "lat": 6.1349,
+    "lon": 102.2328,
+    "river_id": 430055138,
+    "strahler": 2
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Kelantan at Kota Bharu",
+  "radius_km": 5.0
  },
  "2022 Marche flood": {
   "basis": "at-location",
@@ -864,36 +856,36 @@
   "radius_km": 10.0
  },
  "2022 New South Wales floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 50.2,
-    "drainage_km2": 23193.0,
-    "lat": -33.5623,
-    "lon": 151.3407,
-    "river_id": 541116460,
+    "dist_km": 3.4,
+    "drainage_km2": 13737.9,
+    "lat": -33.5737,
+    "lon": 150.8383,
+    "river_id": 541065389,
     "strahler": 6
    },
    {
-    "dist_km": 45.1,
-    "drainage_km2": 23155.3,
-    "lat": -33.5633,
-    "lon": 151.2853,
-    "river_id": 541115116,
+    "dist_km": 1.4,
+    "drainage_km2": 13061.6,
+    "lat": -33.5976,
+    "lon": 150.8347,
+    "river_id": 541064045,
     "strahler": 6
    },
    {
-    "dist_km": 43.5,
-    "drainage_km2": 22983.3,
-    "lat": -33.575,
-    "lon": 151.2683,
-    "river_id": 541113772,
+    "dist_km": 0.7,
+    "drainage_km2": 12923.6,
+    "lat": -33.6039,
+    "lon": 150.8146,
+    "river_id": 541107052,
     "strahler": 6
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Hawkesbury at Windsor",
+  "radius_km": 5.0
  },
  "2022 Niger State floods": {
   "basis": "at-location",
@@ -1152,68 +1144,68 @@
   "radius_km": 10.0
  },
  "2022 Sudan floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 94.9,
-    "drainage_km2": 1943312.9,
-    "lat": 16.4152,
-    "lon": 32.7608,
-    "river_id": 160512082,
+    "dist_km": 4.9,
+    "drainage_km2": 1633335.2,
+    "lat": 15.6258,
+    "lon": 32.4923,
+    "river_id": 160477069,
     "strahler": 9
    },
    {
-    "dist_km": 94.4,
-    "drainage_km2": 1942757.7,
-    "lat": 16.4108,
-    "lon": 32.7611,
-    "river_id": 160495731,
+    "dist_km": 4.0,
+    "drainage_km2": 1633311.7,
+    "lat": 15.6033,
+    "lon": 32.493,
+    "river_id": 160475901,
     "strahler": 9
    },
    {
-    "dist_km": 92.7,
-    "drainage_km2": 1941132.1,
-    "lat": 16.4016,
-    "lon": 32.7367,
-    "river_id": 160493395,
+    "dist_km": 4.6,
+    "drainage_km2": 1633289.6,
+    "lat": 15.5963,
+    "lon": 32.4872,
+    "river_id": 160524958,
     "strahler": 9
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Blue Nile at Khartoum",
+  "radius_km": 5.0
  },
  "2022 Suriname floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 97.2,
-    "drainage_km2": 62330.8,
-    "lat": 5.1609,
-    "lon": -54.3492,
-    "river_id": 610436191,
-    "strahler": 7
+    "dist_km": 4.8,
+    "drainage_km2": 18957.3,
+    "lat": 4.1256,
+    "lon": -54.63,
+    "river_id": 610416013,
+    "strahler": 6
    },
    {
-    "dist_km": 96.5,
-    "drainage_km2": 62189.3,
-    "lat": 5.1541,
-    "lon": -54.348,
-    "river_id": 610416832,
-    "strahler": 7
+    "dist_km": 4.6,
+    "drainage_km2": 18811.1,
+    "lat": 4.1244,
+    "lon": -54.6312,
+    "river_id": 610415133,
+    "strahler": 6
    },
    {
-    "dist_km": 93.9,
-    "drainage_km2": 62173.1,
-    "lat": 5.1337,
-    "lon": -54.3657,
-    "river_id": 610501313,
-    "strahler": 7
+    "dist_km": 4.3,
+    "drainage_km2": 18733.7,
+    "lat": 4.1247,
+    "lon": -54.6338,
+    "river_id": 610414253,
+    "strahler": 6
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Tapanahony at Drietabbetje",
+  "radius_km": 5.0
  },
  "2022 United Arab Emirates floods": {
   "basis": "at-location",
@@ -1344,36 +1336,36 @@
   "radius_km": 5.0
  },
  "2022-2023 California floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 97.7,
-    "drainage_km2": 45423.3,
-    "lat": 37.715,
-    "lon": -121.2889,
-    "river_id": 710817744,
+    "dist_km": 3.5,
+    "drainage_km2": 3724.0,
+    "lat": 36.884,
+    "lon": -121.7718,
+    "river_id": 710698745,
     "strahler": 6
    },
    {
-    "dist_km": 97.4,
-    "drainage_km2": 45413.3,
-    "lat": 37.7064,
-    "lon": -121.2717,
-    "river_id": 710793937,
+    "dist_km": 0.4,
+    "drainage_km2": 3560.3,
+    "lat": 36.9092,
+    "lon": -121.7456,
+    "river_id": 710696761,
     "strahler": 6
    },
    {
-    "dist_km": 95.8,
-    "drainage_km2": 45398.2,
-    "lat": 37.6856,
-    "lon": -121.2564,
-    "river_id": 710718546,
+    "dist_km": 2.3,
+    "drainage_km2": 3549.6,
+    "lat": 36.9141,
+    "lon": -121.7244,
+    "river_id": 710694777,
     "strahler": 6
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Pajaro at Watsonville",
+  "radius_km": 5.0
  },
  "2022-2023 Philippine floods": {
   "basis": "at-location",
@@ -1440,36 +1432,36 @@
   "radius_km": 10.0
  },
  "2023 Afghanistan floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 99.9,
-    "drainage_km2": 31430.8,
-    "lat": 34.4944,
-    "lon": 70.0904,
-    "river_id": 440436306,
-    "strahler": 7
+    "dist_km": 1.0,
+    "drainage_km2": 2476.9,
+    "lat": 34.5209,
+    "lon": 69.1908,
+    "river_id": 440412914,
+    "strahler": 5
    },
    {
-    "dist_km": 99.5,
-    "drainage_km2": 31418.2,
-    "lat": 34.4931,
-    "lon": 70.0861,
-    "river_id": 440434930,
-    "strahler": 7
+    "dist_km": 2.7,
+    "drainage_km2": 2447.7,
+    "lat": 34.5087,
+    "lon": 69.1544,
+    "river_id": 440411538,
+    "strahler": 5
    },
    {
-    "dist_km": 97.8,
-    "drainage_km2": 31404.6,
-    "lat": 34.5007,
-    "lon": 70.0678,
-    "river_id": 440392273,
-    "strahler": 7
+    "dist_km": 2.9,
+    "drainage_km2": 1906.1,
+    "lat": 34.5053,
+    "lon": 69.1541,
+    "river_id": 440368884,
+    "strahler": 4
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Kabul River at Kabul",
+  "radius_km": 5.0
  },
  "2023 African Great Lakes floods": {
   "basis": "at-location",
@@ -1504,36 +1496,36 @@
   "radius_km": 20.0
  },
  "2023 Akosombo Dam spillage": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 31.5,
-    "drainage_km2": 408031.1,
-    "lat": 5.7744,
-    "lon": 0.672,
-    "river_id": 140382813,
+    "dist_km": 4.4,
+    "drainage_km2": 402258.0,
+    "lat": 5.9671,
+    "lon": 0.6113,
+    "river_id": 140375518,
     "strahler": 8
    },
    {
-    "dist_km": 30.9,
-    "drainage_km2": 402596.7,
-    "lat": 5.7801,
-    "lon": 0.6708,
-    "river_id": 140342044,
+    "dist_km": 2.9,
+    "drainage_km2": 402150.5,
+    "lat": 5.9767,
+    "lon": 0.6018,
+    "river_id": 140371148,
     "strahler": 8
    },
    {
-    "dist_km": 25.3,
-    "drainage_km2": 402327.1,
-    "lat": 5.8237,
-    "lon": 0.6441,
-    "river_id": 140343496,
+    "dist_km": 0.8,
+    "drainage_km2": 401846.3,
+    "lat": 5.9982,
+    "lon": 0.5826,
+    "river_id": 140344939,
     "strahler": 8
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Volta at Sogakope",
+  "radius_km": 5.0
  },
  "2023 Auckland Anniversary floods": {
   "basis": "at-location",
@@ -1728,68 +1720,68 @@
   "radius_km": 10.0
  },
  "2023 Haiti floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 87.2,
-    "drainage_km2": 8527.2,
-    "lat": 19.2441,
-    "lon": -72.7852,
-    "river_id": 780057855,
-    "strahler": 6
+    "dist_km": 1.2,
+    "drainage_km2": 22.6,
+    "lat": 18.5741,
+    "lon": -72.2708,
+    "river_id": 780053653,
+    "strahler": 2
    },
    {
-    "dist_km": 79.6,
-    "drainage_km2": 8514.7,
-    "lat": 19.2224,
-    "lon": -72.6578,
-    "river_id": 780049025,
-    "strahler": 6
+    "dist_km": 1.2,
+    "drainage_km2": 19.5,
+    "lat": 18.5741,
+    "lon": -72.2708,
+    "river_id": 780014102,
+    "strahler": 1
    },
    {
-    "dist_km": 71.1,
-    "drainage_km2": 8489.9,
-    "lat": 19.1554,
-    "lon": -72.6158,
-    "river_id": 780048641,
-    "strahler": 6
+    "dist_km": 4.9,
+    "drainage_km2": 10.3,
+    "lat": 18.6144,
+    "lon": -72.2506,
+    "river_id": 780008340,
+    "strahler": 1
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Riviere Grise at Port-au-Prince",
+  "radius_km": 5.0
  },
  "2023 Himalayan floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 98.3,
-    "drainage_km2": 61378.6,
-    "lat": 30.9873,
-    "lon": 76.1456,
-    "river_id": 440556172,
-    "strahler": 7
+    "dist_km": 0.5,
+    "drainage_km2": 7541.1,
+    "lat": 31.7142,
+    "lon": 76.9303,
+    "river_id": 440477709,
+    "strahler": 5
    },
    {
-    "dist_km": 95.1,
-    "drainage_km2": 61305.5,
-    "lat": 30.9964,
-    "lon": 76.1789,
-    "river_id": 440554796,
-    "strahler": 7
+    "dist_km": 0.5,
+    "drainage_km2": 7076.7,
+    "lat": 31.7121,
+    "lon": 76.9352,
+    "river_id": 440476333,
+    "strahler": 5
    },
    {
-    "dist_km": 89.9,
-    "drainage_km2": 61287.6,
-    "lat": 31.0043,
-    "lon": 76.2322,
-    "river_id": 440641486,
-    "strahler": 7
+    "dist_km": 2.1,
+    "drainage_km2": 7065.0,
+    "lat": 31.7,
+    "lon": 76.9487,
+    "river_id": 440474957,
+    "strahler": 5
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Beas at Mandi",
+  "radius_km": 5.0
  },
  "2023 Hong Kong rainstorm": {
   "basis": "at-location",
@@ -1920,68 +1912,68 @@
   "radius_km": 5.0
  },
  "2023 Nova Scotia floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 53.1,
-    "drainage_km2": 2230.5,
-    "lat": 45.3233,
-    "lon": -63.4875,
-    "river_id": 740428439,
-    "strahler": 5
+    "dist_km": 4.7,
+    "drainage_km2": 173.3,
+    "lat": 44.693,
+    "lon": -63.6313,
+    "river_id": 740311547,
+    "strahler": 3
    },
    {
-    "dist_km": 52.5,
-    "drainage_km2": 2223.2,
-    "lat": 45.3133,
-    "lon": -63.4777,
-    "river_id": 740371994,
-    "strahler": 5
+    "dist_km": 1.6,
+    "drainage_km2": 134.7,
+    "lat": 44.7158,
+    "lon": -63.6631,
+    "river_id": 740304825,
+    "strahler": 3
    },
    {
-    "dist_km": 49.0,
-    "drainage_km2": 2205.9,
-    "lat": 45.2647,
-    "lon": -63.4508,
-    "river_id": 740359899,
-    "strahler": 5
+    "dist_km": 2.6,
+    "drainage_km2": 110.8,
+    "lat": 44.7528,
+    "lon": -63.6684,
+    "river_id": 740303481,
+    "strahler": 3
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Sackville River at Bedford",
+  "radius_km": 5.0
  },
  "2023 Pacific Northwest floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 39.2,
-    "drainage_km2": 7902.6,
-    "lat": 48.2969,
-    "lon": -122.3853,
-    "river_id": 720183754,
+    "dist_km": 1.5,
+    "drainage_km2": 7764.5,
+    "lat": 48.4284,
+    "lon": -122.3454,
+    "river_id": 720159928,
     "strahler": 6
    },
    {
-    "dist_km": 38.3,
-    "drainage_km2": 7798.5,
-    "lat": 48.2957,
-    "lon": -122.3639,
-    "river_id": 720161926,
-    "strahler": 6
+    "dist_km": 5.0,
+    "drainage_km2": 92.7,
+    "lat": 48.4492,
+    "lon": -122.2786,
+    "river_id": 720144059,
+    "strahler": 3
    },
    {
-    "dist_km": 41.9,
-    "drainage_km2": 7782.0,
-    "lat": 48.3384,
-    "lon": -122.3491,
-    "river_id": 720163900,
-    "strahler": 6
+    "dist_km": 5.0,
+    "drainage_km2": 67.1,
+    "lat": 48.4492,
+    "lon": -122.2786,
+    "river_id": 720153979,
+    "strahler": 2
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Skagit at Mount Vernon",
+  "radius_km": 5.0
  },
  "2023 Pakistan monsoon floods": {
   "basis": "at-location",
@@ -2016,36 +2008,36 @@
   "radius_km": 20.0
  },
  "2023 Rio Grande do Sul floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 96.4,
-    "drainage_km2": 73959.0,
-    "lat": -29.9501,
-    "lon": -51.4611,
-    "river_id": 640554952,
-    "strahler": 7
+    "dist_km": 1.6,
+    "drainage_km2": 16518.7,
+    "lat": -29.1704,
+    "lon": -51.8863,
+    "river_id": 640505374,
+    "strahler": 6
    },
    {
-    "dist_km": 93.2,
-    "drainage_km2": 73932.1,
-    "lat": -29.932,
-    "lon": -51.4963,
-    "river_id": 640553800,
-    "strahler": 7
+    "dist_km": 2.7,
+    "drainage_km2": 16472.9,
+    "lat": -29.1479,
+    "lon": -51.8586,
+    "river_id": 640504222,
+    "strahler": 6
    },
    {
-    "dist_km": 91.1,
-    "drainage_km2": 73625.6,
-    "lat": -29.9306,
-    "lon": -51.5499,
-    "river_id": 640552648,
-    "strahler": 7
+    "dist_km": 1.6,
+    "drainage_km2": 2573.0,
+    "lat": -29.1704,
+    "lon": -51.8863,
+    "river_id": 640497309,
+    "strahler": 4
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Taquari at Mucum",
+  "radius_km": 5.0
  },
  "2023 Rwanda floods": {
   "basis": "at-location",
@@ -2336,68 +2328,68 @@
   "radius_km": 10.0
  },
  "2023 Western Cape floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 98.0,
-    "drainage_km2": 8159.1,
-    "lat": -34.0223,
-    "lon": 20.2282,
-    "river_id": 120216263,
+    "dist_km": 4.5,
+    "drainage_km2": 2359.3,
+    "lat": -33.6908,
+    "lon": 19.447,
+    "river_id": 120242866,
     "strahler": 5
    },
    {
-    "dist_km": 97.4,
-    "drainage_km2": 8099.7,
-    "lat": -34.0077,
-    "lon": 20.2308,
-    "river_id": 120212934,
-    "strahler": 5
+    "dist_km": 4.7,
+    "drainage_km2": 1955.0,
+    "lat": -33.6838,
+    "lon": 19.4197,
+    "river_id": 120241202,
+    "strahler": 4
    },
    {
-    "dist_km": 93.8,
-    "drainage_km2": 8007.8,
-    "lat": -33.9839,
-    "lon": 20.2014,
-    "river_id": 120182981,
-    "strahler": 5
+    "dist_km": 4.0,
+    "drainage_km2": 1946.2,
+    "lat": -33.6722,
+    "lon": 19.4156,
+    "river_id": 120277809,
+    "strahler": 4
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Breede at Worcester",
+  "radius_km": 5.0
  },
  "2023 southern New Zealand floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 73.0,
-    "drainage_km2": 20782.5,
-    "lat": -46.3501,
-    "lon": 169.8156,
-    "river_id": 570043603,
-    "strahler": 6
+    "dist_km": 3.6,
+    "drainage_km2": 4138.8,
+    "lat": -46.1319,
+    "lon": 168.9371,
+    "river_id": 570095816,
+    "strahler": 5
    },
    {
-    "dist_km": 72.3,
-    "drainage_km2": 20777.4,
-    "lat": -46.3434,
-    "lon": 169.8089,
-    "river_id": 570049746,
-    "strahler": 6
+    "dist_km": 1.4,
+    "drainage_km2": 3649.4,
+    "lat": -46.1098,
+    "lon": 168.9518,
+    "river_id": 570074311,
+    "strahler": 5
    },
    {
-    "dist_km": 71.1,
-    "drainage_km2": 20752.0,
-    "lat": -46.3203,
-    "lon": 169.8052,
-    "river_id": 570051791,
-    "strahler": 6
+    "dist_km": 1.4,
+    "drainage_km2": 3639.9,
+    "lat": -46.0918,
+    "lon": 168.953,
+    "river_id": 570097862,
+    "strahler": 5
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Mataura at Gore",
+  "radius_km": 5.0
  },
  "2023-24 German Christmas floods": {
   "basis": "at-location",
@@ -2496,36 +2488,36 @@
   "radius_km": 20.0
  },
  "2024 Armenia-Georgia floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 99.2,
-    "drainage_km2": 34412.2,
-    "lat": 41.0225,
-    "lon": 45.8396,
-    "river_id": 280432851,
-    "strahler": 7
+    "dist_km": 3.0,
+    "drainage_km2": 2968.1,
+    "lat": 41.1001,
+    "lon": 44.6962,
+    "river_id": 280408657,
+    "strahler": 5
    },
    {
-    "dist_km": 96.4,
-    "drainage_km2": 34377.3,
-    "lat": 41.042,
-    "lon": 45.8081,
-    "river_id": 280431699,
-    "strahler": 7
+    "dist_km": 2.8,
+    "drainage_km2": 2960.8,
+    "lat": 41.0914,
+    "lon": 44.691,
+    "river_id": 280407505,
+    "strahler": 5
    },
    {
-    "dist_km": 95.3,
-    "drainage_km2": 33422.1,
-    "lat": 41.0632,
-    "lon": 45.7967,
-    "river_id": 280423634,
-    "strahler": 7
+    "dist_km": 2.0,
+    "drainage_km2": 2954.2,
+    "lat": 41.0943,
+    "lon": 44.6825,
+    "river_id": 280406353,
+    "strahler": 5
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Debed at Alaverdi",
+  "radius_km": 5.0
  },
  "2024 Bosnia and Herzegovina floods": {
   "basis": "at-location",
@@ -2560,36 +2552,36 @@
   "radius_km": 20.0
  },
  "2024 British Columbia floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 98.1,
-    "drainage_km2": 241375.8,
-    "lat": 49.1949,
-    "lon": -122.9192,
-    "river_id": 720213419,
+    "dist_km": 2.8,
+    "drainage_km2": 226836.4,
+    "lat": 49.3776,
+    "lon": -121.4779,
+    "river_id": 720165784,
     "strahler": 8
    },
    {
-    "dist_km": 96.3,
-    "drainage_km2": 241283.9,
-    "lat": 49.208,
-    "lon": -122.8973,
-    "river_id": 720191593,
+    "dist_km": 1.8,
+    "drainage_km2": 226552.2,
+    "lat": 49.3739,
+    "lon": -121.4627,
+    "river_id": 720163800,
     "strahler": 8
    },
    {
-    "dist_km": 95.1,
-    "drainage_km2": 241271.6,
-    "lat": 49.2144,
-    "lon": -122.8829,
-    "river_id": 720189609,
+    "dist_km": 1.9,
+    "drainage_km2": 225805.6,
+    "lat": 49.3969,
+    "lon": -121.44,
+    "river_id": 720163796,
     "strahler": 8
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Fraser at Hope",
+  "radius_km": 5.0
  },
  "2024 Burundi floods": {
   "basis": "at-location",
@@ -2848,36 +2840,36 @@
   "radius_km": 5.0
  },
  "2024 Jivitputrika drownings": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 98.4,
-    "drainage_km2": 808961.8,
-    "lat": 25.3089,
-    "lon": 86.0271,
-    "river_id": 441098566,
+    "dist_km": 2.7,
+    "drainage_km2": 749941.1,
+    "lat": 25.6181,
+    "lon": 85.2071,
+    "river_id": 441115065,
     "strahler": 8
    },
    {
-    "dist_km": 97.9,
-    "drainage_km2": 808788.8,
-    "lat": 25.3299,
-    "lon": 86.0297,
-    "river_id": 441097190,
+    "dist_km": 0.7,
+    "drainage_km2": 749934.0,
+    "lat": 25.6214,
+    "lon": 85.1868,
+    "river_id": 441113689,
     "strahler": 8
    },
    {
-    "dist_km": 93.0,
-    "drainage_km2": 806026.7,
-    "lat": 25.3789,
-    "lon": 85.9941,
-    "river_id": 441137091,
+    "dist_km": 4.0,
+    "drainage_km2": 749924.2,
+    "lat": 25.6226,
+    "lon": 85.1403,
+    "river_id": 441112313,
     "strahler": 8
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Ganges at Patna",
+  "radius_km": 5.0
  },
  "2024 Kenya-Tanzania floods": {
   "basis": "channel-point",
@@ -3008,10 +3000,10 @@
   "radius_km": 5.0
  },
  "2024 New Zealand East Coast floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 4.2,
+    "dist_km": 3.1,
     "drainage_km2": 3361.9,
     "lat": -39.068,
     "lon": 177.4179,
@@ -3019,7 +3011,7 @@
     "strahler": 6
    },
    {
-    "dist_km": 3.3,
+    "dist_km": 2.2,
     "drainage_km2": 3348.5,
     "lat": -39.06,
     "lon": 177.419,
@@ -3027,7 +3019,7 @@
     "strahler": 6
    },
    {
-    "dist_km": 1.2,
+    "dist_km": 1.3,
     "drainage_km2": 3331.6,
     "lat": -39.0333,
     "lon": 177.4326,
@@ -3036,8 +3028,8 @@
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Wairoa River at Wairoa",
+  "radius_km": 5.0
  },
  "2024 Nigeria floods": {
   "basis": "channel-point",
@@ -3072,68 +3064,68 @@
   "radius_km": 5.0
  },
  "2024 Otago floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 75.2,
-    "drainage_km2": 20782.5,
-    "lat": -46.3501,
-    "lon": 169.8156,
-    "river_id": 570043603,
-    "strahler": 6
+    "dist_km": 2.5,
+    "drainage_km2": 45.6,
+    "lat": -45.8751,
+    "lon": 170.5319,
+    "river_id": 570081467,
+    "strahler": 2
    },
    {
-    "dist_km": 75.1,
-    "drainage_km2": 20777.4,
-    "lat": -46.3434,
-    "lon": 169.8089,
-    "river_id": 570049746,
-    "strahler": 6
+    "dist_km": 2.0,
+    "drainage_km2": 28.6,
+    "lat": -45.858,
+    "lon": 170.5187,
+    "river_id": 570080443,
+    "strahler": 2
    },
    {
-    "dist_km": 73.5,
-    "drainage_km2": 20752.0,
-    "lat": -46.3203,
-    "lon": 169.8052,
-    "river_id": 570051791,
-    "strahler": 6
+    "dist_km": 2.5,
+    "drainage_km2": 20.5,
+    "lat": -45.8751,
+    "lon": 170.5319,
+    "river_id": 570078396,
+    "strahler": 2
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Water of Leith at Dunedin",
+  "radius_km": 5.0
  },
  "2024 Pakistan floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 66.0,
-    "drainage_km2": 24539.3,
-    "lat": 29.426,
-    "lon": 67.8259,
-    "river_id": 441187825,
-    "strahler": 6
+    "dist_km": 3.0,
+    "drainage_km2": 5103.9,
+    "lat": 34.7931,
+    "lon": 72.3311,
+    "river_id": 440357861,
+    "strahler": 5
    },
    {
-    "dist_km": 65.0,
-    "drainage_km2": 24530.0,
-    "lat": 29.4371,
-    "lon": 67.8164,
-    "river_id": 441183696,
-    "strahler": 6
+    "dist_km": 2.0,
+    "drainage_km2": 5055.4,
+    "lat": 34.7941,
+    "lon": 72.3471,
+    "river_id": 440356485,
+    "strahler": 5
    },
    {
-    "dist_km": 63.3,
-    "drainage_km2": 24505.3,
-    "lat": 29.4533,
-    "lon": 67.8178,
-    "river_id": 441182320,
-    "strahler": 6
+    "dist_km": 1.8,
+    "drainage_km2": 5046.6,
+    "lat": 34.7953,
+    "lon": 72.3652,
+    "river_id": 440355109,
+    "strahler": 5
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Swat at Mingora",
+  "radius_km": 5.0
  },
  "2024 Papua (Indonesia) floods": {
   "basis": "at-location",
@@ -3168,36 +3160,36 @@
   "radius_km": 20.0
  },
  "2024 Papua New Guinea floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 98.6,
-    "drainage_km2": 16085.5,
-    "lat": -4.5031,
-    "lon": 144.6491,
-    "river_id": 530205702,
-    "strahler": 6
+    "dist_km": 3.1,
+    "drainage_km2": 77314.9,
+    "lat": -4.0773,
+    "lon": 144.0918,
+    "river_id": 530197403,
+    "strahler": 7
    },
    {
-    "dist_km": 97.9,
-    "drainage_km2": 15432.4,
-    "lat": -4.5182,
-    "lon": 144.6407,
-    "river_id": 530202952,
-    "strahler": 6
+    "dist_km": 1.1,
+    "drainage_km2": 77214.2,
+    "lat": -4.0654,
+    "lon": 144.0787,
+    "river_id": 530183644,
+    "strahler": 7
    },
    {
-    "dist_km": 97.1,
-    "drainage_km2": 15409.0,
-    "lat": -4.5363,
-    "lon": 144.6303,
-    "river_id": 530185065,
-    "strahler": 6
+    "dist_km": 1.2,
+    "drainage_km2": 77034.0,
+    "lat": -4.0704,
+    "lon": 144.0668,
+    "river_id": 530201533,
+    "strahler": 7
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Sepik at Angoram",
+  "radius_km": 5.0
  },
  "2024 Persian Gulf floods": {
   "basis": "largest-in-area",
@@ -3360,68 +3352,68 @@
   "radius_km": 20.0
  },
  "2024 Sumatra flash floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 97.4,
-    "drainage_km2": 6794.3,
-    "lat": -0.6153,
-    "lon": 101.152,
-    "river_id": 510056952,
-    "strahler": 5
+    "dist_km": 1.1,
+    "drainage_km2": 148.7,
+    "lat": -0.9594,
+    "lon": 100.3464,
+    "river_id": 510047351,
+    "strahler": 3
    },
    {
-    "dist_km": 97.7,
-    "drainage_km2": 6600.2,
-    "lat": -0.5787,
-    "lon": 101.1216,
-    "river_id": 510055576,
-    "strahler": 5
+    "dist_km": 3.4,
+    "drainage_km2": 120.5,
+    "lat": -0.9603,
+    "lon": 100.3792,
+    "river_id": 510045975,
+    "strahler": 3
    },
    {
-    "dist_km": 93.5,
-    "drainage_km2": 6565.6,
-    "lat": -0.5764,
-    "lon": 101.064,
-    "river_id": 510054200,
-    "strahler": 5
+    "dist_km": 3.4,
+    "drainage_km2": 18.6,
+    "lat": -0.9603,
+    "lon": 100.3792,
+    "river_id": 510000568,
+    "strahler": 1
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Batang Anai near Padang",
+  "radius_km": 5.0
  },
  "2024 Switzerland floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 99.8,
-    "drainage_km2": 7838.4,
-    "lat": 45.4687,
-    "lon": 8.7903,
-    "river_id": 210194452,
+    "dist_km": 1.3,
+    "drainage_km2": 3064.5,
+    "lat": 46.2793,
+    "lon": 7.523,
+    "river_id": 210188072,
     "strahler": 5
    },
    {
-    "dist_km": 99.0,
-    "drainage_km2": 7825.8,
-    "lat": 45.4778,
-    "lon": 8.7928,
-    "river_id": 210212403,
+    "dist_km": 1.0,
+    "drainage_km2": 3054.0,
+    "lat": 46.2809,
+    "lon": 7.5323,
+    "river_id": 210187016,
     "strahler": 5
    },
    {
-    "dist_km": 96.9,
-    "drainage_km2": 7803.1,
-    "lat": 45.493,
-    "lon": 8.7769,
-    "river_id": 210211347,
+    "dist_km": 1.2,
+    "drainage_km2": 2765.4,
+    "lat": 46.2826,
+    "lon": 7.5416,
+    "river_id": 210239815,
     "strahler": 5
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Rhone at Sierre",
+  "radius_km": 5.0
  },
  "2024 Tanzania floods": {
   "basis": "channel-point",
@@ -3584,68 +3576,68 @@
   "radius_km": 10.0
  },
  "2024 Yemen floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 96.9,
-    "drainage_km2": 10143.0,
-    "lat": 15.261,
-    "lon": 45.0651,
-    "river_id": 290248921,
-    "strahler": 6
+    "dist_km": 2.5,
+    "drainage_km2": 500.5,
+    "lat": 14.8052,
+    "lon": 43.277,
+    "river_id": 290214544,
+    "strahler": 4
    },
    {
-    "dist_km": 95.9,
-    "drainage_km2": 10099.7,
-    "lat": 15.2517,
-    "lon": 45.0603,
-    "river_id": 290247545,
-    "strahler": 6
+    "dist_km": 1.7,
+    "drainage_km2": 286.1,
+    "lat": 14.806,
+    "lon": 43.285,
+    "river_id": 290211791,
+    "strahler": 3
    },
    {
-    "dist_km": 95.2,
-    "drainage_km2": 10093.1,
-    "lat": 15.2546,
-    "lon": 45.0499,
-    "river_id": 290246169,
-    "strahler": 6
+    "dist_km": 1.4,
+    "drainage_km2": 272.3,
+    "lat": 14.8108,
+    "lon": 43.2934,
+    "river_id": 290210415,
+    "strahler": 3
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Wadi Surdud near Hodeidah",
+  "radius_km": 5.0
  },
  "2024 southern Germany floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 99.9,
-    "drainage_km2": 26474.9,
-    "lat": 48.9751,
-    "lon": 12.0348,
-    "river_id": 220688503,
-    "strahler": 6
+    "dist_km": 3.5,
+    "drainage_km2": 14199.2,
+    "lat": 48.7156,
+    "lon": 10.8274,
+    "river_id": 220705031,
+    "strahler": 5
    },
    {
-    "dist_km": 98.5,
-    "drainage_km2": 26448.6,
-    "lat": 48.9383,
-    "lon": 12.0382,
-    "river_id": 220687127,
-    "strahler": 6
+    "dist_km": 1.9,
+    "drainage_km2": 14173.0,
+    "lat": 48.7096,
+    "lon": 10.7998,
+    "river_id": 220672008,
+    "strahler": 5
    },
    {
-    "dist_km": 96.6,
-    "drainage_km2": 26410.1,
-    "lat": 48.9268,
-    "lon": 12.0168,
-    "river_id": 220685752,
-    "strahler": 6
+    "dist_km": 1.6,
+    "drainage_km2": 12409.9,
+    "lat": 48.7098,
+    "lon": 10.7956,
+    "river_id": 220670632,
+    "strahler": 5
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Danube at Donauworth",
+  "radius_km": 5.0
  },
  "2024-2025 SE and South Asia floods": {
   "basis": "channel-point",
@@ -3736,36 +3728,36 @@
   "radius_km": 20.0
  },
  "2025 Botswana floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 99.3,
-    "drainage_km2": 16195.6,
-    "lat": -24.031,
-    "lon": 26.6189,
-    "river_id": 120643271,
-    "strahler": 6
+    "dist_km": 3.8,
+    "drainage_km2": 4600.2,
+    "lat": -24.6479,
+    "lon": 25.9578,
+    "river_id": 120651630,
+    "strahler": 5
    },
    {
-    "dist_km": 98.2,
-    "drainage_km2": 16172.1,
-    "lat": -24.0459,
-    "lon": 26.6192,
-    "river_id": 120646600,
-    "strahler": 6
+    "dist_km": 3.5,
+    "drainage_km2": 4593.7,
+    "lat": -24.6542,
+    "lon": 25.9541,
+    "river_id": 120661615,
+    "strahler": 5
    },
    {
-    "dist_km": 97.6,
-    "drainage_km2": 16136.5,
-    "lat": -24.0516,
-    "lon": 26.6169,
-    "river_id": 120708169,
-    "strahler": 6
+    "dist_km": 3.8,
+    "drainage_km2": 4587.3,
+    "lat": -24.6646,
+    "lon": 25.9543,
+    "river_id": 120556785,
+    "strahler": 5
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Notwane at Gaborone",
+  "radius_km": 5.0
  },
  "2025 Central Vietnam floods": {
   "basis": "channel-point",
@@ -3992,36 +3984,36 @@
   "radius_km": 20.0
  },
  "2025 New South Wales floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 96.8,
-    "drainage_km2": 10911.4,
-    "lat": -31.0868,
-    "lon": 152.8253,
-    "river_id": 541727883,
+    "dist_km": 4.9,
+    "drainage_km2": 7853.7,
+    "lat": -31.8982,
+    "lon": 152.5123,
+    "river_id": 541512875,
     "strahler": 6
    },
    {
-    "dist_km": 96.3,
-    "drainage_km2": 10892.3,
-    "lat": -31.078,
-    "lon": 152.7814,
-    "river_id": 541726539,
+    "dist_km": 1.8,
+    "drainage_km2": 7841.9,
+    "lat": -31.9071,
+    "lon": 152.4772,
+    "river_id": 541452397,
     "strahler": 6
    },
    {
-    "dist_km": 93.8,
-    "drainage_km2": 10625.0,
-    "lat": -31.0911,
-    "lon": 152.7432,
-    "river_id": 541725195,
+    "dist_km": 2.1,
+    "drainage_km2": 7780.3,
+    "lat": -31.904,
+    "lon": 152.4381,
+    "river_id": 541557226,
     "strahler": 6
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Manning River at Taree",
+  "radius_km": 5.0
  },
  "2025 Nigeria floods": {
   "basis": "at-location",
@@ -4072,36 +4064,36 @@
   "radius_km": 5.0
  },
  "2025 Pacific Northwest floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 90.4,
-    "drainage_km2": 241601.4,
-    "lat": 49.0684,
-    "lon": -123.1765,
-    "river_id": 720213432,
-    "strahler": 8
+    "dist_km": 1.5,
+    "drainage_km2": 7764.5,
+    "lat": 48.4284,
+    "lon": -122.3454,
+    "river_id": 720159928,
+    "strahler": 6
    },
    {
-    "dist_km": 88.9,
-    "drainage_km2": 241589.6,
-    "lat": 49.0716,
-    "lon": -123.1426,
-    "river_id": 720203511,
-    "strahler": 8
+    "dist_km": 5.0,
+    "drainage_km2": 92.7,
+    "lat": 48.4492,
+    "lon": -122.2786,
+    "river_id": 720144059,
+    "strahler": 3
    },
    {
-    "dist_km": 89.0,
-    "drainage_km2": 241534.8,
-    "lat": 49.0832,
-    "lon": -123.1283,
-    "river_id": 720201527,
-    "strahler": 8
+    "dist_km": 5.0,
+    "drainage_km2": 67.1,
+    "lat": 48.4492,
+    "lon": -122.2786,
+    "river_id": 720153979,
+    "strahler": 2
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Skagit at Mount Vernon",
+  "radius_km": 5.0
  },
  "2025 Pakistan monsoon floods": {
   "basis": "channel-point",
@@ -4200,36 +4192,20 @@
   "radius_km": 20.0
  },
  "2025 Queensland floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 99.7,
-    "drainage_km2": 27648.8,
-    "lat": -19.8816,
-    "lon": 146.227,
-    "river_id": 541240918,
-    "strahler": 6
-   },
-   {
-    "dist_km": 99.2,
-    "drainage_km2": 27641.4,
-    "lat": -19.8757,
-    "lon": 146.2203,
-    "river_id": 541230165,
-    "strahler": 6
-   },
-   {
-    "dist_km": 97.8,
-    "drainage_km2": 27414.7,
-    "lat": -19.8597,
-    "lon": 146.2044,
-    "river_id": 541228821,
+    "dist_km": 2.1,
+    "drainage_km2": 8112.9,
+    "lat": -18.6368,
+    "lon": 146.1452,
+    "river_id": 541172324,
     "strahler": 6
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Herbert River at Ingham",
+  "radius_km": 5.0
  },
  "2025 Quezon City floods": {
   "basis": "at-location",
@@ -4264,36 +4240,36 @@
   "radius_km": 10.0
  },
  "2025 South Korea floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 95.3,
-    "drainage_km2": 19804.7,
-    "lat": 35.3602,
-    "lon": 128.9202,
-    "river_id": 410079769,
-    "strahler": 6
+    "dist_km": 3.8,
+    "drainage_km2": 1036.9,
+    "lat": 35.3879,
+    "lon": 127.9026,
+    "river_id": 410067479,
+    "strahler": 4
    },
    {
-    "dist_km": 93.2,
-    "drainage_km2": 19789.7,
-    "lat": 35.364,
-    "lon": 128.8964,
-    "river_id": 410076695,
-    "strahler": 6
+    "dist_km": 2.5,
+    "drainage_km2": 1028.7,
+    "lat": 35.3937,
+    "lon": 127.8893,
+    "river_id": 410070550,
+    "strahler": 4
    },
    {
-    "dist_km": 90.2,
-    "drainage_km2": 19739.5,
-    "lat": 35.3942,
-    "lon": 128.8651,
-    "river_id": 410075671,
-    "strahler": 6
+    "dist_km": 0.7,
+    "drainage_km2": 996.1,
+    "lat": 35.4141,
+    "lon": 127.8644,
+    "river_id": 410069526,
+    "strahler": 4
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Nam River at Sancheong",
+  "radius_km": 5.0
  },
  "2025 South Sudan floods": {
   "basis": "at-location",
@@ -4459,32 +4435,32 @@
   "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 0.8,
-    "drainage_km2": 48.1,
-    "lat": -24.522,
-    "lon": 33.0079,
-    "river_id": 120408676,
-    "strahler": 2
-   },
-   {
-    "dist_km": 3.9,
-    "drainage_km2": 41.2,
-    "lat": -24.5553,
-    "lon": 32.9992,
-    "river_id": 120368744,
-    "strahler": 2
-   },
-   {
     "dist_km": 4.0,
-    "drainage_km2": 34.2,
-    "lat": -24.5537,
-    "lon": 32.9853,
-    "river_id": 120367080,
-    "strahler": 2
+    "drainage_km2": 408594.4,
+    "lat": -25.0352,
+    "lon": 33.5911,
+    "river_id": 120693254,
+    "strahler": 8
+   },
+   {
+    "dist_km": 0.4,
+    "drainage_km2": 408451.1,
+    "lat": -25.0269,
+    "lon": 33.6321,
+    "river_id": 120595079,
+    "strahler": 8
+   },
+   {
+    "dist_km": 3.3,
+    "drainage_km2": 408233.9,
+    "lat": -25.0372,
+    "lon": 33.6619,
+    "river_id": 120613379,
+    "strahler": 8
    }
   ],
   "coord_source": "gdacs",
-  "placed_on": "Limpopo at Chokwe",
+  "placed_on": "Limpopo at Xai-Xai",
   "radius_km": 5.0
  },
  "2025-26 Nusa Tenggara floods": {
@@ -4584,83 +4560,91 @@
   "radius_km": 20.0
  },
  "2026 Albanian floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 39.8,
-    "drainage_km2": 18147.6,
-    "lat": 41.8447,
-    "lon": 19.3721,
-    "river_id": 210378390,
-    "strahler": 6
+    "dist_km": 1.0,
+    "drainage_km2": 2425.4,
+    "lat": 41.064,
+    "lon": 19.6509,
+    "river_id": 210404839,
+    "strahler": 5
    },
    {
-    "dist_km": 52.3,
-    "drainage_km2": 18065.4,
-    "lat": 41.957,
-    "lon": 19.3513,
-    "river_id": 210423797,
-    "strahler": 6
+    "dist_km": 0.9,
+    "drainage_km2": 2416.0,
+    "lat": 41.0671,
+    "lon": 19.6701,
+    "river_id": 210401672,
+    "strahler": 5
    },
    {
-    "dist_km": 54.2,
-    "drainage_km2": 18055.7,
-    "lat": 41.9786,
-    "lon": 19.3761,
-    "river_id": 210459700,
-    "strahler": 6
+    "dist_km": 2.9,
+    "drainage_km2": 2409.1,
+    "lat": 41.0546,
+    "lon": 19.6883,
+    "river_id": 210400616,
+    "strahler": 5
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Shkumbin at Rrogozhine",
+  "radius_km": 5.0
  },
  "2026 Angola floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 75.2,
-    "drainage_km2": 17074.1,
-    "lat": -12.4423,
-    "lon": 13.4771,
-    "river_id": 130278703,
+    "dist_km": 1.1,
+    "drainage_km2": 16990.4,
+    "lat": -12.4402,
+    "lon": 13.5496,
+    "river_id": 130273567,
     "strahler": 6
    },
    {
-    "dist_km": 74.8,
-    "drainage_km2": 17059.7,
-    "lat": -12.4449,
-    "lon": 13.4838,
-    "river_id": 130276991,
-    "strahler": 6
-   },
-   {
-    "dist_km": 73.3,
-    "drainage_km2": 17013.7,
-    "lat": -12.4472,
-    "lon": 13.5051,
-    "river_id": 130275279,
+    "dist_km": 2.6,
+    "drainage_km2": 16982.9,
+    "lat": -12.4483,
+    "lon": 13.5647,
+    "river_id": 130294112,
     "strahler": 6
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Catumbela at Benguela",
+  "radius_km": 5.0
  },
  "2026 Assam floods": {
   "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 3.8,
-    "drainage_km2": 63.2,
-    "lat": 27.4779,
-    "lon": 94.9483,
-    "river_id": 440684294,
-    "strahler": 2
+    "dist_km": 0.4,
+    "drainage_km2": 337477.5,
+    "lat": 26.9006,
+    "lon": 94.2859,
+    "river_id": 441148032,
+    "strahler": 8
+   },
+   {
+    "dist_km": 1.8,
+    "drainage_km2": 337465.1,
+    "lat": 26.9131,
+    "lon": 94.3013,
+    "river_id": 441146656,
+    "strahler": 8
+   },
+   {
+    "dist_km": 3.7,
+    "drainage_km2": 337455.1,
+    "lat": 26.9246,
+    "lon": 94.315,
+    "river_id": 441145280,
+    "strahler": 8
    }
   ],
   "coord_source": "area",
-  "placed_on": "Brahmaputra at Dibrugarh",
+  "placed_on": "Brahmaputra upstream of Jorhat",
   "radius_km": 5.0
  },
  "2026 Bangkok floods": {
@@ -4888,100 +4872,100 @@
   "radius_km": 10.0
  },
  "2026 Indiana floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 96.3,
-    "drainage_km2": 232324.5,
-    "lat": 38.6033,
-    "lon": -85.4349,
-    "river_id": 760769687,
-    "strahler": 7
+    "dist_km": 4.5,
+    "drainage_km2": 4893.3,
+    "lat": 39.71,
+    "lon": -86.2015,
+    "river_id": 760696387,
+    "strahler": 5
    },
    {
-    "dist_km": 95.2,
-    "drainage_km2": 232290.9,
-    "lat": 38.6149,
-    "lon": -85.4361,
-    "river_id": 760754708,
-    "strahler": 7
+    "dist_km": 3.7,
+    "drainage_km2": 4356.2,
+    "lat": 39.7171,
+    "lon": -86.1961,
+    "river_id": 760718018,
+    "strahler": 5
    },
    {
-    "dist_km": 91.4,
-    "drainage_km2": 232274.5,
-    "lat": 38.6588,
-    "lon": -85.4363,
-    "river_id": 760746387,
-    "strahler": 7
+    "dist_km": 2.9,
+    "drainage_km2": 4345.9,
+    "lat": 39.727,
+    "lon": -86.1839,
+    "river_id": 760716354,
+    "strahler": 5
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "White River at Indianapolis",
+  "radius_km": 5.0
  },
  "2026 Kenya floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 97.6,
-    "drainage_km2": 7160.0,
-    "lat": -1.8016,
-    "lon": 36.1067,
-    "river_id": 110368226,
-    "strahler": 5
+    "dist_km": 4.3,
+    "drainage_km2": 120.1,
+    "lat": -1.2747,
+    "lon": 36.8119,
+    "river_id": 110273748,
+    "strahler": 3
    },
    {
-    "dist_km": 97.5,
-    "drainage_km2": 7145.7,
-    "lat": -1.7794,
-    "lon": 36.0924,
-    "river_id": 110366914,
-    "strahler": 5
+    "dist_km": 4.9,
+    "drainage_km2": 101.8,
+    "lat": -1.2367,
+    "lon": 36.8408,
+    "river_id": 110265874,
+    "strahler": 3
    },
    {
-    "dist_km": 99.2,
-    "drainage_km2": 7131.3,
-    "lat": -0.8637,
-    "lon": 37.6036,
-    "river_id": 110326217,
-    "strahler": 5
+    "dist_km": 2.2,
+    "drainage_km2": 65.1,
+    "lat": -1.2626,
+    "lon": 36.8593,
+    "river_id": 110268499,
+    "strahler": 2
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Nairobi River at Nairobi",
+  "radius_km": 5.0
  },
  "2026 Malawi floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 97.2,
-    "drainage_km2": 1127333.0,
-    "lat": -17.0746,
-    "lon": 34.9014,
-    "river_id": 120712711,
-    "strahler": 9
+    "dist_km": 4.2,
+    "drainage_km2": 133734.5,
+    "lat": -16.0528,
+    "lon": 34.8309,
+    "river_id": 120717638,
+    "strahler": 7
    },
    {
-    "dist_km": 96.0,
-    "drainage_km2": 1127288.3,
-    "lat": -17.0634,
-    "lon": 34.9003,
-    "river_id": 120689413,
-    "strahler": 9
+    "dist_km": 3.7,
+    "drainage_km2": 133711.5,
+    "lat": -16.0458,
+    "lon": 34.8306,
+    "river_id": 120666052,
+    "strahler": 7
    },
    {
-    "dist_km": 93.4,
-    "drainage_km2": 1125300.3,
-    "lat": -17.0399,
-    "lon": 34.8834,
-    "river_id": 120687749,
-    "strahler": 9
+    "dist_km": 1.1,
+    "drainage_km2": 133123.8,
+    "lat": -16.0203,
+    "lon": 34.8009,
+    "river_id": 120694339,
+    "strahler": 7
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Shire at Chikwawa",
+  "radius_km": 5.0
  },
  "2026 Nepal-Tibet floods": {
   "basis": "channel-point",
@@ -5112,68 +5096,68 @@
   "radius_km": 20.0
  },
  "2026 Zimbabwe floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 99.3,
-    "drainage_km2": 19716.1,
-    "lat": -18.2639,
-    "lon": 29.3659,
-    "river_id": 120781012,
+    "dist_km": 4.2,
+    "drainage_km2": 23893.9,
+    "lat": -19.8518,
+    "lon": 32.3909,
+    "river_id": 120799416,
     "strahler": 6
    },
    {
-    "dist_km": 98.0,
-    "drainage_km2": 19693.1,
-    "lat": -18.2587,
-    "lon": 29.3954,
-    "river_id": 120779348,
+    "dist_km": 2.6,
+    "drainage_km2": 23793.1,
+    "lat": -19.8214,
+    "lon": 32.3949,
+    "river_id": 120797752,
     "strahler": 6
    },
    {
-    "dist_km": 96.0,
-    "drainage_km2": 18421.1,
-    "lat": -18.27,
-    "lon": 29.413,
-    "river_id": 120850901,
+    "dist_km": 2.6,
+    "drainage_km2": 23776.9,
+    "lat": -19.8132,
+    "lon": 32.3936,
+    "river_id": 120719541,
     "strahler": 6
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Save at Birchenough Bridge",
+  "radius_km": 5.0
  },
  "2026 Zona da Mata floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 97.7,
-    "drainage_km2": 34827.0,
-    "lat": -21.7646,
-    "lon": -42.4036,
-    "river_id": 630092941,
-    "strahler": 6
+    "dist_km": 4.3,
+    "drainage_km2": 1029.4,
+    "lat": -21.7943,
+    "lon": -43.3306,
+    "river_id": 630076621,
+    "strahler": 3
    },
    {
-    "dist_km": 94.8,
-    "drainage_km2": 34805.4,
-    "lat": -21.7764,
-    "lon": -42.4319,
-    "river_id": 630092125,
-    "strahler": 6
+    "dist_km": 3.5,
+    "drainage_km2": 1020.2,
+    "lat": -21.7767,
+    "lon": -43.3212,
+    "river_id": 630087228,
+    "strahler": 3
    },
    {
-    "dist_km": 93.2,
-    "drainage_km2": 34778.6,
-    "lat": -21.7801,
-    "lon": -42.4473,
-    "river_id": 630091309,
-    "strahler": 6
+    "dist_km": 1.0,
+    "drainage_km2": 1007.6,
+    "lat": -21.7609,
+    "lon": -43.3408,
+    "river_id": 630086412,
+    "strahler": 3
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Paraibuna at Juiz de Fora",
+  "radius_km": 5.0
  },
  "Alabama floods, 22 March 2022": {
   "basis": "largest-in-area",
@@ -5688,36 +5672,36 @@
   "radius_km": 5.0
  },
  "Cyclone Gabrielle": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 61.2,
-    "drainage_km2": 3361.9,
-    "lat": -39.068,
-    "lon": 177.4179,
-    "river_id": 570095473,
-    "strahler": 6
+    "dist_km": 2.6,
+    "drainage_km2": 253.1,
+    "lat": -39.4028,
+    "lon": 176.8906,
+    "river_id": 570067842,
+    "strahler": 3
    },
    {
-    "dist_km": 61.8,
-    "drainage_km2": 3348.5,
-    "lat": -39.06,
-    "lon": 177.419,
-    "river_id": 570088304,
-    "strahler": 6
+    "dist_km": 2.9,
+    "drainage_km2": 245.9,
+    "lat": -39.3969,
+    "lon": 176.8844,
+    "river_id": 570073985,
+    "strahler": 3
    },
    {
-    "dist_km": 64.6,
-    "drainage_km2": 3331.6,
-    "lat": -39.0333,
-    "lon": 177.4326,
-    "river_id": 570087280,
-    "strahler": 6
+    "dist_km": 4.9,
+    "drainage_km2": 44.8,
+    "lat": -39.4603,
+    "lon": 176.8477,
+    "river_id": 570056580,
+    "strahler": 2
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Esk River at Napier",
+  "radius_km": 5.0
  },
  "Cyclone Hamoon flooding": {
   "basis": "at-location",
@@ -5784,68 +5768,68 @@
   "radius_km": 20.0
  },
  "Cyclone Robyn floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 97.9,
-    "drainage_km2": 55496.7,
-    "lat": -2.9513,
-    "lon": 104.8803,
-    "river_id": 510131448,
+    "dist_km": 1.3,
+    "drainage_km2": 55338.0,
+    "lat": -2.9864,
+    "lon": 104.7709,
+    "river_id": 510132827,
     "strahler": 7
    },
    {
-    "dist_km": 96.6,
-    "drainage_km2": 55487.6,
-    "lat": -2.9669,
-    "lon": 104.869,
-    "river_id": 510117689,
-    "strahler": 7
+    "dist_km": 2.7,
+    "drainage_km2": 36058.5,
+    "lat": -3.012,
+    "lon": 104.7496,
+    "river_id": 510123196,
+    "strahler": 6
    },
    {
-    "dist_km": 93.5,
-    "drainage_km2": 55399.5,
-    "lat": -2.984,
-    "lon": 104.8418,
-    "river_id": 510116313,
-    "strahler": 7
+    "dist_km": 4.5,
+    "drainage_km2": 35823.9,
+    "lat": -3.0252,
+    "lon": 104.7394,
+    "river_id": 510121820,
+    "strahler": 6
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Musi at Palembang",
+  "radius_km": 5.0
  },
  "Cyclone Seth flooding": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 88.4,
-    "drainage_km2": 32945.3,
-    "lat": -24.7514,
-    "lon": 152.4033,
-    "river_id": 541796180,
-    "strahler": 7
+    "dist_km": 3.2,
+    "drainage_km2": 8783.2,
+    "lat": -25.5554,
+    "lon": 152.7271,
+    "river_id": 541676596,
+    "strahler": 5
    },
    {
-    "dist_km": 88.1,
-    "drainage_km2": 32934.1,
-    "lat": -24.7561,
-    "lon": 152.3984,
-    "river_id": 541802901,
-    "strahler": 7
+    "dist_km": 2.6,
+    "drainage_km2": 7515.2,
+    "lat": -25.5598,
+    "lon": 152.7129,
+    "river_id": 541675252,
+    "strahler": 5
    },
    {
-    "dist_km": 86.7,
-    "drainage_km2": 32924.0,
-    "lat": -24.7757,
-    "lon": 152.3813,
-    "river_id": 541819030,
-    "strahler": 7
+    "dist_km": 1.9,
+    "drainage_km2": 7495.1,
+    "lat": -25.5556,
+    "lon": 152.7088,
+    "river_id": 541687347,
+    "strahler": 5
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Mary River at Maryborough",
+  "radius_km": 5.0
  },
  "Cyclone Sitrang flooding": {
   "basis": "at-location",
@@ -5944,100 +5928,100 @@
   "radius_km": 10.0
  },
  "February 2024 California atmospheric rivers": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 53.6,
-    "drainage_km2": 6948.8,
-    "lat": 33.6266,
-    "lon": -117.9611,
-    "river_id": 710571936,
+    "dist_km": 1.8,
+    "drainage_km2": 2384.6,
+    "lat": 33.7846,
+    "lon": -118.2054,
+    "river_id": 710556054,
     "strahler": 5
    },
    {
-    "dist_km": 52.1,
-    "drainage_km2": 6919.2,
-    "lat": 33.6461,
-    "lon": -117.9526,
-    "river_id": 710554073,
+    "dist_km": 4.3,
+    "drainage_km2": 2367.3,
+    "lat": 33.8381,
+    "lon": -118.2039,
+    "river_id": 710554070,
     "strahler": 5
    },
    {
-    "dist_km": 44.7,
-    "drainage_km2": 6655.3,
-    "lat": 33.7693,
-    "lon": -117.8927,
-    "river_id": 710552089,
+    "dist_km": 4.6,
+    "drainage_km2": 2248.9,
+    "lat": 33.8413,
+    "lon": -118.2036,
+    "river_id": 710470740,
     "strahler": 5
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Los Angeles River at Long Beach",
+  "radius_km": 5.0
  },
  "February 2025 North American storm complex": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 97.9,
-    "drainage_km2": 10588.4,
-    "lat": 38.2451,
-    "lon": -82.5883,
-    "river_id": 760738099,
-    "strahler": 6
+    "dist_km": 3.7,
+    "drainage_km2": 1193.5,
+    "lat": 37.283,
+    "lon": -83.1925,
+    "river_id": 760651646,
+    "strahler": 4
    },
    {
-    "dist_km": 97.1,
-    "drainage_km2": 10536.7,
-    "lat": 38.2423,
-    "lon": -82.6087,
-    "river_id": 760706485,
-    "strahler": 6
+    "dist_km": 2.6,
+    "drainage_km2": 1177.6,
+    "lat": 37.2734,
+    "lon": -83.1896,
+    "river_id": 760656640,
+    "strahler": 4
    },
    {
-    "dist_km": 95.0,
-    "drainage_km2": 10522.7,
-    "lat": 38.2217,
-    "lon": -82.6056,
-    "river_id": 760698167,
-    "strahler": 6
+    "dist_km": 0.6,
+    "drainage_km2": 1166.8,
+    "lat": 37.2471,
+    "lon": -83.196,
+    "river_id": 760616705,
+    "strahler": 4
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "North Fork Kentucky at Hazard",
+  "radius_km": 5.0
  },
  "February 2026 New Zealand storms": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 65.1,
-    "drainage_km2": 6544.8,
-    "lat": -39.9527,
-    "lon": 174.9818,
-    "river_id": 570049437,
+    "dist_km": 4.1,
+    "drainage_km2": 3663.3,
+    "lat": -40.3851,
+    "lon": 175.5951,
+    "river_id": 570053553,
     "strahler": 5
    },
    {
-    "dist_km": 63.7,
-    "drainage_km2": 6527.9,
-    "lat": -39.9511,
-    "lon": 175.0038,
-    "river_id": 570050460,
+    "dist_km": 3.1,
+    "drainage_km2": 3657.3,
+    "lat": -40.374,
+    "lon": 175.6288,
+    "river_id": 570052529,
     "strahler": 5
    },
    {
-    "dist_km": 61.4,
-    "drainage_km2": 6511.0,
-    "lat": -39.9482,
-    "lon": 175.0415,
-    "river_id": 570049436,
+    "dist_km": 3.7,
+    "drainage_km2": 3642.8,
+    "lat": -40.3687,
+    "lon": 175.6457,
+    "river_id": 570051505,
     "strahler": 5
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Manawatu at Palmerston North",
+  "radius_km": 5.0
  },
  "Florida floods, 9 October 2024": {
   "basis": "largest-in-area",
@@ -6072,36 +6056,36 @@
   "radius_km": 100.0
  },
  "Hurricane Fiona": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 71.7,
-    "drainage_km2": 793.1,
-    "lat": 18.4434,
-    "lon": -65.8712,
-    "river_id": 780105496,
-    "strahler": 4
+    "dist_km": 4.5,
+    "drainage_km2": 539.7,
+    "lat": 18.428,
+    "lon": -66.2641,
+    "river_id": 780119321,
+    "strahler": 3
    },
    {
-    "dist_km": 32.0,
-    "drainage_km2": 749.9,
-    "lat": 18.4862,
-    "lon": -66.5338,
-    "river_id": 780103191,
-    "strahler": 4
+    "dist_km": 0.5,
+    "drainage_km2": 503.9,
+    "lat": 18.3943,
+    "lon": -66.2523,
+    "river_id": 780118937,
+    "strahler": 3
    },
    {
-    "dist_km": 69.1,
-    "drainage_km2": 734.5,
-    "lat": 18.4254,
-    "lon": -65.8909,
-    "river_id": 780105112,
-    "strahler": 4
+    "dist_km": 0.7,
+    "drainage_km2": 479.3,
+    "lat": 18.3873,
+    "lon": -66.2438,
+    "river_id": 780108955,
+    "strahler": 3
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Rio La Plata at Toa Alta",
+  "radius_km": 5.0
  },
  "Hurricane Helene": {
   "basis": "channel-point",
@@ -6424,36 +6408,36 @@
   "radius_km": 20.0
  },
  "January 2026 New Zealand storms": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 74.3,
-    "drainage_km2": 13141.4,
-    "lat": -37.3665,
-    "lon": 174.7014,
-    "river_id": 570036000,
+    "dist_km": 4.4,
+    "drainage_km2": 10465.9,
+    "lat": -37.6331,
+    "lon": 175.167,
+    "river_id": 570056493,
     "strahler": 6
    },
    {
-    "dist_km": 74.2,
-    "drainage_km2": 13126.1,
-    "lat": -37.3829,
-    "lon": 174.7233,
-    "river_id": 570034976,
-    "strahler": 6
+    "dist_km": 1.1,
+    "drainage_km2": 7666.4,
+    "lat": -37.661,
+    "lon": 175.1453,
+    "river_id": 570063663,
+    "strahler": 5
    },
    {
-    "dist_km": 73.3,
-    "drainage_km2": 13117.2,
-    "lat": -37.3809,
-    "lon": 174.7361,
-    "river_id": 570030879,
-    "strahler": 6
+    "dist_km": 1.1,
+    "drainage_km2": 2789.3,
+    "lat": -37.661,
+    "lon": 175.1453,
+    "river_id": 570052398,
+    "strahler": 5
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Waikato at Ngaruawahia",
+  "radius_km": 5.0
  },
  "July 2023 Chicago area flood": {
   "basis": "at-location",
@@ -6488,36 +6472,36 @@
   "radius_km": 10.0
  },
  "July 2023 Northeastern US floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 96.6,
-    "drainage_km2": 17371.4,
-    "lat": 44.9411,
-    "lon": -73.3323,
-    "river_id": 740378734,
-    "strahler": 6
+    "dist_km": 4.8,
+    "drainage_km2": 1103.2,
+    "lat": 44.2716,
+    "lon": -72.6381,
+    "river_id": 740349206,
+    "strahler": 4
    },
    {
-    "dist_km": 96.4,
-    "drainage_km2": 17155.2,
-    "lat": 44.9386,
-    "lon": -73.3323,
-    "river_id": 740324979,
-    "strahler": 6
+    "dist_km": 4.0,
+    "drainage_km2": 1096.7,
+    "lat": 44.267,
+    "lon": -72.6299,
+    "river_id": 740412375,
+    "strahler": 4
    },
    {
-    "dist_km": 87.9,
-    "drainage_km2": 14149.1,
-    "lat": 44.8527,
-    "lon": -73.3098,
-    "river_id": 740367992,
-    "strahler": 6
+    "dist_km": 1.9,
+    "drainage_km2": 882.8,
+    "lat": 44.2576,
+    "lon": -72.6031,
+    "river_id": 740404311,
+    "strahler": 4
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Winooski at Montpelier",
+  "radius_km": 5.0
  },
  "July 2025 Central Texas floods": {
   "basis": "at-location",
@@ -6616,36 +6600,36 @@
   "radius_km": 20.0
  },
  "July-August 2022 United States floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 96.7,
-    "drainage_km2": 1912783.4,
-    "lat": 37.8404,
-    "lon": -89.7343,
-    "river_id": 760728144,
+    "dist_km": 4.9,
+    "drainage_km2": 1883431.9,
+    "lat": 38.5863,
+    "lon": -90.2071,
+    "river_id": 760773016,
     "strahler": 9
    },
    {
-    "dist_km": 91.9,
-    "drainage_km2": 1912159.5,
-    "lat": 37.8734,
-    "lon": -89.7755,
-    "river_id": 760738125,
+    "dist_km": 2.8,
+    "drainage_km2": 1883401.1,
+    "lat": 38.6068,
+    "lon": -90.1885,
+    "river_id": 760684821,
     "strahler": 9
    },
    {
-    "dist_km": 86.3,
-    "drainage_km2": 1911211.4,
-    "lat": 37.9061,
-    "lon": -89.8432,
-    "river_id": 760736461,
+    "dist_km": 2.1,
+    "drainage_km2": 1883054.4,
+    "lat": 38.6378,
+    "lon": -90.178,
+    "river_id": 760759700,
     "strahler": 9
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Mississippi at St. Louis",
+  "radius_km": 5.0
  },
  "June 2023 Gujarat-Sindh floods (Biparjoy)": {
   "basis": "at-location",
@@ -6680,36 +6664,36 @@
   "radius_km": 20.0
  },
  "June 2024 South African storm complex": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 98.0,
-    "drainage_km2": 8433.5,
-    "lat": -31.1362,
-    "lon": 29.2876,
-    "river_id": 120450702,
+    "dist_km": 4.4,
+    "drainage_km2": 4728.7,
+    "lat": -29.8183,
+    "lon": 31.0469,
+    "river_id": 120458938,
     "strahler": 5
    },
    {
-    "dist_km": 97.9,
-    "drainage_km2": 8419.5,
-    "lat": -31.1278,
-    "lon": 29.2811,
-    "river_id": 120449038,
+    "dist_km": 4.4,
+    "drainage_km2": 4710.9,
+    "lat": -29.8118,
+    "lon": 31.0074,
+    "river_id": 120487225,
     "strahler": 5
    },
    {
-    "dist_km": 99.2,
-    "drainage_km2": 8346.6,
-    "lat": -31.1193,
-    "lon": 29.2577,
-    "river_id": 120439053,
-    "strahler": 5
+    "dist_km": 4.0,
+    "drainage_km2": 278.1,
+    "lat": -29.866,
+    "lon": 31.0569,
+    "river_id": 120419006,
+    "strahler": 3
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "uMngeni at Durban",
+  "radius_km": 5.0
  },
  "June 2024 South Florida floods": {
   "basis": "largest-in-area",
@@ -6904,36 +6888,36 @@
   "radius_km": 100.0
  },
  "Late December 2021 Bahia floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 89.1,
-    "drainage_km2": 55415.1,
-    "lat": -14.2646,
-    "lon": -38.9839,
-    "river_id": 630206106,
-    "strahler": 6
+    "dist_km": 3.5,
+    "drainage_km2": 4106.0,
+    "lat": -14.7901,
+    "lon": -39.2476,
+    "river_id": 630207756,
+    "strahler": 5
    },
    {
-    "dist_km": 86.5,
-    "drainage_km2": 55398.1,
-    "lat": -14.2759,
-    "lon": -39.0056,
-    "river_id": 630205290,
-    "strahler": 6
+    "dist_km": 1.6,
+    "drainage_km2": 4082.0,
+    "lat": -14.7842,
+    "lon": -39.2664,
+    "river_id": 630206940,
+    "strahler": 5
    },
    {
-    "dist_km": 84.5,
-    "drainage_km2": 55385.8,
-    "lat": -14.2783,
-    "lon": -39.0279,
-    "river_id": 630219163,
-    "strahler": 6
+    "dist_km": 1.6,
+    "drainage_km2": 4070.0,
+    "lat": -14.804,
+    "lon": -39.2821,
+    "river_id": 630204493,
+    "strahler": 5
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Rio Cachoeira at Itabuna",
+  "radius_km": 5.0
  },
  "Louisiana floods, 11 September 2024": {
   "basis": "largest-in-area",
@@ -7032,36 +7016,36 @@
   "radius_km": 20.0
  },
  "May 2025 Mid-Atlantic US flood": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 99.6,
-    "drainage_km2": 17341.3,
-    "lat": 37.6656,
-    "lon": -77.89,
-    "river_id": 750129884,
-    "strahler": 6
+    "dist_km": 3.2,
+    "drainage_km2": 1028.9,
+    "lat": 37.2659,
+    "lon": -79.9038,
+    "river_id": 750113911,
+    "strahler": 4
    },
    {
-    "dist_km": 98.8,
-    "drainage_km2": 17319.1,
-    "lat": 37.6749,
-    "lon": -77.9017,
-    "river_id": 750128700,
-    "strahler": 6
+    "dist_km": 2.8,
+    "drainage_km2": 1013.8,
+    "lat": 37.2514,
+    "lon": -79.9191,
+    "river_id": 750113319,
+    "strahler": 4
    },
    {
-    "dist_km": 96.9,
-    "drainage_km2": 17097.2,
-    "lat": 37.6904,
-    "lon": -77.9278,
-    "river_id": 750118637,
-    "strahler": 6
+    "dist_km": 1.8,
+    "drainage_km2": 996.9,
+    "lat": 37.2553,
+    "lon": -79.9493,
+    "river_id": 750112727,
+    "strahler": 4
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Roanoke at Roanoke",
+  "radius_km": 5.0
  },
  "Michigan floods, 12 April 2023": {
   "basis": "largest-in-area",
@@ -7448,36 +7432,36 @@
   "radius_km": 40.0
  },
  "October 2025 Mexican floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 52.4,
-    "drainage_km2": 7618.6,
-    "lat": 20.4778,
-    "lon": -96.9974,
-    "river_id": 770279344,
-    "strahler": 6
+    "dist_km": 3.6,
+    "drainage_km2": 1580.6,
+    "lat": 20.5603,
+    "lon": -97.4491,
+    "river_id": 770228381,
+    "strahler": 4
    },
    {
-    "dist_km": 51.8,
-    "drainage_km2": 7562.0,
-    "lat": 20.4732,
-    "lon": -97.0034,
-    "river_id": 770278304,
-    "strahler": 6
+    "dist_km": 2.8,
+    "drainage_km2": 1550.1,
+    "lat": 20.5547,
+    "lon": -97.4534,
+    "river_id": 770243982,
+    "strahler": 4
    },
    {
-    "dist_km": 51.0,
-    "drainage_km2": 7219.4,
-    "lat": 20.4721,
-    "lon": -97.0111,
-    "river_id": 770277264,
-    "strahler": 6
+    "dist_km": 2.8,
+    "drainage_km2": 1472.2,
+    "lat": 20.5169,
+    "lon": -97.4834,
+    "river_id": 770242942,
+    "strahler": 4
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Cazones at Poza Rica",
+  "radius_km": 5.0
  },
  "Orsk Dam collapse": {
   "basis": "at-location",
@@ -7672,36 +7656,36 @@
   "radius_km": 100.0
  },
  "Storm Babet": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 54.1,
-    "drainage_km2": 7161.3,
-    "lat": 56.3636,
-    "lon": -3.244,
-    "river_id": 230077499,
-    "strahler": 6
+    "dist_km": 4.9,
+    "drainage_km2": 623.2,
+    "lat": 56.7157,
+    "lon": -2.5841,
+    "river_id": 230056811,
+    "strahler": 3
    },
    {
-    "dist_km": 57.0,
-    "drainage_km2": 6011.7,
-    "lat": 56.3542,
-    "lon": -3.2952,
-    "river_id": 230074234,
-    "strahler": 6
+    "dist_km": 1.8,
+    "drainage_km2": 614.6,
+    "lat": 56.7242,
+    "lon": -2.6327,
+    "river_id": 230088364,
+    "strahler": 3
    },
    {
-    "dist_km": 57.3,
-    "drainage_km2": 5982.8,
-    "lat": 56.3662,
-    "lon": -3.3253,
-    "river_id": 230073146,
-    "strahler": 6
+    "dist_km": 2.6,
+    "drainage_km2": 590.2,
+    "lat": 56.7189,
+    "lon": -2.6968,
+    "river_id": 230085100,
+    "strahler": 3
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "South Esk at Brechin",
+  "radius_km": 5.0
  },
  "Storm Daniel - Derna dam failures": {
   "basis": "at-location",
@@ -7736,36 +7720,36 @@
   "radius_km": 20.0
  },
  "Storm Daniel - Thessaly floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 99.5,
-    "drainage_km2": 25442.8,
-    "lat": 40.5018,
-    "lon": 22.7311,
-    "river_id": 210347836,
+    "dist_km": 1.9,
+    "drainage_km2": 6599.7,
+    "lat": 39.6571,
+    "lon": 22.4179,
+    "river_id": 210277141,
     "strahler": 6
    },
    {
-    "dist_km": 41.9,
-    "drainage_km2": 9576.5,
-    "lat": 39.9369,
-    "lon": 22.7209,
-    "river_id": 210287687,
+    "dist_km": 2.0,
+    "drainage_km2": 6581.8,
+    "lat": 39.638,
+    "lon": 22.3968,
+    "river_id": 210275030,
     "strahler": 6
    },
    {
-    "dist_km": 34.5,
-    "drainage_km2": 9561.3,
-    "lat": 39.9022,
-    "lon": 22.6356,
-    "river_id": 210266568,
+    "dist_km": 3.9,
+    "drainage_km2": 6572.1,
+    "lat": 39.6372,
+    "lon": 22.375,
+    "river_id": 210276085,
     "strahler": 6
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Pineios at Larissa",
+  "radius_km": 5.0
  },
  "Storm Poly": {
   "basis": "largest-in-area",
@@ -7960,36 +7944,36 @@
   "radius_km": 100.0
  },
  "Tropical Storm Ma-on (Florita)": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 99.6,
-    "drainage_km2": 22467.0,
-    "lat": 17.8946,
-    "lon": 121.644,
-    "river_id": 520066479,
+    "dist_km": 4.2,
+    "drainage_km2": 20422.4,
+    "lat": 17.6239,
+    "lon": 121.6932,
+    "river_id": 520073320,
     "strahler": 6
    },
    {
-    "dist_km": 98.6,
-    "drainage_km2": 21372.7,
-    "lat": 17.8859,
-    "lon": 121.6581,
-    "river_id": 520053792,
+    "dist_km": 4.2,
+    "drainage_km2": 20415.5,
+    "lat": 17.623,
+    "lon": 121.693,
+    "river_id": 520067465,
     "strahler": 6
    },
    {
-    "dist_km": 97.6,
-    "drainage_km2": 21366.5,
-    "lat": 17.8769,
-    "lon": 121.6618,
-    "river_id": 520052816,
+    "dist_km": 1.0,
+    "drainage_km2": 19553.3,
+    "lat": 17.603,
+    "lon": 121.7243,
+    "river_id": 520065514,
     "strahler": 6
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Cagayan at Tuguegarao",
+  "radius_km": 5.0
  },
  "Tropical Storm Nalgae (Paeng)": {
   "basis": "at-location",
@@ -8152,36 +8136,36 @@
   "radius_km": 10.0
  },
  "Winter 2025 New Zealand floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 98.1,
-    "drainage_km2": 4287.6,
-    "lat": -41.783,
-    "lon": 172.0173,
-    "river_id": 570066933,
-    "strahler": 5
+    "dist_km": 5.0,
+    "drainage_km2": 1950.6,
+    "lat": -41.0765,
+    "lon": 173.0295,
+    "river_id": 570064852,
+    "strahler": 4
    },
    {
-    "dist_km": 97.3,
-    "drainage_km2": 4250.0,
-    "lat": -41.7791,
-    "lon": 172.025,
-    "river_id": 570070006,
-    "strahler": 5
+    "dist_km": 1.1,
+    "drainage_km2": 1932.2,
+    "lat": -41.1001,
+    "lon": 172.9934,
+    "river_id": 570067925,
+    "strahler": 4
    },
    {
-    "dist_km": 97.2,
-    "drainage_km2": 4218.2,
-    "lat": -41.7979,
-    "lon": 172.0434,
-    "river_id": 570066935,
-    "strahler": 5
+    "dist_km": 2.3,
+    "drainage_km2": 1915.2,
+    "lat": -41.1077,
+    "lon": 172.9627,
+    "river_id": 570074071,
+    "strahler": 4
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Motueka at Motueka",
+  "radius_km": 5.0
  },
  "Wisconsin floods, 13 June 2022": {
   "basis": "at-location",
