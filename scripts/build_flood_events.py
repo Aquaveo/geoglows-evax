@@ -693,7 +693,13 @@ def main() -> int:
             "`channel-point` is hand-placed on the river that flooded and is "
             "the strongest, `at-location` trusts the event's own coordinate, "
             "and `largest-in-area` is only the biggest river in a vague region "
-            "— a proxy, not the reach that flooded.\n\n")
+            "— a proxy, not the reach that flooded.\n\n"
+            "Check `rfs_drainage_km2` before reading too much into a result. "
+            "Small catchments are not a matching error — a flash flood on a "
+            "desert wash really did happen on a Strahler 2 stream — but a "
+            "reach of a few tens of km² is near the limit of what a global "
+            "routing model resolves, so a miss there says more about "
+            "resolution than about the forecast.\n\n")
         fh.write("| Start | End | Event | Countries | ISO3 | Region / basin | Type | Type (inferred) | Cause | Deaths | Displaced / affected | GDACS | Lat | Lon | Coord | Source | RFS river ids | Pick basis | Dist km | Drainage km2 |\n")
         fh.write("|" + "---|" * len(COLUMNS) + "\n")
         for r in rows:

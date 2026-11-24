@@ -130,7 +130,7 @@ def main() -> int:
         lambda: {"deaths": 0, "injuries": 0, "dmg": 0.0, "n": 0, "states": set(),
                  "counties": set(), "types": Counter(), "causes": Counter(),
                  "pts": [], "start": "9999-99-99", "end": "0000-00-00",
-                 "narrative": ""})
+                 "narrative": "", "focus": None, "focus_rank": (-1, -1.0)})
 
     for path in download():
         with gzip.open(path, "rt", encoding="utf-8", errors="replace") as fh:
@@ -155,6 +155,15 @@ def main() -> int:
                     lat, lon = float(r["BEGIN_LAT"]), float(r["BEGIN_LON"])
                     if -90 <= lat <= 90 and -180 <= lon <= 180 and (lat or lon):
                         e["pts"].append((lat, lon))
+                        # Track where the worst single event in the episode
+                        # happened. An episode centroid can sit between
+                        # counties, on no river at all; the worst event's own
+                        # coordinate is a real flood location.
+                        rank = (int(r["DEATHS_DIRECT"] or 0) + int(r["DEATHS_INDIRECT"] or 0),
+                                money(r["DAMAGE_PROPERTY"]) + money(r["DAMAGE_CROPS"]))
+                        if rank > e["focus_rank"]:
+                            e["focus_rank"] = rank
+                            e["focus"] = (lat, lon)
                 except (ValueError, TypeError):
                     pass
                 e["start"] = min(e["start"], start)
@@ -198,6 +207,8 @@ def main() -> int:
             "deaths": e["deaths"], "injuries": e["injuries"],
             "damage_usd": round(e["dmg"]),
             "events": e["n"], "lat": lat, "lon": lon,
+            "focus_lat": round(e["focus"][0], 4) if e["focus"] else None,
+            "focus_lon": round(e["focus"][1], 4) if e["focus"] else None,
             "precision": precision, "spread_km": round(km),
         })
 

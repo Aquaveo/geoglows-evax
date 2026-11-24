@@ -49,6 +49,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / ".geoglows-cache"
 OUT = ROOT / "scripts" / "event_river_reaches.json"
 POINTS = ROOT / "scripts" / "flood_event_river_points.json"
+NOAA = ROOT / "scripts" / "noaa_flood_events.json"
 EARTH_KM_PER_DEG = 111.195
 
 # Radius ladder per coord_source: try the tightest first, widen only if the
@@ -141,6 +142,14 @@ def main() -> int:
     rows = list(csv.DictReader((ROOT / "flood-events-2021-2026.csv").open()))
     points = {k: v for k, v in json.loads(POINTS.read_text()).items()
               if not k.startswith("_")} if POINTS.exists() else {}
+    # NOAA episodes carry the coordinate of their worst single event, which
+    # beats an episode centroid that may lie between counties on no river.
+    # A hand placement still wins where one exists.
+    if NOAA.exists():
+        for ep in json.loads(NOAA.read_text()):
+            if ep.get("focus_lat") is not None and ep["name"] not in points:
+                points[ep["name"]] = {"lat": ep["focus_lat"], "lon": ep["focus_lon"],
+                                      "river": "NOAA worst-event location"}
     todo = [r for r in rows if r["coord_source"] in LADDER or r["event"] in points]
     print(f"{len(todo)} of {len(rows)} events have a usable location "
           f"({len(rows) - len(todo)} are country or basin centroids and are skipped)")
@@ -151,11 +160,15 @@ def main() -> int:
     matched, empty = {}, 0
     for r in todo:
         chan = points.get(r["event"])
+        radius, hits, basis, note = None, [], "", ""
         if chan:
             radius, hits = pick(net, chan["lat"], chan["lon"], "_channel",
                                 args.candidates)
             basis, note = "channel-point", chan.get("river", "")
-        else:
+        if not hits and r["coord_source"] in LADDER:
+            # A channel point can land where the network has nothing -- an
+            # offshore worst-event coordinate, say. Fall back to the event's
+            # own location rather than losing the row.
             radius, hits = pick(net, float(r["lat"]), float(r["lon"]),
                                 r["coord_source"], args.candidates)
             basis, note = BASIS[r["coord_source"]], ""

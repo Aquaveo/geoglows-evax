@@ -5000,36 +5000,36 @@
   "radius_km": 5.0
  },
  "2026 Oman floods": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 51.4,
-    "drainage_km2": 1644.0,
-    "lat": 23.6841,
-    "lon": 58.197,
-    "river_id": 290650301,
+    "dist_km": 3.3,
+    "drainage_km2": 434.9,
+    "lat": 23.3091,
+    "lon": 58.0309,
+    "river_id": 290592522,
     "strahler": 4
    },
    {
-    "dist_km": 38.2,
-    "drainage_km2": 1612.4,
-    "lat": 23.5779,
-    "lon": 58.1199,
-    "river_id": 290712222,
+    "dist_km": 2.5,
+    "drainage_km2": 426.7,
+    "lat": 23.3144,
+    "lon": 58.0187,
+    "river_id": 290607659,
     "strahler": 4
    },
    {
-    "dist_km": 36.3,
-    "drainage_km2": 1597.7,
-    "lat": 23.5601,
-    "lon": 58.1096,
-    "river_id": 290640671,
+    "dist_km": 1.3,
+    "drainage_km2": 382.4,
+    "lat": 23.3038,
+    "lon": 57.988,
+    "river_id": 290606283,
     "strahler": 4
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "Wadi Samail, northern Oman",
+  "radius_km": 5.0
  },
  "2026 Sichuan-Chongqing floods": {
   "basis": "at-location",
@@ -5160,36 +5160,36 @@
   "radius_km": 5.0
  },
  "Alabama floods, 22 March 2022": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 99.5,
-    "drainage_km2": 25645.9,
-    "lat": 32.5919,
-    "lon": -86.2473,
-    "river_id": 750242500,
-    "strahler": 6
+    "dist_km": 4.3,
+    "drainage_km2": 12387.5,
+    "lat": 33.1791,
+    "lon": -87.694,
+    "river_id": 750295765,
+    "strahler": 5
    },
    {
-    "dist_km": 94.8,
-    "drainage_km2": 25524.6,
-    "lat": 32.6282,
-    "lon": -86.2724,
-    "river_id": 750251971,
-    "strahler": 6
+    "dist_km": 4.5,
+    "drainage_km2": 12362.3,
+    "lat": 33.1884,
+    "lon": -87.6606,
+    "river_id": 750277412,
+    "strahler": 5
    },
    {
-    "dist_km": 91.0,
-    "drainage_km2": 25287.8,
-    "lat": 32.6537,
-    "lon": -86.3041,
-    "river_id": 750251379,
-    "strahler": 6
+    "dist_km": 3.7,
+    "drainage_km2": 12262.3,
+    "lat": 33.2047,
+    "lon": -87.6577,
+    "river_id": 750293989,
+    "strahler": 5
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "Alaska floods, 20 November 2023": {
   "basis": "at-location",
@@ -5320,68 +5320,68 @@
   "radius_km": 10.0
  },
  "Arizona floods, 21 March 2023": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 98.9,
-    "drainage_km2": 62128.2,
-    "lat": 35.5704,
-    "lon": -111.2751,
-    "river_id": 710742463,
-    "strahler": 7
+    "dist_km": 2.3,
+    "drainage_km2": 84.1,
+    "lat": 34.3101,
+    "lon": -111.0734,
+    "river_id": 710393342,
+    "strahler": 2
    },
    {
-    "dist_km": 96.2,
-    "drainage_km2": 62112.2,
-    "lat": 35.5472,
-    "lon": -111.2666,
-    "river_id": 710740479,
-    "strahler": 7
+    "dist_km": 2.3,
+    "drainage_km2": 77.6,
+    "lat": 34.3101,
+    "lon": -111.0734,
+    "river_id": 710385405,
+    "strahler": 3
    },
    {
-    "dist_km": 93.8,
-    "drainage_km2": 62097.3,
-    "lat": 35.5269,
-    "lon": -111.257,
-    "river_id": 710708736,
-    "strahler": 7
+    "dist_km": 2.5,
+    "drainage_km2": 76.4,
+    "lat": 34.3123,
+    "lon": -111.0697,
+    "river_id": 710391358,
+    "strahler": 2
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "Arizona floods, 25 September 2025": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 99.1,
-    "drainage_km2": 139481.6,
-    "lat": 32.9967,
-    "lon": -112.7267,
-    "river_id": 710474753,
-    "strahler": 8
+    "dist_km": 3.3,
+    "drainage_km2": 81.1,
+    "lat": 33.3772,
+    "lon": -110.6916,
+    "river_id": 710379501,
+    "strahler": 3
    },
    {
-    "dist_km": 98.5,
-    "drainage_km2": 139022.1,
-    "lat": 32.9959,
-    "lon": -112.7188,
-    "river_id": 710450944,
-    "strahler": 8
+    "dist_km": 2.0,
+    "drainage_km2": 42.7,
+    "lat": 33.3863,
+    "lon": -110.7028,
+    "river_id": 710343789,
+    "strahler": 2
    },
    {
-    "dist_km": 95.9,
-    "drainage_km2": 139012.6,
-    "lat": 33.0134,
-    "lon": -112.6991,
-    "river_id": 710448960,
-    "strahler": 8
+    "dist_km": 4.4,
+    "drainage_km2": 37.3,
+    "lat": 33.3817,
+    "lon": -110.7707,
+    "river_id": 710373551,
+    "strahler": 2
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "August 2022 Japan floods": {
   "basis": "at-location",
@@ -5480,100 +5480,76 @@
   "radius_km": 20.0
  },
  "California floods, 19 August 2023": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 99.8,
-    "drainage_km2": 16092.9,
-    "lat": 36.148,
-    "lon": -116.7981,
-    "river_id": 710750374,
-    "strahler": 6
-   },
-   {
-    "dist_km": 85.6,
-    "drainage_km2": 15852.4,
-    "lat": 36.021,
-    "lon": -116.7767,
-    "river_id": 710736488,
-    "strahler": 6
-   },
-   {
-    "dist_km": 82.7,
-    "drainage_km2": 15786.6,
-    "lat": 35.995,
-    "lon": -116.749,
-    "river_id": 710734504,
-    "strahler": 6
+    "dist_km": 4.9,
+    "drainage_km2": 19.1,
+    "lat": 37.3412,
+    "lon": -117.7321,
+    "river_id": 710432867,
+    "strahler": 2
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "California floods, 8 November 2022": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 68.9,
-    "drainage_km2": 6948.8,
-    "lat": 33.6266,
-    "lon": -117.9611,
-    "river_id": 710571936,
-    "strahler": 5
+    "dist_km": 2.9,
+    "drainage_km2": 59.6,
+    "lat": 34.0698,
+    "lon": -117.6006,
+    "river_id": 710458826,
+    "strahler": 2
    },
    {
-    "dist_km": 67.3,
-    "drainage_km2": 6919.2,
-    "lat": 33.6461,
-    "lon": -117.9526,
-    "river_id": 710554073,
-    "strahler": 5
-   },
-   {
-    "dist_km": 58.5,
-    "drainage_km2": 6655.3,
-    "lat": 33.7693,
-    "lon": -117.8927,
-    "river_id": 710552089,
-    "strahler": 5
+    "dist_km": 3.0,
+    "drainage_km2": 30.7,
+    "lat": 34.0736,
+    "lon": -117.5982,
+    "river_id": 710411208,
+    "strahler": 2
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "Connecticut floods, 18 August 2024": {
-  "basis": "at-location",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 10.0,
-    "drainage_km2": 4443.1,
-    "lat": 41.3613,
-    "lon": -73.1397,
-    "river_id": 750209112,
-    "strahler": 5
+    "dist_km": 4.3,
+    "drainage_km2": 754.7,
+    "lat": 41.4277,
+    "lon": -73.071,
+    "river_id": 750204967,
+    "strahler": 4
    },
    {
-    "dist_km": 8.6,
-    "drainage_km2": 4427.5,
-    "lat": 41.3836,
-    "lon": -73.1599,
-    "river_id": 750208520,
-    "strahler": 5
+    "dist_km": 5.0,
+    "drainage_km2": 740.7,
+    "lat": 41.4367,
+    "lon": -73.0602,
+    "river_id": 750223318,
+    "strahler": 4
    },
    {
-    "dist_km": 8.3,
-    "drainage_km2": 4384.7,
-    "lat": 41.3836,
-    "lon": -73.164,
-    "river_id": 750207928,
-    "strahler": 5
+    "dist_km": 1.3,
+    "drainage_km2": 22.4,
+    "lat": 41.4306,
+    "lon": -73.1101,
+    "river_id": 750139847,
+    "strahler": 2
    }
   ],
   "coord_source": "place",
-  "placed_on": "",
-  "radius_km": 10.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "Cyclone Dana floods": {
   "basis": "at-location",
@@ -6024,36 +6000,36 @@
   "radius_km": 5.0
  },
  "Florida floods, 9 October 2024": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 99.8,
-    "drainage_km2": 8333.2,
-    "lat": 29.1689,
-    "lon": -81.5247,
-    "river_id": 750056113,
-    "strahler": 6
+    "dist_km": 2.9,
+    "drainage_km2": 717.2,
+    "lat": 28.7783,
+    "lon": -80.7583,
+    "river_id": 750046652,
+    "strahler": 3
    },
    {
-    "dist_km": 98.5,
-    "drainage_km2": 8324.4,
-    "lat": 29.157,
-    "lon": -81.5231,
-    "river_id": 750057890,
-    "strahler": 6
+    "dist_km": 3.2,
+    "drainage_km2": 655.1,
+    "lat": 28.7724,
+    "lon": -80.7556,
+    "river_id": 750052573,
+    "strahler": 3
    },
    {
-    "dist_km": 96.0,
-    "drainage_km2": 8310.1,
-    "lat": 29.1363,
-    "lon": -81.5134,
-    "river_id": 750057298,
-    "strahler": 6
+    "dist_km": 3.2,
+    "drainage_km2": 59.3,
+    "lat": 28.7724,
+    "lon": -80.7556,
+    "river_id": 750040733,
+    "strahler": 2
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "Hurricane Fiona": {
   "basis": "channel-point",
@@ -6184,42 +6160,10 @@
   "radius_km": 20.0
  },
  "Illinois floods, 17 August 2025": {
-  "basis": "at-location",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 9.8,
-    "drainage_km2": 1728.8,
-    "lat": 41.7013,
-    "lon": -87.9477,
-    "river_id": 760639658,
-    "strahler": 4
-   },
-   {
-    "dist_km": 8.1,
-    "drainage_km2": 1719.8,
-    "lat": 41.7166,
-    "lon": -87.9205,
-    "river_id": 760637994,
-    "strahler": 4
-   },
-   {
-    "dist_km": 8.2,
-    "drainage_km2": 1669.5,
-    "lat": 41.7167,
-    "lon": -87.9149,
-    "river_id": 760594727,
-    "strahler": 4
-   }
-  ],
-  "coord_source": "place",
-  "placed_on": "",
-  "radius_km": 10.0
- },
- "Illinois floods, 17 September 2023": {
-  "basis": "at-location",
-  "candidates": [
-   {
-    "dist_km": 3.3,
+    "dist_km": 4.4,
     "drainage_km2": 430.0,
     "lat": 41.7124,
     "lon": -87.5426,
@@ -6227,7 +6171,7 @@
     "strahler": 4
    },
    {
-    "dist_km": 3.6,
+    "dist_km": 3.9,
     "drainage_km2": 424.0,
     "lat": 41.7064,
     "lon": -87.5459,
@@ -6235,7 +6179,7 @@
     "strahler": 4
    },
    {
-    "dist_km": 6.8,
+    "dist_km": 2.2,
     "drainage_km2": 394.9,
     "lat": 41.6729,
     "lon": -87.553,
@@ -6244,104 +6188,136 @@
    }
   ],
   "coord_source": "place",
-  "placed_on": "",
-  "radius_km": 10.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
- "Illinois floods, 25 July 2025": {
-  "basis": "largest-in-area",
+ "Illinois floods, 17 September 2023": {
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 97.2,
-    "drainage_km2": 31512.3,
-    "lat": 41.3125,
-    "lon": -89.2836,
-    "river_id": 760633032,
-    "strahler": 6
+    "dist_km": 3.2,
+    "drainage_km2": 394.9,
+    "lat": 41.6729,
+    "lon": -87.553,
+    "river_id": 740100722,
+    "strahler": 4
    },
    {
-    "dist_km": 96.3,
-    "drainage_km2": 31437.8,
-    "lat": 41.3184,
-    "lon": -89.2751,
-    "river_id": 760631368,
-    "strahler": 6
+    "dist_km": 3.7,
+    "drainage_km2": 371.7,
+    "lat": 41.6633,
+    "lon": -87.5677,
+    "river_id": 740115507,
+    "strahler": 4
    },
    {
-    "dist_km": 94.7,
-    "drainage_km2": 31430.1,
-    "lat": 41.3219,
-    "lon": -89.2545,
-    "river_id": 760591433,
-    "strahler": 6
-   }
-  ],
-  "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
- },
- "Indiana floods, 4 March 2026": {
-  "basis": "at-location",
-  "candidates": [
-   {
-    "dist_km": 9.1,
-    "drainage_km2": 110.0,
-    "lat": 38.9765,
-    "lon": -86.2172,
-    "river_id": 760515068,
-    "strahler": 3
-   },
-   {
-    "dist_km": 8.6,
-    "drainage_km2": 100.5,
-    "lat": 38.9694,
-    "lon": -86.2121,
-    "river_id": 760493437,
-    "strahler": 3
-   },
-   {
-    "dist_km": 8.9,
-    "drainage_km2": 81.4,
-    "lat": 38.9582,
-    "lon": -86.1842,
-    "river_id": 760491773,
-    "strahler": 3
+    "dist_km": 3.2,
+    "drainage_km2": 350.4,
+    "lat": 41.6451,
+    "lon": -87.5614,
+    "river_id": 740110131,
+    "strahler": 4
    }
   ],
   "coord_source": "place",
-  "placed_on": "",
-  "radius_km": 10.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
- "Iowa floods, 20 June 2024": {
-  "basis": "largest-in-area",
+ "Illinois floods, 25 July 2025": {
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 96.6,
-    "drainage_km2": 872329.8,
-    "lat": 42.1882,
-    "lon": -96.347,
-    "river_id": 760553092,
-    "strahler": 8
+    "dist_km": 4.3,
+    "drainage_km2": 1728.8,
+    "lat": 41.7013,
+    "lon": -87.9477,
+    "river_id": 760639658,
+    "strahler": 4
    },
    {
-    "dist_km": 94.7,
-    "drainage_km2": 872280.4,
-    "lat": 42.2104,
-    "lon": -96.3595,
-    "river_id": 760646274,
-    "strahler": 8
+    "dist_km": 1.7,
+    "drainage_km2": 1719.8,
+    "lat": 41.7166,
+    "lon": -87.9205,
+    "river_id": 760637994,
+    "strahler": 4
    },
    {
-    "dist_km": 91.1,
-    "drainage_km2": 872242.3,
-    "lat": 42.2374,
-    "lon": -96.3331,
-    "river_id": 760684545,
-    "strahler": 8
+    "dist_km": 1.6,
+    "drainage_km2": 1669.5,
+    "lat": 41.7167,
+    "lon": -87.9149,
+    "river_id": 760594727,
+    "strahler": 4
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
+ },
+ "Indiana floods, 4 March 2026": {
+  "basis": "channel-point",
+  "candidates": [
+   {
+    "dist_km": 3.1,
+    "drainage_km2": 9872.6,
+    "lat": 38.768,
+    "lon": -86.4134,
+    "river_id": 760706445,
+    "strahler": 6
+   },
+   {
+    "dist_km": 0.1,
+    "drainage_km2": 9837.8,
+    "lat": 38.7534,
+    "lon": -86.3841,
+    "river_id": 760731404,
+    "strahler": 6
+   },
+   {
+    "dist_km": 0.9,
+    "drainage_km2": 9793.6,
+    "lat": 38.7614,
+    "lon": -86.3786,
+    "river_id": 760681486,
+    "strahler": 6
+   }
+  ],
+  "coord_source": "place",
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
+ },
+ "Iowa floods, 20 June 2024": {
+  "basis": "channel-point",
+  "candidates": [
+   {
+    "dist_km": 3.4,
+    "drainage_km2": 4901.1,
+    "lat": 42.9044,
+    "lon": -95.4266,
+    "river_id": 760581326,
+    "strahler": 5
+   },
+   {
+    "dist_km": 4.1,
+    "drainage_km2": 4879.0,
+    "lat": 42.9239,
+    "lon": -95.4349,
+    "river_id": 760589645,
+    "strahler": 5
+   },
+   {
+    "dist_km": 3.8,
+    "drainage_km2": 4491.7,
+    "lat": 42.9379,
+    "lon": -95.4179,
+    "river_id": 760587981,
+    "strahler": 5
+   }
+  ],
+  "coord_source": "area",
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "Jalisco flood (Autlan)": {
   "basis": "at-location",
@@ -6824,68 +6800,60 @@
   "radius_km": 20.0
  },
  "Kentucky floods, 27 June 2026": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 98.7,
-    "drainage_km2": 244997.3,
-    "lat": 38.1337,
-    "lon": -86.3253,
-    "river_id": 760749752,
-    "strahler": 7
+    "dist_km": 4.2,
+    "drainage_km2": 18.3,
+    "lat": 37.7507,
+    "lon": -84.2499,
+    "river_id": 760411994,
+    "strahler": 2
    },
    {
-    "dist_km": 97.5,
-    "drainage_km2": 243606.7,
-    "lat": 38.154,
-    "lon": -86.2873,
-    "river_id": 760731453,
-    "strahler": 7
-   },
-   {
-    "dist_km": 94.3,
-    "drainage_km2": 242928.0,
-    "lat": 38.1197,
-    "lon": -86.2758,
-    "river_id": 760678206,
-    "strahler": 7
+    "dist_km": 4.0,
+    "drainage_km2": 13.0,
+    "lat": 37.7428,
+    "lon": -84.2514,
+    "river_id": 760410330,
+    "strahler": 2
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "Kentucky floods, 3 April 2025": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 99.6,
-    "drainage_km2": 247141.6,
-    "lat": 37.891,
-    "lon": -86.7188,
-    "river_id": 760663246,
-    "strahler": 7
+    "dist_km": 2.6,
+    "drainage_km2": 3347.5,
+    "lat": 37.8113,
+    "lon": -85.7377,
+    "river_id": 760638294,
+    "strahler": 5
    },
    {
-    "dist_km": 98.6,
-    "drainage_km2": 247133.8,
-    "lat": 37.8954,
-    "lon": -86.7045,
-    "river_id": 760723149,
-    "strahler": 7
+    "dist_km": 4.5,
+    "drainage_km2": 3291.3,
+    "lat": 37.791,
+    "lon": -85.7422,
+    "river_id": 760688215,
+    "strahler": 5
    },
    {
-    "dist_km": 96.9,
-    "drainage_km2": 246999.8,
-    "lat": 37.9129,
-    "lon": -86.6746,
-    "river_id": 760721485,
-    "strahler": 7
+    "dist_km": 2.6,
+    "drainage_km2": 102.0,
+    "lat": 37.8113,
+    "lon": -85.7377,
+    "river_id": 760491860,
+    "strahler": 2
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "Late December 2021 Bahia floods": {
   "basis": "channel-point",
@@ -6920,36 +6888,36 @@
   "radius_km": 5.0
  },
  "Louisiana floods, 11 September 2024": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 94.7,
-    "drainage_km2": 3004309.2,
-    "lat": 29.5548,
-    "lon": -89.7693,
-    "river_id": 760113071,
-    "strahler": 9
+    "dist_km": 11.6,
+    "drainage_km2": 106.2,
+    "lat": 29.97,
+    "lon": -90.5674,
+    "river_id": 760058154,
+    "strahler": 2
    },
    {
-    "dist_km": 60.1,
-    "drainage_km2": 3004253.1,
-    "lat": 29.9238,
-    "lon": -89.961,
-    "river_id": 760129681,
-    "strahler": 9
+    "dist_km": 6.9,
+    "drainage_km2": 87.8,
+    "lat": 29.9915,
+    "lon": -90.5248,
+    "river_id": 760056490,
+    "strahler": 2
    },
    {
-    "dist_km": 67.8,
-    "drainage_km2": 3004179.4,
-    "lat": 30.3179,
-    "lon": -91.2017,
-    "river_id": 760126339,
-    "strahler": 9
+    "dist_km": 10.1,
+    "drainage_km2": 79.2,
+    "lat": 30.1154,
+    "lon": -90.4766,
+    "river_id": 760068129,
+    "strahler": 3
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 12.0
  },
  "March 2026 Ethiopia floods": {
   "basis": "at-location",
@@ -7048,324 +7016,308 @@
   "radius_km": 5.0
  },
  "Michigan floods, 12 April 2023": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 98.9,
-    "drainage_km2": 7393.3,
-    "lat": 45.5263,
-    "lon": -87.8043,
-    "river_id": 740397514,
-    "strahler": 5
+    "dist_km": 2.4,
+    "drainage_km2": 438.3,
+    "lat": 46.5191,
+    "lon": -90.2718,
+    "river_id": 740582928,
+    "strahler": 4
    },
    {
-    "dist_km": 97.5,
-    "drainage_km2": 7382.5,
-    "lat": 45.5388,
-    "lon": -87.8036,
-    "river_id": 740417672,
-    "strahler": 5
+    "dist_km": 2.6,
+    "drainage_km2": 228.6,
+    "lat": 46.5051,
+    "lon": -90.273,
+    "river_id": 740572176,
+    "strahler": 3
    },
    {
-    "dist_km": 93.7,
-    "drainage_km2": 7322.1,
-    "lat": 45.5683,
-    "lon": -87.8401,
-    "river_id": 740416328,
-    "strahler": 5
+    "dist_km": 2.6,
+    "drainage_km2": 208.6,
+    "lat": 46.5051,
+    "lon": -90.273,
+    "river_id": 740581584,
+    "strahler": 3
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "Michigan floods, 3 April 2026": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 98.3,
-    "drainage_km2": 155490.1,
-    "lat": 45.6947,
-    "lon": -84.3868,
-    "river_id": 740509057,
+    "dist_km": 2.1,
+    "drainage_km2": 151469.2,
+    "lat": 45.8008,
+    "lon": -84.7121,
+    "river_id": 740449915,
     "strahler": 8
    },
    {
-    "dist_km": 97.9,
-    "drainage_km2": 155465.9,
-    "lat": 45.6943,
-    "lon": -84.398,
-    "river_id": 740507713,
+    "dist_km": 0.2,
+    "drainage_km2": 151461.1,
+    "lat": 45.7898,
+    "lon": -84.7325,
+    "river_id": 740444538,
     "strahler": 8
    },
    {
-    "dist_km": 97.8,
-    "drainage_km2": 155449.5,
-    "lat": 45.6943,
-    "lon": -84.4017,
-    "river_id": 740506369,
+    "dist_km": 2.8,
+    "drainage_km2": 151281.1,
+    "lat": 45.8074,
+    "lon": -84.7548,
+    "river_id": 740443194,
     "strahler": 8
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "Missouri floods, 13 June 2026": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 99.8,
-    "drainage_km2": 33502.3,
-    "lat": 38.1019,
-    "lon": -92.7144,
-    "river_id": 760751423,
-    "strahler": 6
+    "dist_km": 3.1,
+    "drainage_km2": 721.9,
+    "lat": 37.0891,
+    "lon": -93.282,
+    "river_id": 760616715,
+    "strahler": 4
    },
    {
-    "dist_km": 97.0,
-    "drainage_km2": 30823.5,
-    "lat": 38.0911,
-    "lon": -92.7512,
-    "river_id": 760674878,
-    "strahler": 6
+    "dist_km": 1.7,
+    "drainage_km2": 686.6,
+    "lat": 37.0984,
+    "lon": -93.2689,
+    "river_id": 760550153,
+    "strahler": 4
    },
    {
-    "dist_km": 97.0,
-    "drainage_km2": 30814.2,
-    "lat": 38.1038,
-    "lon": -92.7784,
-    "river_id": 760673214,
-    "strahler": 6
+    "dist_km": 2.2,
+    "drainage_km2": 655.8,
+    "lat": 37.1224,
+    "lon": -93.2429,
+    "river_id": 760626696,
+    "strahler": 4
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "Missouri floods, 23 March 2023": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 99.2,
-    "drainage_km2": 16365.3,
-    "lat": 36.2087,
-    "lon": -92.4721,
-    "river_id": 760593486,
-    "strahler": 6
+    "dist_km": 4.3,
+    "drainage_km2": 48.6,
+    "lat": 37.4288,
+    "lon": -92.62,
+    "river_id": 760513523,
+    "strahler": 2
    },
    {
-    "dist_km": 98.1,
-    "drainage_km2": 16340.4,
-    "lat": 36.2218,
-    "lon": -92.4634,
-    "river_id": 760591822,
-    "strahler": 6
+    "dist_km": 2.3,
+    "drainage_km2": 28.7,
+    "lat": 37.4105,
+    "lon": -92.6216,
+    "river_id": 760390390,
+    "strahler": 2
    },
    {
-    "dist_km": 97.3,
-    "drainage_km2": 15198.2,
-    "lat": 36.2263,
-    "lon": -92.4736,
-    "river_id": 760641739,
-    "strahler": 6
+    "dist_km": 4.1,
+    "drainage_km2": 17.9,
+    "lat": 37.3897,
+    "lon": -92.5736,
+    "river_id": 760373751,
+    "strahler": 2
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "Missouri floods, 4 November 2024": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 91.9,
-    "drainage_km2": 1912783.4,
-    "lat": 37.8404,
-    "lon": -89.7343,
-    "river_id": 760728144,
-    "strahler": 9
+    "dist_km": 3.5,
+    "drainage_km2": 974.4,
+    "lat": 37.3765,
+    "lon": -92.3902,
+    "river_id": 760585079,
+    "strahler": 4
    },
    {
-    "dist_km": 87.0,
-    "drainage_km2": 1912159.5,
-    "lat": 37.8734,
-    "lon": -89.7755,
-    "river_id": 760738125,
-    "strahler": 9
+    "dist_km": 4.4,
+    "drainage_km2": 939.0,
+    "lat": 37.3654,
+    "lon": -92.3938,
+    "river_id": 760641656,
+    "strahler": 4
    },
    {
-    "dist_km": 80.1,
-    "drainage_km2": 1911211.4,
-    "lat": 37.9061,
-    "lon": -89.8432,
-    "river_id": 760736461,
-    "strahler": 9
+    "dist_km": 4.2,
+    "drainage_km2": 266.8,
+    "lat": 37.4279,
+    "lon": -92.346,
+    "river_id": 760595061,
+    "strahler": 3
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "New Mexico floods, 19 October 2024": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 97.1,
-    "drainage_km2": 44762.2,
-    "lat": 32.852,
-    "lon": -104.3204,
-    "river_id": 770482754,
-    "strahler": 6
+    "dist_km": 4.3,
+    "drainage_km2": 1249.1,
+    "lat": 33.4464,
+    "lon": -104.5781,
+    "river_id": 770395374,
+    "strahler": 4
    },
    {
-    "dist_km": 96.6,
-    "drainage_km2": 44672.8,
-    "lat": 32.8574,
-    "lon": -104.32,
-    "river_id": 770481714,
-    "strahler": 6
+    "dist_km": 4.9,
+    "drainage_km2": 1215.0,
+    "lat": 33.4409,
+    "lon": -104.606,
+    "river_id": 770394334,
+    "strahler": 4
    },
    {
-    "dist_km": 95.8,
-    "drainage_km2": 44639.7,
-    "lat": 32.8639,
-    "lon": -104.3226,
-    "river_id": 770480674,
-    "strahler": 6
+    "dist_km": 3.8,
+    "drainage_km2": 119.4,
+    "lat": 33.4026,
+    "lon": -104.5306,
+    "river_id": 770312175,
+    "strahler": 3
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "New Mexico floods, 21 July 2022": {
-  "basis": "at-location",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 6.3,
-    "drainage_km2": 298.3,
-    "lat": 35.9809,
-    "lon": -105.3574,
-    "river_id": 760543584,
-    "strahler": 3
+    "dist_km": 2.5,
+    "drainage_km2": 79.2,
+    "lat": 35.8282,
+    "lon": -105.3987,
+    "river_id": 760487020,
+    "strahler": 2
    },
    {
-    "dist_km": 6.3,
-    "drainage_km2": 285.4,
-    "lat": 35.9929,
-    "lon": -105.3674,
-    "river_id": 760533599,
-    "strahler": 3
+    "dist_km": 2.3,
+    "drainage_km2": 67.0,
+    "lat": 35.8318,
+    "lon": -105.3995,
+    "river_id": 760518634,
+    "strahler": 2
    },
    {
-    "dist_km": 6.4,
-    "drainage_km2": 270.4,
-    "lat": 35.9955,
-    "lon": -105.3695,
-    "river_id": 760558558,
-    "strahler": 3
+    "dist_km": 2.5,
+    "drainage_km2": 53.1,
+    "lat": 35.8282,
+    "lon": -105.3987,
+    "river_id": 760375531,
+    "strahler": 2
    }
   ],
   "coord_source": "place",
-  "placed_on": "",
-  "radius_km": 10.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "New Mexico floods, 8 July 2025": {
-  "basis": "at-location",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 9.1,
-    "drainage_km2": 146.4,
-    "lat": 33.325,
-    "lon": -105.6511,
-    "river_id": 770311138,
-    "strahler": 3
-   },
-   {
-    "dist_km": 8.8,
-    "drainage_km2": 117.1,
-    "lat": 33.4489,
-    "lon": -105.6861,
-    "river_id": 770291373,
-    "strahler": 2
-   },
-   {
-    "dist_km": 8.8,
-    "drainage_km2": 106.1,
-    "lat": 33.4512,
-    "lon": -105.6941,
-    "river_id": 770290333,
+    "dist_km": 4.6,
+    "drainage_km2": 22.5,
+    "lat": 33.3372,
+    "lon": -105.7431,
+    "river_id": 770052177,
     "strahler": 2
    }
   ],
   "coord_source": "place",
-  "placed_on": "",
-  "radius_km": 10.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "New York floods, 9 August 2024": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 98.8,
-    "drainage_km2": 25039.2,
-    "lat": 41.5668,
-    "lon": -76.0338,
-    "river_id": 750209699,
-    "strahler": 6
+    "dist_km": 2.8,
+    "drainage_km2": 145.4,
+    "lat": 42.1904,
+    "lon": -77.6234,
+    "river_id": 750161139,
+    "strahler": 3
    },
    {
-    "dist_km": 96.9,
-    "drainage_km2": 24691.4,
-    "lat": 41.5743,
-    "lon": -76.057,
-    "river_id": 750209107,
-    "strahler": 6
+    "dist_km": 2.4,
+    "drainage_km2": 139.2,
+    "lat": 42.1874,
+    "lon": -77.6262,
+    "river_id": 750160547,
+    "strahler": 3
    },
    {
-    "dist_km": 96.5,
-    "drainage_km2": 24657.8,
-    "lat": 41.5779,
-    "lon": -76.0591,
-    "river_id": 750212658,
-    "strahler": 6
+    "dist_km": 1.3,
+    "drainage_km2": 132.6,
+    "lat": 42.1768,
+    "lon": -77.627,
+    "river_id": 750159955,
+    "strahler": 3
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "North Carolina floods, 6 July 2025": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 99.8,
-    "drainage_km2": 16529.4,
-    "lat": 35.1051,
-    "lon": -79.9207,
-    "river_id": 750175537,
-    "strahler": 6
+    "dist_km": 2.9,
+    "drainage_km2": 615.1,
+    "lat": 35.7862,
+    "lon": -79.0217,
+    "river_id": 750147695,
+    "strahler": 4
    },
    {
-    "dist_km": 98.2,
-    "drainage_km2": 12405.0,
-    "lat": 34.9768,
-    "lon": -78.7941,
-    "river_id": 750209285,
-    "strahler": 6
+    "dist_km": 2.2,
+    "drainage_km2": 607.5,
+    "lat": 35.7904,
+    "lon": -79.015,
+    "river_id": 750142958,
+    "strahler": 4
    },
    {
-    "dist_km": 97.7,
-    "drainage_km2": 12016.8,
-    "lat": 35.2859,
-    "lon": -80.0951,
-    "river_id": 750166652,
-    "strahler": 6
+    "dist_km": 1.3,
+    "drainage_km2": 442.1,
+    "lat": 35.8072,
+    "lon": -78.9972,
+    "river_id": 750142366,
+    "strahler": 4
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "November 2023 Central Florida floods": {
   "basis": "at-location",
@@ -7496,36 +7448,36 @@
   "radius_km": 10.0
  },
  "Pennsylvania floods, 15 July 2023": {
-  "basis": "at-location",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 9.1,
-    "drainage_km2": 19005.5,
-    "lat": 40.2399,
-    "lon": -74.8177,
-    "river_id": 750113831,
+    "dist_km": 4.6,
+    "drainage_km2": 18881.5,
+    "lat": 40.3077,
+    "lon": -74.8838,
+    "river_id": 750115605,
     "strahler": 6
    },
    {
-    "dist_km": 7.5,
-    "drainage_km2": 18974.5,
-    "lat": 40.2461,
-    "lon": -74.8361,
-    "river_id": 750140470,
+    "dist_km": 2.7,
+    "drainage_km2": 18854.4,
+    "lat": 40.3154,
+    "lon": -74.9036,
+    "river_id": 750115013,
     "strahler": 6
    },
    {
-    "dist_km": 3.7,
-    "drainage_km2": 18955.7,
-    "lat": 40.2789,
-    "lon": -74.8573,
-    "river_id": 750139878,
+    "dist_km": 1.3,
+    "drainage_km2": 18824.6,
+    "lat": 40.3221,
+    "lon": -74.9173,
+    "river_id": 750114421,
     "strahler": 6
    }
   ],
   "coord_source": "place",
-  "placed_on": "",
-  "radius_km": 10.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "Ragasa barrier-lake outburst, Hualien": {
   "basis": "at-location",
@@ -7624,36 +7576,36 @@
   "radius_km": 10.0
  },
  "South Dakota floods, 20 June 2024": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 97.7,
-    "drainage_km2": 844732.6,
-    "lat": 42.6631,
-    "lon": -96.725,
-    "river_id": 760566369,
-    "strahler": 8
+    "dist_km": 4.5,
+    "drainage_km2": 5432.5,
+    "lat": 43.056,
+    "lon": -96.9529,
+    "river_id": 760559683,
+    "strahler": 5
    },
    {
-    "dist_km": 94.4,
-    "drainage_km2": 844717.8,
-    "lat": 42.67,
-    "lon": -96.7991,
-    "river_id": 760564705,
-    "strahler": 8
+    "dist_km": 3.5,
+    "drainage_km2": 5398.3,
+    "lat": 43.0904,
+    "lon": -96.9631,
+    "river_id": 760572992,
+    "strahler": 5
    },
    {
-    "dist_km": 93.5,
-    "drainage_km2": 844711.1,
-    "lat": 42.6776,
-    "lon": -96.8035,
-    "river_id": 760619615,
-    "strahler": 8
+    "dist_km": 4.5,
+    "drainage_km2": 120.4,
+    "lat": 43.056,
+    "lon": -96.9529,
+    "river_id": 760443199,
+    "strahler": 3
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "Storm Babet": {
   "basis": "channel-point",
@@ -7816,132 +7768,116 @@
   "radius_km": 20.0
  },
  "Texas floods, 11 June 2025": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 99.2,
-    "drainage_km2": 104799.2,
-    "lat": 30.2273,
-    "lon": -97.6584,
-    "river_id": 770584764,
-    "strahler": 7
+    "dist_km": 2.7,
+    "drainage_km2": 427.2,
+    "lat": 29.4862,
+    "lon": -98.4176,
+    "river_id": 770415270,
+    "strahler": 4
    },
    {
-    "dist_km": 97.2,
-    "drainage_km2": 104571.1,
-    "lat": 30.2507,
-    "lon": -97.7082,
-    "river_id": 770582684,
-    "strahler": 7
+    "dist_km": 0.6,
+    "drainage_km2": 381.5,
+    "lat": 29.5076,
+    "lon": -98.4158,
+    "river_id": 770414230,
+    "strahler": 4
    },
    {
-    "dist_km": 95.2,
-    "drainage_km2": 104552.4,
-    "lat": 30.2551,
-    "lon": -97.7409,
-    "river_id": 770581644,
-    "strahler": 7
+    "dist_km": 1.9,
+    "drainage_km2": 369.9,
+    "lat": 29.5142,
+    "lon": -98.4293,
+    "river_id": 770404869,
+    "strahler": 4
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "Texas floods, 13 July 2026": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 99.5,
-    "drainage_km2": 8936.0,
-    "lat": 30.662,
-    "lon": -99.0918,
-    "river_id": 770540030,
-    "strahler": 6
+    "dist_km": 4.8,
+    "drainage_km2": 105843.2,
+    "lat": 30.2781,
+    "lon": -101.7338,
+    "river_id": 770628443,
+    "strahler": 7
    },
    {
-    "dist_km": 99.2,
-    "drainage_km2": 8925.5,
-    "lat": 30.661,
-    "lon": -99.1127,
-    "river_id": 770538990,
-    "strahler": 6
+    "dist_km": 2.4,
+    "drainage_km2": 105831.1,
+    "lat": 30.285,
+    "lon": -101.7574,
+    "river_id": 770627403,
+    "strahler": 7
    },
    {
-    "dist_km": 98.3,
-    "drainage_km2": 8725.1,
-    "lat": 30.6542,
-    "lon": -99.1409,
-    "river_id": 770581631,
-    "strahler": 6
+    "dist_km": 3.4,
+    "drainage_km2": 105625.5,
+    "lat": 30.3022,
+    "lon": -101.7447,
+    "river_id": 770583722,
+    "strahler": 7
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "Texas floods, 21 August 2022": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 98.8,
-    "drainage_km2": 66783.3,
-    "lat": 31.9019,
-    "lon": -97.3694,
-    "river_id": 770606547,
-    "strahler": 7
-   },
-   {
-    "dist_km": 99.3,
-    "drainage_km2": 66746.8,
-    "lat": 31.9143,
-    "lon": -97.4039,
-    "river_id": 770610706,
-    "strahler": 7
-   },
-   {
-    "dist_km": 96.7,
-    "drainage_km2": 66584.7,
-    "lat": 31.9478,
-    "lon": -97.4138,
-    "river_id": 770621105,
-    "strahler": 7
+    "dist_km": 1.3,
+    "drainage_km2": 33.6,
+    "lat": 32.7679,
+    "lon": -96.6202,
+    "river_id": 770337157,
+    "strahler": 2
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "Texas floods, 27 March 2025": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 89.1,
-    "drainage_km2": 504243.6,
-    "lat": 25.9589,
-    "lon": -97.1422,
-    "river_id": 770390434,
-    "strahler": 8
+    "dist_km": 0.4,
+    "drainage_km2": 195.1,
+    "lat": 26.1391,
+    "lon": -98.128,
+    "river_id": 770307227,
+    "strahler": 3
    },
    {
-    "dist_km": 88.1,
-    "drainage_km2": 503999.3,
-    "lat": 25.9486,
-    "lon": -97.1579,
-    "river_id": 770358193,
-    "strahler": 8
+    "dist_km": 3.8,
+    "drainage_km2": 169.6,
+    "lat": 26.1583,
+    "lon": -98.1631,
+    "river_id": 770306187,
+    "strahler": 3
    },
    {
-    "dist_km": 87.6,
-    "drainage_km2": 503985.7,
-    "lat": 25.9612,
-    "lon": -97.1581,
-    "river_id": 770389394,
-    "strahler": 8
+    "dist_km": 3.9,
+    "drainage_km2": 77.6,
+    "lat": 26.1142,
+    "lon": -98.1062,
+    "river_id": 770303068,
+    "strahler": 2
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "Tropical Storm Ma-on (Florita)": {
   "basis": "channel-point",
@@ -8040,100 +7976,92 @@
   "radius_km": 20.0
  },
  "Utah floods, 17 July 2026": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 99.3,
-    "drainage_km2": 9994.4,
-    "lat": 38.8808,
-    "lon": -111.9447,
-    "river_id": 710966486,
+    "dist_km": 4.0,
+    "drainage_km2": 2242.5,
+    "lat": 38.3064,
+    "lon": -111.5223,
+    "river_id": 710770098,
     "strahler": 5
    },
    {
-    "dist_km": 95.9,
-    "drainage_km2": 9867.4,
-    "lat": 38.8537,
-    "lon": -111.962,
-    "river_id": 710964502,
+    "dist_km": 3.9,
+    "drainage_km2": 2221.1,
+    "lat": 38.3068,
+    "lon": -111.5256,
+    "river_id": 710768114,
     "strahler": 5
    },
    {
-    "dist_km": 93.0,
-    "drainage_km2": 9701.9,
-    "lat": 38.8289,
-    "lon": -111.9726,
-    "river_id": 710847448,
+    "dist_km": 3.8,
+    "drainage_km2": 1813.9,
+    "lat": 38.3069,
+    "lon": -111.5303,
+    "river_id": 710801841,
     "strahler": 5
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "Vermont floods, 10 July 2024": {
-  "basis": "largest-in-area",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 98.6,
-    "drainage_km2": 18482.8,
-    "lat": 45.1417,
-    "lon": -73.2569,
-    "river_id": 740380066,
-    "strahler": 6
+    "dist_km": 4.0,
+    "drainage_km2": 29.6,
+    "lat": 44.3096,
+    "lon": -72.1527,
+    "river_id": 750077017,
+    "strahler": 2
    },
    {
-    "dist_km": 97.8,
-    "drainage_km2": 18343.1,
-    "lat": 45.1347,
-    "lon": -73.2532,
-    "river_id": 740429795,
-    "strahler": 6
+    "dist_km": 3.1,
+    "drainage_km2": 21.3,
+    "lat": 44.314,
+    "lon": -72.1637,
+    "river_id": 750076425,
+    "strahler": 2
    },
    {
-    "dist_km": 97.1,
-    "drainage_km2": 18323.4,
-    "lat": 45.1206,
-    "lon": -73.2628,
-    "river_id": 740428451,
-    "strahler": 6
+    "dist_km": 4.6,
+    "drainage_km2": 20.3,
+    "lat": 44.3364,
+    "lon": -72.1557,
+    "river_id": 750001832,
+    "strahler": 2
    }
   ],
   "coord_source": "area",
-  "placed_on": "",
-  "radius_km": 100.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "West Virginia floods, 14 June 2025": {
-  "basis": "at-location",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 10.0,
-    "drainage_km2": 65521.0,
-    "lat": 40.033,
-    "lon": -80.7308,
-    "river_id": 760821162,
-    "strahler": 7
+    "dist_km": 2.3,
+    "drainage_km2": 31.9,
+    "lat": 40.0797,
+    "lon": -80.5898,
+    "river_id": 760501671,
+    "strahler": 2
    },
    {
-    "dist_km": 8.9,
-    "drainage_km2": 65512.8,
-    "lat": 40.0488,
-    "lon": -80.7299,
-    "river_id": 760744617,
-    "strahler": 7
-   },
-   {
-    "dist_km": 8.6,
-    "drainage_km2": 65213.0,
-    "lat": 40.0555,
-    "lon": -80.7311,
-    "river_id": 760849448,
-    "strahler": 7
+    "dist_km": 2.2,
+    "drainage_km2": 26.3,
+    "lat": 40.0825,
+    "lon": -80.5813,
+    "river_id": 760500007,
+    "strahler": 2
    }
   ],
   "coord_source": "place",
-  "placed_on": "",
-  "radius_km": 10.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  },
  "Winter 2025 New Zealand floods": {
   "basis": "channel-point",
@@ -8168,35 +8096,27 @@
   "radius_km": 5.0
  },
  "Wisconsin floods, 13 June 2022": {
-  "basis": "at-location",
+  "basis": "channel-point",
   "candidates": [
    {
-    "dist_km": 6.5,
-    "drainage_km2": 1820.0,
-    "lat": 43.025,
-    "lon": -87.9003,
-    "river_id": 740237728,
-    "strahler": 4
+    "dist_km": 4.0,
+    "drainage_km2": 52.5,
+    "lat": 43.0013,
+    "lon": -87.9108,
+    "river_id": 740186659,
+    "strahler": 2
    },
    {
-    "dist_km": 6.7,
-    "drainage_km2": 1509.8,
-    "lat": 43.0317,
-    "lon": -87.9099,
-    "river_id": 740231003,
-    "strahler": 4
-   },
-   {
-    "dist_km": 6.7,
-    "drainage_km2": 308.7,
-    "lat": 43.0317,
-    "lon": -87.9099,
-    "river_id": 740198752,
-    "strahler": 3
+    "dist_km": 1.4,
+    "drainage_km2": 14.0,
+    "lat": 42.99,
+    "lon": -87.9529,
+    "river_id": 740003874,
+    "strahler": 2
    }
   ],
   "coord_source": "place",
-  "placed_on": "",
-  "radius_km": 10.0
+  "placed_on": "NOAA worst-event location",
+  "radius_km": 5.0
  }
 }
