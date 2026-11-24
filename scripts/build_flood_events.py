@@ -33,8 +33,20 @@ COLUMNS = [
     "start", "end", "event", "countries", "iso3", "region_or_basin",
     "flood_type", "flood_type_inferred", "cause", "deaths",
     "displaced_or_affected", "gdacs_alert", "lat", "lon", "coord_source",
-    "source",
+    "source", "rfs_largest_ids", "rfs_nearest_id", "rfs_nearest_km",
 ]
+
+# RFS reach candidates, from scripts/match_river_reaches.py. Two columns
+# because they answer different questions and either can be the wrong one:
+#   rfs_largest_ids  the biggest reaches by drainage area near the event. Right
+#                    for a large-basin riverine flood; for a flash or pluvial
+#                    flood it finds the regional trunk river, which may have
+#                    nothing to do with what flooded.
+#   rfs_nearest_id   the closest Strahler 4+ reach. Right for small-catchment
+#                    events, and the one to prefer when rfs_nearest_km is small.
+# rfs_nearest_km is the trust signal: under ~25 km the reach is at the flood,
+# beyond that it is merely in the region. Full detail, including drainage area
+# and Strahler order per candidate, is in scripts/event_river_reaches.json.
 
 # flood_type is evidence: a curated reading of the event, or NOAA's own
 # EVENT_TYPE/FLOOD_CAUSE fields. flood_type_inferred is a GUESS, keyword-matched
@@ -610,6 +622,20 @@ def main() -> int:
         (out_dir / "scripts" / "noaa_merge_audit.json").write_text(
             json.dumps(noaa_audit, indent=1) + "\n")
 
+    # Attach RFS reach candidates where the event is located well enough.
+    reach_path = out_dir / "scripts" / "event_river_reaches.json"
+    reaches = json.loads(reach_path.read_text()) if reach_path.exists() else {}
+    for r in rows:
+        hit = reaches.get(r[2])
+        if not hit:
+            r.extend(["", "", ""])
+            continue
+        largest = [c for c in hit["reaches"] if c["role"] == "largest"]
+        nearest = next((c for c in hit["reaches"] if c["role"] == "nearest"), None)
+        r.append(";".join(str(c["river_id"]) for c in largest))
+        r.append(str(nearest["river_id"]) if nearest else "")
+        r.append(f"{nearest['dist_km']:.1f}" if nearest else "")
+
     rows.sort(key=lambda r: (r[START], r[2]))
 
     problems = [r for r in rows if r[LAT] is not None and not in_country(r[LAT], r[LON], r[ISOS])]
@@ -659,9 +685,14 @@ def main() -> int:
             "GO prose for the rows that have no evidence, and it agreed with "
             "the curated reading only about half the time on a sample of 25. "
             "It is a lead to check, not a classification. Keep it out of any "
-            "analysis.\n\n")
-        fh.write("| Start | End | Event | Countries | ISO3 | Region / basin | Type | Type (inferred) | Cause | Deaths | Displaced / affected | GDACS | Lat | Lon | Coord | Source |\n")
-        fh.write("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n")
+            "analysis.\n\n"
+            "`rfs_largest_ids` and `rfs_nearest_id` are RFS reach candidates for "
+            "verification, not the reach that flooded. Largest-in-radius finds "
+            "the regional trunk river, which is right for a big-basin flood and "
+            "wrong for a headwater one; prefer `rfs_nearest_id` when "
+            "`rfs_nearest_km` is small. Check one before trusting it.\n\n")
+        fh.write("| Start | End | Event | Countries | ISO3 | Region / basin | Type | Type (inferred) | Cause | Deaths | Displaced / affected | GDACS | Lat | Lon | Coord | Source | RFS largest | RFS nearest | Nearest km |\n")
+        fh.write("|" + "---|" * len(COLUMNS) + "\n")
         for r in rows:
             fh.write("| " + " | ".join(str(v) if v not in (None, "") else "-"
                                        for v in r) + " |\n")
@@ -693,7 +724,7 @@ def main() -> int:
     tally("by flood_type (classified rows: curated + noaa)", lambda r: r[6], classified)
     tally("by source", lambda r: r[SRC], rows)
     tally("by coord_source", lambda r: r[CSRC], rows)
-    gd = sum(1 for r in cur if r[10])
+    gd = sum(1 for r in cur if r[COLUMNS.index("gdacs_alert")])
     print(f"detected by GDACS/GloFAS: {gd}/{len(cur)} curated "
           f"({100 * gd // len(cur)}%)")
     print(f"bounds check: {len(rows) - len(problems) - len(missing)} passed, "
