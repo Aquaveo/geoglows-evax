@@ -1,0 +1,732 @@
+{
+ "5708": {
+  "evidence": [
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "Malawi Tropical Storm Ana , Strong winds and stormy rains"
+ },
+ "5758": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Iran,flash flood 01/01/2022"
+ },
+ "5784": {
+  "evidence": [
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "Fiji - Tropical Cyclone Cody"
+ },
+ "6026": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Floods/Flash FLoods"
+ },
+ "6119": {
+  "evidence": [
+   "riverine:riverine"
+  ],
+  "inferred": "riverine",
+  "name": "Potential Riverine Floods in Trinidad"
+ },
+ "6130": {
+  "evidence": [
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "Floods (August 2022)"
+ },
+ "6185": {
+  "evidence": [
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "Tropical Storm Ian"
+ },
+ "6189": {
+  "evidence": [
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "EL SALVADOR STRATIFIED ALERT FOR RAINS"
+ },
+ "6218": {
+  "evidence": [
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "Monsoon Floods 2022"
+ },
+ "6222": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Flash Floods"
+ },
+ "6257": {
+  "evidence": [
+   "riverine:overflow its banks",
+   "riverine:level of the oubangui river"
+  ],
+  "inferred": "riverine",
+  "name": "Floods 2022"
+ },
+ "6259": {
+  "evidence": [
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "Tropical Depression"
+ },
+ "6291": {
+  "evidence": [
+   "riverine:rivers overflow"
+  ],
+  "inferred": "riverine",
+  "name": "Bosnia and Herzegovina flood, December 2022"
+ },
+ "6295": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Flash Floods in Gauteng and North West Province"
+ },
+ "6334": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Serbia January Floods 2023"
+ },
+ "6357": {
+  "evidence": [
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "Tropical Cyclone Freddy Response"
+ },
+ "6362": {
+  "evidence": [
+   "riverine:riverine"
+  ],
+  "inferred": "riverine",
+  "name": "Zambia flood, January 2023"
+ },
+ "6385": {
+  "evidence": [
+   "pluvial-urban:runoff"
+  ],
+  "inferred": "pluvial-urban",
+  "name": "FAKO floods"
+ },
+ "6410": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Farvardin Flash flood"
+ },
+ "6419": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Kenya flood, March 2023"
+ },
+ "6423": {
+  "evidence": [
+   "riverine:river overflow"
+  ],
+  "inferred": "riverine",
+  "name": "Burundi: Flood Gatumba 2023"
+ },
+ "6477": {
+  "evidence": [
+   "pluvial-urban:flooded streets"
+  ],
+  "inferred": "pluvial-urban",
+  "name": "Floods Quilmes 2023"
+ },
+ "6506": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "June floods"
+ },
+ "6523": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Flash flooding due to adverse weather condition"
+ },
+ "6576": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Slovenia: Floods"
+ },
+ "6581": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Mongolia floods"
+ },
+ "6592": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "VNM: Flood - 2023-08 - flash flood and landslide"
+ },
+ "6594": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Flash Flood and Landslide' in Chattogram Region"
+ },
+ "6597": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Sudan Flash Floods"
+ },
+ "6612": {
+  "evidence": [
+   "pluvial-urban:runoff"
+  ],
+  "inferred": "pluvial-urban",
+  "name": "Zhetisu Region"
+ },
+ "6614": {
+  "evidence": [
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "Panama Floods"
+ },
+ "6625": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "2023 Imminent floods"
+ },
+ "6636": {
+  "evidence": [
+   "coastal:coastal flood"
+  ],
+  "inferred": "coastal",
+  "name": "Liberia: Robertsport Floods"
+ },
+ "6653": {
+  "evidence": [
+   "coastal:coastal flood"
+  ],
+  "inferred": "coastal",
+  "name": "September 2023 Floods"
+ },
+ "6738": {
+  "evidence": [
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "extensive heavy rains"
+ },
+ "6772": {
+  "evidence": [
+   "pluvial-urban:urban flood"
+  ],
+  "inferred": "pluvial-urban",
+  "name": "Dominican Republic: Floods 2023"
+ },
+ "6800": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Localized flooding and landslide"
+ },
+ "6811": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "South East Queensland"
+ },
+ "6842": {
+  "evidence": [
+   "riverine:level of the congo river"
+  ],
+  "inferred": "riverine",
+  "name": "01-2024 Floods"
+ },
+ "6846": {
+  "evidence": [
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "QLD Severe Weather Jan-Feb 2024"
+ },
+ "6891": {
+  "evidence": [
+   "riverine:river overflow"
+  ],
+  "inferred": "riverine",
+  "name": "Flood emergency - Bolivia 2024"
+ },
+ "6896": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Flash Floods - Currents"
+ },
+ "6906": {
+  "evidence": [
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "TS Filipo Flooding"
+ },
+ "6922": {
+  "evidence": [
+   "pluvial-urban:drainage system",
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "Maputo Floods"
+ },
+ "6983": {
+  "evidence": [
+   "riverine:mont\u00e9e des eaux"
+  ],
+  "inferred": "riverine",
+  "name": "Floods in South Kivu and Tanganyika provinces"
+ },
+ "7032": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Zavkhan province flood"
+ },
+ "7033": {
+  "evidence": [
+   "flash:debris flow"
+  ],
+  "inferred": "flash",
+  "name": "Floods in Jalal Abad region"
+ },
+ "7036": {
+  "evidence": [
+   "riverine:river basin flood"
+  ],
+  "inferred": "riverine",
+  "name": "Monrovia Floods"
+ },
+ "7037": {
+  "evidence": [
+   "riverine:rivers rose"
+  ],
+  "inferred": "riverine",
+  "name": "Flood in Ulaanbaatar No.1"
+ },
+ "7060": {
+  "evidence": [
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "Hurricane Beryl"
+ },
+ "7120": {
+  "evidence": [
+   "riverine:riverine"
+  ],
+  "inferred": "riverine",
+  "name": "Flood AA"
+ },
+ "7137": {
+  "evidence": [
+   "riverine:burst its banks"
+  ],
+  "inferred": "riverine",
+  "name": "Uganda Floods (SOND) Western Region - Kasese District September 2024"
+ },
+ "7145": {
+  "evidence": [
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "Myanmar: Typhoon YAGI - September 2024"
+ },
+ "7178": {
+  "evidence": [
+   "riverine:burst its banks",
+   "riverine:river burst"
+  ],
+  "inferred": "riverine",
+  "name": "Benin flood, October 2024"
+ },
+ "7186": {
+  "evidence": [
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "Belize potential Floods"
+ },
+ "7235": {
+  "evidence": [
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "Tormenta Tropical Sara"
+ },
+ "7236": {
+  "evidence": [
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "Floods in Choco, La Guajira, Santander, Cundinamarca, Antioquia"
+ },
+ "7241": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Flash Flooding"
+ },
+ "7395": {
+  "evidence": [
+   "pluvial-urban:drainage system"
+  ],
+  "inferred": "pluvial-urban",
+  "name": "Lenkaran"
+ },
+ "7478": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Flash Flooding by Trough"
+ },
+ "7496": {
+  "evidence": [
+   "pluvial-urban:runoff"
+  ],
+  "inferred": "pluvial-urban",
+  "name": "KYELA FLOODS IN MBEYA REGION TANZANIA"
+ },
+ "7500": {
+  "evidence": [
+   "flash:flash flood",
+   "flash:wadi"
+  ],
+  "inferred": "flash",
+  "name": "Algeria"
+ },
+ "7508": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "South Africa floods"
+ },
+ "7551": {
+  "evidence": [
+   "riverine:river overflow"
+  ],
+  "inferred": "riverine",
+  "name": "Ocotepeque HN"
+ },
+ "7555": {
+  "evidence": [
+   "flash:sudden flood"
+  ],
+  "inferred": "flash",
+  "name": "Rainy Season 2025"
+ },
+ "7556": {
+  "evidence": [
+   "flash:flash flood",
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "Flash Floods, 2025"
+ },
+ "7566": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Heavy rainfall and flash floods"
+ },
+ "7606": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Nepal: Floods EAP, 2024"
+ },
+ "7621": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Cape Verde - Floods 2025"
+ },
+ "7622": {
+  "evidence": [
+   "flash:flash flood",
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "Flood impact by Tropical Storm Kajiki"
+ },
+ "7624": {
+  "evidence": [
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "Flood impact from Tropical storm Kajiki"
+ },
+ "7633": {
+  "evidence": [
+   "flash:flash flood",
+   "pluvial-urban:waterlogg"
+  ],
+  "inferred": "compound",
+  "name": "The Gambia 2025 Flash Flood"
+ },
+ "7640": {
+  "evidence": [
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "Impact of Rakasa monsoon"
+ },
+ "7647": {
+  "evidence": [
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "Impact of the storm BUALOI"
+ },
+ "7652": {
+  "evidence": [
+   "flash:flash flood",
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "Impact of BUALOI tropical storm"
+ },
+ "7655": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Cambodia flood, September 2025"
+ },
+ "7683": {
+  "evidence": [
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "Melissa"
+ },
+ "7689": {
+  "evidence": [
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "Indirect effects of Hurricane Melissa"
+ },
+ "7698": {
+  "evidence": [
+   "flash:flash flood",
+   "riverine:river overflow"
+  ],
+  "inferred": "compound",
+  "name": "Flooding from tropical rainfall and river overflow"
+ },
+ "7725": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "UPDATE FLASH FLOOD"
+ },
+ "7748": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "AFghanistan: Flash Floods 2026"
+ },
+ "7750": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Floods and snowfall"
+ },
+ "7774": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Algeria: Floods and Heavy Rains"
+ },
+ "7810": {
+  "evidence": [
+   "flash:flash flood",
+   "riverine:overflowed its banks",
+   "riverine:river overflow"
+  ],
+  "inferred": "riverine",
+  "name": "Flash floods North Macedonia 2026"
+ },
+ "7842": {
+  "evidence": [
+   "pluvial-urban:drainage channel"
+  ],
+  "inferred": "pluvial-urban",
+  "name": "Tucum\u00e1n"
+ },
+ "7847": {
+  "evidence": [
+   "riverine:overflowed its banks",
+   "riverine:river overflow"
+  ],
+  "inferred": "riverine",
+  "name": "Al-Khabur River Floods, Al-Hasakah \u2013 2026"
+ },
+ "7870": {
+  "evidence": [
+   "riverine:rise of the burnett river"
+  ],
+  "inferred": "riverine",
+  "name": "QLD Central Coast Flood"
+ },
+ "7910": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Floods in the town of Uvira, South Kivu province in the Democratic Republic of Congo"
+ },
+ "7924": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Early Action for Flood in Manufahi - TLS"
+ },
+ "7954": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Afghanistan Flash Floods- May-2026"
+ },
+ "7998": {
+  "evidence": [
+   "flash:flash flood",
+   "riverine:riverine",
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "Flooding Caused by Heavy Rainfall"
+ },
+ "8002": {
+  "evidence": [
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "Typhoon No. 1 (Maysak) and Floods"
+ },
+ "8005": {
+  "evidence": [
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "Windstorm and Flooding caused by Typhoon Maysak"
+ },
+ "8011": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "TJK: Flood and Mudflow Ayni district"
+ },
+ "8016": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Heavy Rainfall, Flash Floods and Landslides in Northern Viet Nam"
+ },
+ "8025": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Afghanistan: Nuristan Flood, 2026"
+ },
+ "8047": {
+  "evidence": [
+   "flash:flash flood",
+   "pluvial-urban:urban flood"
+  ],
+  "inferred": "compound",
+  "name": "Urban flood"
+ },
+ "8061": {
+  "evidence": [
+   "pluvial-urban:urban flood"
+  ],
+  "inferred": "pluvial-urban",
+  "name": "Nigeria: Flood \u2013 Lafia, Nasarawa State"
+ },
+ "8064": {
+  "evidence": [
+   "riverine:riverine",
+   "pluvial-urban:urban flood"
+  ],
+  "inferred": "compound",
+  "name": "Flood \u2013 Ondo State, Nigeria"
+ },
+ "8068": {
+  "evidence": [
+   "riverine:riverine"
+  ],
+  "inferred": "riverine",
+  "name": "Liberia : Floods - 08-2026"
+ },
+ "8076": {
+  "evidence": [
+   "cyclone"
+  ],
+  "inferred": "compound",
+  "name": "PHL: Enhanced by Southwest Monsoon (Habagat)"
+ },
+ "8116": {
+  "evidence": [
+   "flash:flash flood"
+  ],
+  "inferred": "flash",
+  "name": "Marmara Region"
+ }
+}

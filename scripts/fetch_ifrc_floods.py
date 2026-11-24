@@ -42,6 +42,14 @@ def get(url: str) -> dict:
 
 MONTHS = ("January", "February", "March", "April", "May", "June", "July",
           "August", "September", "October", "November", "December")
+
+
+def strip_html(s: str) -> str:
+    s = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", s, flags=re.S | re.I)
+    s = re.sub(r"<[^>]+>", " ", s)
+    s = (s.replace("&nbsp;", " ").replace("&amp;", "&").replace("&quot;", '"')
+          .replace("&#39;", "'").replace("&lt;", "<").replace("&gt;", ">"))
+    return re.sub(r"\s+", " ", s).strip()
 # Names that say nothing once the country and date are in their own columns.
 GENERIC = re.compile(r"^(flood|floods|flooding|inondations?|inundaciones?)$", re.I)
 
@@ -94,6 +102,9 @@ def main() -> int:
                 "glide": (r.get("glide") or "").strip() or None,
                 "num_affected": r.get("num_affected"),
                 "severity": r.get("ifrc_severity_level_display"),
+                # Truncated: enough prose to classify the flood mechanism,
+                # without committing a megabyte of HTML to the repo.
+                "summary": strip_html(r.get("summary") or "")[:500],
             })
         url = doc.get("next")
         print(f"  page {page}: {len(events)} events so far", file=sys.stderr)

@@ -16,6 +16,9 @@ from datetime import date, timedelta
 from math import cos, hypot, radians
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from classify_flood_type import classify  # noqa: E402
+
 # flood_type vocabulary -- the dominant generating mechanism, not the weather:
 #   riverine      main-stem / large-basin channel overtopping
 #   flash         rapid small-catchment response (cloudburst, convective cell)
@@ -28,9 +31,18 @@ from pathlib import Path
 
 COLUMNS = [
     "start", "end", "event", "countries", "iso3", "region_or_basin",
-    "flood_type", "cause", "deaths", "displaced_or_affected", "gdacs_alert",
-    "lat", "lon", "coord_source", "source",
+    "flood_type", "flood_type_inferred", "cause", "deaths",
+    "displaced_or_affected", "gdacs_alert", "lat", "lon", "coord_source",
+    "source",
 ]
+
+# flood_type is evidence: a curated reading of the event, or NOAA's own
+# EVENT_TYPE/FLOOD_CAUSE fields. flood_type_inferred is a GUESS, keyword-matched
+# from IFRC GO prose by scripts/classify_flood_type.py, and it is kept in its
+# own column so it can never be mistaken for the former. Measured against the
+# IFRC records that restate a curated event, it agreed about half the time on a
+# sample of 25 -- too weak and too small to merge into flood_type. Treat it as a
+# lead to check, not a classification, and exclude it from any analysis.
 
 # coord_source tells you how far to trust lat/lon:
 #   gdacs   GloFAS event centroid, as the alerting system computed it
@@ -414,7 +426,7 @@ AGGREGATES = [
 ]
 
 
-LAT, LON, CSRC, SRC = 11, 12, 13, 14
+LAT, LON, CSRC, SRC = 12, 13, 14, 15
 ISOS, START, END = 4, 0, 1
 
 
@@ -519,11 +531,13 @@ def main() -> int:
         if lat is None:
             hit = coords.get(r[2])
             lat, lon, csrc = (hit["lat"], hit["lon"], hit["precision"]) if hit else (None, None, "")
-        rows.append(r[:4] + [isos] + r[4:10] + [lat, lon, csrc, "curated"])
+        rows.append(r[:4] + [isos, r[4], r[5], ""] + r[6:10]
+                    + [lat, lon, csrc, "curated"])
 
     # Merge the IFRC GO register, skipping records that restate a curated event.
     ifrc_path = out_dir / "scripts" / "ifrc_flood_events.json"
     audit, added, collapsed = [], 0, 0
+    inferred: dict = {}
     if ifrc_path.exists():
         curated = list(rows)
         # GO can hold several field reports for one flood. Collapse only the
@@ -550,9 +564,13 @@ def main() -> int:
                 continue
             cen = centroid(ev["iso3"])
             aff = f"{ev['num_affected']:,} affected" if ev.get("num_affected") else ""
+            guess, why = classify(f"{ev.get('name', '')}. {ev.get('summary', '')}")
+            if guess:
+                inferred[ev["ifrc_id"]] = {"name": ev["name"], "inferred": guess,
+                                           "evidence": why}
             rows.append([
                 ev["start"], ev["start"], ev["name"], "; ".join(ev["countries"]),
-                ";".join(ev["iso3"]), "", "unclassified",
+                ";".join(ev["iso3"]), "", "unclassified", guess,
                 "not recorded by source", "", aff, "",
                 cen[0] if cen else None, cen[1] if cen else None,
                 "country" if cen else "", "ifrc",
@@ -560,6 +578,8 @@ def main() -> int:
             added += 1
         (out_dir / "scripts" / "ifrc_merge_audit.json").write_text(
             json.dumps(audit, indent=1) + "\n")
+        (out_dir / "scripts" / "ifrc_type_inference.json").write_text(
+            json.dumps(inferred, indent=1, sort_keys=True) + "\n")
 
     # Merge the significant US episodes from NOAA Storm Events.
     noaa_path = out_dir / "scripts" / "noaa_flood_events.json"
@@ -582,7 +602,7 @@ def main() -> int:
             where = ", ".join(ep["counties"][:4]) or ", ".join(ep["states"])
             rows.append([
                 ep["start"], ep["end"], ep["name"], "United States", "USA",
-                where, ep["flood_type"], ep["cause"],
+                where, ep["flood_type"], "", ep["cause"],
                 str(ep["deaths"]) if ep["deaths"] else "", "; ".join(sev), "",
                 ep["lat"], ep["lon"], ep["precision"], "noaa",
             ])
@@ -633,9 +653,15 @@ def main() -> int:
             "over-represented by virtue of reporting better than anywhere "
             "else.\n\n"
             "US rows therefore come from two registers at different severity "
-            "floors; do not read US flood frequency off this table.\n\n")
-        fh.write("| Start | End | Event | Countries | ISO3 | Region / basin | Type | Cause | Deaths | Displaced / affected | GDACS | Lat | Lon | Coord | Source |\n")
-        fh.write("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n")
+            "floors; do not read US flood frequency off this table.\n\n"
+            "`flood_type` is evidence — a curated reading, or NOAA's own "
+            "fields. `flood_type_inferred` is a **guess**, keyword-matched from "
+            "GO prose for the rows that have no evidence, and it agreed with "
+            "the curated reading only about half the time on a sample of 25. "
+            "It is a lead to check, not a classification. Keep it out of any "
+            "analysis.\n\n")
+        fh.write("| Start | End | Event | Countries | ISO3 | Region / basin | Type | Type (inferred) | Cause | Deaths | Displaced / affected | GDACS | Lat | Lon | Coord | Source |\n")
+        fh.write("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n")
         for r in rows:
             fh.write("| " + " | ".join(str(v) if v not in (None, "") else "-"
                                        for v in r) + " |\n")

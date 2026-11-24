@@ -4420,6 +4420,16 @@
   "duplicate_of": null
  },
  {
+  "ifrc_id": 8133,
+  "start": "2026-10-07",
+  "iso3": [
+   "PRY"
+  ],
+  "name": "Flooding due to flooding of the Paran\u00e1 River",
+  "merged_as": "new",
+  "duplicate_of": null
+ },
+ {
   "ifrc_id": 8116,
   "start": "2026-10-14",
   "iso3": [
