@@ -1,32 +1,37 @@
-"""Match flood events to the largest nearby RFS river reaches.
+"""Pick the RFS reach that flooded, for forecast verification.
 
-For verifying a flood event against RFS you need reaches to pull forecasts for.
-This finds, for each event located precisely enough to support it, the largest
-reaches by drainage area within a radius scaled to how well the event is placed.
+For each event located well enough to support it, this chooses a stream segment
+to verify RFS against, and returns a small set of candidates best-first.
 
-Data comes from the public GEOGLOWS v2 S3 bucket, two global tables joined on
-LINKNO (6,838,900 reaches):
-  tables/package-metadata-table.parquet  LINKNO -> lat, lon, VPUCode
-  tables/v2-model-table.parquet          LINKNO -> DSContArea, strmOrder, DSLINKNO
+The choice depends on how precisely the event is located, and the two cases are
+different questions:
 
-This deliberately does NOT touch src/data/reachMetadata.ts, which is a stub by
-user direction of 2026-05-22. This is an offline dataset build, not the app's
-lookup, and nothing here changes the app's behaviour.
+  at-location    The event has a specific point (a town, a site, a GloFAS
+                 centroid). The reach that flooded is the main channel AT that
+                 point, so the pick is the largest reach by drainage area
+                 within a tight radius. The radius is small deliberately: it is
+                 there to find the main stem rather than a roadside ditch, not
+                 to go looking for a bigger river elsewhere.
 
-Rows with coord_source 'country' or 'basin' are skipped: a country centroid
-names no river, and the largest reach within 400 km is not evidence of
-anything. Search radius by coord_source:
+  largest-in-area  The event is a province or a region, with no point to stand
+                 on. Then the biggest river in the region is the best available
+                 proxy, and it is explicitly a proxy. These picks are weaker and
+                 are labelled so they can be filtered out.
 
-    place   40 km    a named town or site
-    gdacs   75 km    GloFAS event centroid, already river-network derived
-    area   150 km    a province or river reach
+An earlier version used a wide radius for everything and ranked by size. That
+is wrong for precise locations and the errors were obvious once checked: the
+2022 Appalachian floods matched a 177,972 km2 reach 148 km away, the Ohio
+rather than the North Fork Kentucky that actually flooded.
 
-Every match records its distance and drainage area so a bad one is visible
-rather than implied. Read them as candidates to check, not as the reach that
-flooded: the largest river within 40 km of a town is often the right one, but
-for a pluvial or coastal flood it may be a river that had nothing to do with it.
+Reaches come from the public GEOGLOWS v2 S3 bucket, two global tables joined on
+LINKNO across 6,838,900 reaches:
+  tables/package-metadata-table.parquet  LINKNO -> lat, lon
+  tables/v2-model-table.parquet          LINKNO -> DSContArea, strmOrder
 
-Run:  python3 scripts/match_river_reaches.py [--top 2]
+This does NOT touch src/data/reachMetadata.ts, which is a stub by user
+direction of 2026-05-22. Nothing here changes the app.
+
+Run:  python3 scripts/match_river_reaches.py [--candidates 3]
 """
 
 import argparse
@@ -43,18 +48,30 @@ BUCKET = "https://geoglows-v2.s3-us-west-2.amazonaws.com/tables"
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / ".geoglows-cache"
 OUT = ROOT / "scripts" / "event_river_reaches.json"
-
-RADIUS_KM = {"place": 40.0, "gdacs": 75.0, "area": 100.0}
+POINTS = ROOT / "scripts" / "flood_event_river_points.json"
 EARTH_KM_PER_DEG = 111.195
+
+# Radius ladder per coord_source: try the tightest first, widen only if the
+# tight search finds nothing at all. Country and basin centroids are absent
+# on purpose -- they name no river.
+LADDER = {
+    "place": [10.0, 25.0],
+    "gdacs": [20.0, 40.0],
+    "area": [100.0],
+}
+BASIS = {"place": "at-location", "gdacs": "at-location", "area": "largest-in-area"}
+# A hand-placed channel point is searched tightest of all: it is already on the
+# river that flooded, so anything but the local main stem would be wrong.
+CHANNEL_LADDER = [5.0, 12.0]
 
 
 def fetch(name: str) -> Path:
     CACHE.mkdir(exist_ok=True)
     dest = CACHE / name
     if not dest.exists():
-        print(f"  downloading {name} (this is large, once)", file=sys.stderr)
-        req = urllib.request.Request(f"{BUCKET}/{name}",
-                                     headers={"User-Agent": "geoglows-evax-flood-research/1.0"})
+        print(f"  downloading {name} (large, once)", file=sys.stderr)
+        req = urllib.request.Request(
+            f"{BUCKET}/{name}", headers={"User-Agent": "geoglows-evax-flood-research/1.0"})
         with urllib.request.urlopen(req, timeout=900) as r, dest.open("wb") as fh:
             while chunk := r.read(1 << 20):
                 fh.write(chunk)
@@ -66,114 +83,106 @@ def load_network() -> dict:
                          columns=["LINKNO", "lat", "lon"])
     model = pq.read_table(fetch("v2-model-table.parquet"),
                           columns=["LINKNO", "DSContArea", "strmOrder"])
-
     link_m = meta.column("LINKNO").to_numpy()
     link_x = model.column("LINKNO").to_numpy()
-    # Align the two tables on LINKNO rather than assuming row order matches.
     order = np.argsort(link_x)
     pos = order[np.searchsorted(link_x, link_m, sorter=order)]
     if not np.array_equal(link_x[pos], link_m):
         raise SystemExit("LINKNO sets differ between the metadata and model tables")
-
     return {
         "link": link_m,
         "lat": meta.column("lat").to_numpy(),
         "lon": meta.column("lon").to_numpy(),
-        # DSContArea is m^2 in the source; km^2 is the readable unit.
         "area_km2": model.column("DSContArea").to_numpy()[pos] / 1e6,
         "order": model.column("strmOrder").to_numpy()[pos],
     }
 
 
-def nearest_largest(net: dict, lat: float, lon: float, radius_km: float, top: int):
+def within(net: dict, lat: float, lon: float, radius_km: float):
     dlat = radius_km / EARTH_KM_PER_DEG
     coslat = max(np.cos(np.radians(lat)), 0.01)
     dlon = radius_km / (EARTH_KM_PER_DEG * coslat)
-
-    box = ((net["lat"] >= lat - dlat) & (net["lat"] <= lat + dlat)
-           & (net["lon"] >= lon - dlon) & (net["lon"] <= lon + dlon))
-    idx = np.flatnonzero(box)
+    idx = np.flatnonzero(
+        (net["lat"] >= lat - dlat) & (net["lat"] <= lat + dlat)
+        & (net["lon"] >= lon - dlon) & (net["lon"] <= lon + dlon))
     if idx.size == 0:
-        return []
-
-    dy = (net["lat"][idx] - lat) * EARTH_KM_PER_DEG
-    dx = (net["lon"][idx] - lon) * EARTH_KM_PER_DEG * coslat
-    dist = np.hypot(dx, dy)
+        return idx, idx
+    dist = np.hypot((net["lat"][idx] - lat) * EARTH_KM_PER_DEG,
+                    (net["lon"][idx] - lon) * EARTH_KM_PER_DEG * coslat)
     keep = dist <= radius_km
-    idx, dist = idx[keep], dist[keep]
-    if idx.size == 0:
-        return []
+    return idx[keep], dist[keep]
 
-    def describe(i: int, role: str) -> dict:
-        d = float(np.hypot((net["lon"][i] - lon) * EARTH_KM_PER_DEG * coslat,
-                           (net["lat"][i] - lat) * EARTH_KM_PER_DEG))
-        return {
-            "river_id": int(net["link"][i]),
-            "role": role,
-            "drainage_km2": round(float(net["area_km2"][i]), 1),
-            "strahler": int(net["order"][i]),
-            "dist_km": round(d, 1),
-            # 25 km is about the precision of a town-level placement; beyond
-            # that the reach is "somewhere in the region", not "at the flood".
-            "confidence": "close" if d <= 25 else "regional" if d <= 75 else "distant",
-            "lat": round(float(net["lat"][i]), 4),
-            "lon": round(float(net["lon"][i]), 4),
-        }
 
-    out, seen = [], set()
-    for i in idx[np.argsort(-net["area_km2"][idx])][:top]:
-        if int(net["link"][i]) not in seen:
-            seen.add(int(net["link"][i]))
-            out.append(describe(int(i), "largest"))
-
-    # The largest reach in a radius is the regional trunk river, which for a
-    # flash or pluvial flood in a headwater is the wrong river entirely -- the
-    # 2022 Appalachian floods match the Ohio at 148 km, not the North Fork
-    # Kentucky that actually flooded. So also return the nearest real river
-    # (Strahler 4+, to skip ditches), which is the better candidate for those.
-    real = idx[net["order"][idx] >= 4]
-    if real.size:
-        j = int(real[np.argmin(dist[np.isin(idx, real)])])
-        if int(net["link"][j]) not in seen:
-            out.append(describe(j, "nearest"))
-    return out
+def pick(net: dict, lat: float, lon: float, coord_source: str, n: int):
+    ladder = CHANNEL_LADDER if coord_source == "_channel" else LADDER[coord_source]
+    for radius in ladder:
+        idx, dist = within(net, lat, lon, radius)
+        if idx.size == 0:
+            continue
+        # Largest drainage area wins. Inside a tight radius that is the main
+        # channel at the site; inside a wide one it is the regional trunk.
+        rank = np.argsort(-net["area_km2"][idx])[:n]
+        return radius, [{
+            "river_id": int(net["link"][idx[i]]),
+            "drainage_km2": round(float(net["area_km2"][idx[i]]), 1),
+            "strahler": int(net["order"][idx[i]]),
+            "dist_km": round(float(dist[i]), 1),
+            "lat": round(float(net["lat"][idx[i]]), 4),
+            "lon": round(float(net["lon"][idx[i]]), 4),
+        } for i in rank]
+    return None, []
 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--top", type=int, default=2)
+    ap.add_argument("--candidates", type=int, default=3)
     args = ap.parse_args()
 
     rows = list(csv.DictReader((ROOT / "flood-events-2021-2026.csv").open()))
-    todo = [r for r in rows if r["coord_source"] in RADIUS_KM]
-    print(f"{len(todo)} of {len(rows)} events are located precisely enough to match "
-          f"(skipping {len(rows) - len(todo)} on country or basin centroids)")
+    points = {k: v for k, v in json.loads(POINTS.read_text()).items()
+              if not k.startswith("_")} if POINTS.exists() else {}
+    todo = [r for r in rows if r["coord_source"] in LADDER or r["event"] in points]
+    print(f"{len(todo)} of {len(rows)} events have a usable location "
+          f"({len(rows) - len(todo)} are country or basin centroids and are skipped)")
 
     net = load_network()
     print(f"network loaded: {net['link'].size:,} reaches")
 
-    matched: dict = {}
-    empty = 0
+    matched, empty = {}, 0
     for r in todo:
-        hits = nearest_largest(net, float(r["lat"]), float(r["lon"]),
-                               RADIUS_KM[r["coord_source"]], args.top)
-        if hits:
-            matched[r["event"]] = {"coord_source": r["coord_source"],
-                                   "radius_km": RADIUS_KM[r["coord_source"]],
-                                   "reaches": hits}
+        chan = points.get(r["event"])
+        if chan:
+            radius, hits = pick(net, chan["lat"], chan["lon"], "_channel",
+                                args.candidates)
+            basis, note = "channel-point", chan.get("river", "")
         else:
+            radius, hits = pick(net, float(r["lat"]), float(r["lon"]),
+                                r["coord_source"], args.candidates)
+            basis, note = BASIS[r["coord_source"]], ""
+        if not hits:
             empty += 1
+            continue
+        matched[r["event"]] = {
+            "coord_source": r["coord_source"],
+            "basis": basis,
+            "placed_on": note,
+            "radius_km": radius,
+            "candidates": hits,
+        }
 
     OUT.write_text(json.dumps(matched, indent=1, sort_keys=True) + "\n")
-    print(f"matched {len(matched)}, no reach in radius for {empty}")
-    print(f"wrote {OUT}")
+    print(f"matched {len(matched)}, no reach found for {empty}")
 
-    areas = [h["drainage_km2"] for m in matched.values() for h in m["reaches"]]
-    if areas:
-        areas.sort()
-        print(f"drainage area of matched reaches (km2): "
-              f"min {areas[0]:,.0f} / median {areas[len(areas)//2]:,.0f} / "
-              f"max {areas[-1]:,.0f}")
+    by_basis: dict[str, int] = {}
+    for m in matched.values():
+        by_basis[m["basis"]] = by_basis.get(m["basis"], 0) + 1
+    print("  by basis:", by_basis)
+    d = sorted(m["candidates"][0]["dist_km"] for m in matched.values()
+               if m["basis"] in ("at-location", "channel-point"))
+    if d:
+        print(f"  at-location pick distance: median {d[len(d)//2]:.1f} km, "
+              f"<=10 km on {sum(1 for x in d if x <= 10)} of {len(d)}")
+    print(f"wrote {OUT}")
     return 0
 
 

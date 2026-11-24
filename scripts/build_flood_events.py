@@ -33,20 +33,22 @@ COLUMNS = [
     "start", "end", "event", "countries", "iso3", "region_or_basin",
     "flood_type", "flood_type_inferred", "cause", "deaths",
     "displaced_or_affected", "gdacs_alert", "lat", "lon", "coord_source",
-    "source", "rfs_largest_ids", "rfs_nearest_id", "rfs_nearest_km",
+    "source", "rfs_river_ids", "rfs_pick_basis", "rfs_dist_km",
+    "rfs_drainage_km2",
 ]
 
-# RFS reach candidates, from scripts/match_river_reaches.py. Two columns
-# because they answer different questions and either can be the wrong one:
-#   rfs_largest_ids  the biggest reaches by drainage area near the event. Right
-#                    for a large-basin riverine flood; for a flash or pluvial
-#                    flood it finds the regional trunk river, which may have
-#                    nothing to do with what flooded.
-#   rfs_nearest_id   the closest Strahler 4+ reach. Right for small-catchment
-#                    events, and the one to prefer when rfs_nearest_km is small.
-# rfs_nearest_km is the trust signal: under ~25 km the reach is at the flood,
-# beyond that it is merely in the region. Full detail, including drainage area
-# and Strahler order per candidate, is in scripts/event_river_reaches.json.
+# RFS reaches to verify against, from scripts/match_river_reaches.py.
+# rfs_river_ids holds up to three candidates, best first; the first is the pick.
+# rfs_pick_basis says how much it is worth, and the three are not equivalent:
+#   channel-point    a hand-placed point on the channel that flooded, then the
+#                    local main stem. The strongest, and the only one that
+#                    reliably finds the right river on a large basin.
+#   at-location      the event's own point, then the main stem within 10-20 km.
+#                    Good where the point is good.
+#   largest-in-area  no point to stand on, so the biggest river in the region.
+#                    A proxy, not the reach that flooded. Filter these out for
+#                    anything that needs to be right.
+# rfs_dist_km is how far the pick sits from the point it was searched around.
 
 # flood_type is evidence: a curated reading of the event, or NOAA's own
 # EVENT_TYPE/FLOOD_CAUSE fields. flood_type_inferred is a GUESS, keyword-matched
@@ -627,14 +629,14 @@ def main() -> int:
     reaches = json.loads(reach_path.read_text()) if reach_path.exists() else {}
     for r in rows:
         hit = reaches.get(r[2])
-        if not hit:
-            r.extend(["", "", ""])
+        if not hit or not hit.get("candidates"):
+            r.extend(["", "", "", ""])
             continue
-        largest = [c for c in hit["reaches"] if c["role"] == "largest"]
-        nearest = next((c for c in hit["reaches"] if c["role"] == "nearest"), None)
-        r.append(";".join(str(c["river_id"]) for c in largest))
-        r.append(str(nearest["river_id"]) if nearest else "")
-        r.append(f"{nearest['dist_km']:.1f}" if nearest else "")
+        cands = hit["candidates"]
+        r.append(";".join(str(c["river_id"]) for c in cands))
+        r.append(hit["basis"])
+        r.append(f"{cands[0]['dist_km']:.1f}")
+        r.append(f"{cands[0]['drainage_km2']:.0f}")
 
     rows.sort(key=lambda r: (r[START], r[2]))
 
@@ -686,12 +688,13 @@ def main() -> int:
             "the curated reading only about half the time on a sample of 25. "
             "It is a lead to check, not a classification. Keep it out of any "
             "analysis.\n\n"
-            "`rfs_largest_ids` and `rfs_nearest_id` are RFS reach candidates for "
-            "verification, not the reach that flooded. Largest-in-radius finds "
-            "the regional trunk river, which is right for a big-basin flood and "
-            "wrong for a headwater one; prefer `rfs_nearest_id` when "
-            "`rfs_nearest_km` is small. Check one before trusting it.\n\n")
-        fh.write("| Start | End | Event | Countries | ISO3 | Region / basin | Type | Type (inferred) | Cause | Deaths | Displaced / affected | GDACS | Lat | Lon | Coord | Source | RFS largest | RFS nearest | Nearest km |\n")
+            "`rfs_river_ids` holds up to three RFS reaches to verify against, "
+            "best first. Read `rfs_pick_basis` before using one: "
+            "`channel-point` is hand-placed on the river that flooded and is "
+            "the strongest, `at-location` trusts the event's own coordinate, "
+            "and `largest-in-area` is only the biggest river in a vague region "
+            "— a proxy, not the reach that flooded.\n\n")
+        fh.write("| Start | End | Event | Countries | ISO3 | Region / basin | Type | Type (inferred) | Cause | Deaths | Displaced / affected | GDACS | Lat | Lon | Coord | Source | RFS river ids | Pick basis | Dist km | Drainage km2 |\n")
         fh.write("|" + "---|" * len(COLUMNS) + "\n")
         for r in rows:
             fh.write("| " + " | ".join(str(v) if v not in (None, "") else "-"
