@@ -34,7 +34,7 @@ COLUMNS = [
     "flood_type", "flood_type_inferred", "cause", "deaths",
     "displaced_or_affected", "gdacs_alert", "lat", "lon", "coord_source",
     "source", "rfs_river_ids", "rfs_pick_basis", "rfs_dist_km",
-    "rfs_drainage_km2",
+    "rfs_drainage_km2", "date_precision",
 ]
 
 # RFS reaches to verify against, from scripts/match_river_reaches.py.
@@ -57,6 +57,11 @@ COLUMNS = [
 # IFRC records that restate a curated event, it agreed about half the time on a
 # sample of 25 -- too weak and too small to merge into flood_type. Treat it as a
 # lead to check, not a classification, and exclude it from any analysis.
+
+# date_precision is derived from the dates themselves, by date_precision()
+# below. It exists because window length means two unrelated things at once: a
+# real hydrograph on a big basin, and a season nobody pinned to dates. Do not
+# read a long window as a long flood without checking this column first.
 
 # coord_source tells you how far to trust lat/lon:
 #   gdacs   GloFAS event centroid, as the alerting system computed it
@@ -444,6 +449,47 @@ LAT, LON, CSRC, SRC = 12, 13, 14, 15
 ISOS, START, END = 4, 0, 1
 
 
+# Registers whose dates are read out of prose rather than reported as dates.
+# Only these can have the month-boundary artifact date_precision() looks for:
+# IFRC GO and NOAA Storm Events both record a start and end somebody filed.
+NARRATIVE_SOURCES = {"curated"}
+
+
+def date_precision(start: str, end: str, source: str) -> str:
+    """How well the source pinned the dates, read off the dates themselves.
+
+    Curated rows come from narrative sources, and where a source described a
+    season rather than an event the window landed on calendar month
+    boundaries. That is measurable. Over all 595 events, a start on the 1st
+    runs at 5.8% for windows of a week or less -- chance is 3.3% -- and 42.3%
+    for windows of a month or more; ends on a month end go 2.4% to 44.2%. Both
+    endpoints round is curated-only: 21 of 225 curated rows, 0 of 332 IFRC and
+    0 of 38 NOAA.
+
+    Returns, worst last:
+      exact    both endpoints look like real dates
+      partial  one endpoint fell on a month boundary
+      month    a whole calendar month
+      season   two or more whole calendar months
+
+    A single round endpoint is only counted from 8 days up. Below that it runs
+    at chance, so flagging it would mislabel real dates as guesses. It is also
+    only counted for NARRATIVE_SOURCES: NOAA really did record three episodes
+    ending on a month end, and calling those guesses would be wrong.
+    """
+    if source not in NARRATIVE_SOURCES:
+        return "exact"
+    a, b = date.fromisoformat(start), date.fromisoformat(end)
+    span = (b - a).days + 1
+    opens, closes = a.day == 1, (b + timedelta(days=1)).day == 1
+    if opens and closes and span >= 28:
+        months = (b.year - a.year) * 12 + b.month - a.month + 1
+        return "season" if months >= 2 else "month"
+    if span >= 8 and (opens or closes):
+        return "partial"
+    return "exact"
+
+
 def in_country(lat: float, lon: float, isos: str) -> bool:
     """True if the point falls in the box of any country the event lists."""
     checked = False
@@ -631,12 +677,14 @@ def main() -> int:
         hit = reaches.get(r[2])
         if not hit or not hit.get("candidates"):
             r.extend(["", "", "", ""])
-            continue
-        cands = hit["candidates"]
-        r.append(";".join(str(c["river_id"]) for c in cands))
-        r.append(hit["basis"])
-        r.append(f"{cands[0]['dist_km']:.1f}")
-        r.append(f"{cands[0]['drainage_km2']:.0f}")
+        else:
+            cands = hit["candidates"]
+            r.append(";".join(str(c["river_id"]) for c in cands))
+            r.append(hit["basis"])
+            r.append(f"{cands[0]['dist_km']:.1f}")
+            r.append(f"{cands[0]['drainage_km2']:.0f}")
+        # Derived, so it re-derives with every new batch of events.
+        r.append(date_precision(r[START], r[END], r[SRC]))
 
     rows.sort(key=lambda r: (r[START], r[2]))
 
@@ -699,8 +747,22 @@ def main() -> int:
             "desert wash really did happen on a Strahler 2 stream — but a "
             "reach of a few tens of km² is near the limit of what a global "
             "routing model resolves, so a miss there says more about "
-            "resolution than about the forecast.\n\n")
-        fh.write("| Start | End | Event | Countries | ISO3 | Region / basin | Type | Type (inferred) | Cause | Deaths | Displaced / affected | GDACS | Lat | Lon | Coord | Source | RFS river ids | Pick basis | Dist km | Drainage km2 |\n")
+            "resolution than about the forecast.\n\n"
+            "`date_precision` is derived from the dates themselves, and it "
+            "matters because a long window is two unrelated things at once. "
+            "On a large basin it is a real hydrograph: the 2025 South Sudan "
+            "floods ran 69 days because the Nile genuinely stayed up that "
+            "long. Elsewhere it is a season the source never pinned to dates, "
+            "and the window landed on calendar month boundaries — the 2026 "
+            "Chittagong row reads 1 June to 30 September because that is the "
+            "monsoon, not because it rained for 122 days. `exact` means both "
+            "endpoints look like real dates; `partial` means one fell on a "
+            "month boundary; `month` and `season` mean the whole window is "
+            "calendar months and the real flood sits somewhere inside it. "
+            "Only curated rows are ever flagged: IFRC and NOAA record dates "
+            "somebody filed, so a NOAA episode that really ended on 30 June "
+            "is not a guess, and they are all `exact` by construction.\n\n")
+        fh.write("| Start | End | Event | Countries | ISO3 | Region / basin | Type | Type (inferred) | Cause | Deaths | Displaced / affected | GDACS | Lat | Lon | Coord | Source | RFS river ids | Pick basis | Dist km | Drainage km2 | Date precision |\n")
         fh.write("|" + "---|" * len(COLUMNS) + "\n")
         for r in rows:
             fh.write("| " + " | ".join(str(v) if v not in (None, "") else "-"
@@ -733,6 +795,8 @@ def main() -> int:
     tally("by flood_type (classified rows: curated + noaa)", lambda r: r[6], classified)
     tally("by source", lambda r: r[SRC], rows)
     tally("by coord_source", lambda r: r[CSRC], rows)
+    DP = COLUMNS.index("date_precision")
+    tally("by date_precision", lambda r: r[DP], rows)
     gd = sum(1 for r in cur if r[COLUMNS.index("gdacs_alert")])
     print(f"detected by GDACS/GloFAS: {gd}/{len(cur)} curated "
           f"({100 * gd // len(cur)}%)")
