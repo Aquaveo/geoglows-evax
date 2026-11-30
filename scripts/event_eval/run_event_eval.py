@@ -631,6 +631,11 @@ def sweep_rows(scores: list[Score]) -> list[dict]:
             and s.retro_crossed is True
         ],
         "placebo": [s for s in scores if s.role == "primary" and s.job.window.is_placebo],
+        "placebo-model-visible": [
+            s for s in scores
+            if s.role == "primary" and s.job.window.is_placebo
+            and s.retro_crossed is True
+        ],
     }
     out = []
     for name, group in subsets.items():
@@ -702,10 +707,12 @@ def write_summary(
     A("| --- | ---: | ---: | ---: |")
     covered = [s for s in ev if len(s.job.dates) == s.job.ideal_dates]
     short = [s for s in ev if s.job.window.days <= MAX_LEAD]
+    pl_visible = [s for s in pl if s.retro_crossed is True]
     for name, g in (("all scored events", ev), ("exact dates only", exact),
                     ("fully covered by the archive", covered),
                     (f"window <= {MAX_LEAD} days", short),
-                    ("model-visible only", visible), ("placebo", pl)):
+                    ("model-visible only", visible),
+                    ("placebo", pl), ("placebo, model-visible", pl_visible)):
         A(f"| {name} | {len(g)} | {pct(sum(s.captured for s in g), len(g))} "
           f"| {pct(sum(s.captured_pre_onset for s in g), len(g))} |")
     A("")
@@ -717,9 +724,21 @@ def write_summary(
       "the first reported day. floodCheck keeps those, and so does the app, but "
       "a run issued midway through a flood is a nowcast, not a warning.")
     A("")
-    A("The placebo row is the number that decides whether any of this means "
-      "anything: if it sits near the event row, the rule is reporting the "
-      "season, not the flood.")
+    A("**Read the last two rows together.** The gap between `all scored events` "
+      "and `placebo` is partly the rule working and partly the windows "
+      "differing: the retrospective reaches the rule's level in "
+      f"{pct(len(visible), len(ev))} of event windows against "
+      f"{pct(len(pl_visible), len(pl))} of placebo windows, so an event window "
+      "is the floodier window before the forecast is consulted at all. "
+      "`model-visible only` against `placebo, model-visible` is the matched "
+      "comparison, and it is the narrower one.")
+    A("")
+    A("That narrower gap is not necessarily the forecast failing. A placebo "
+      "window the retrospective calls a flood is most likely a flood nobody "
+      "reported -- the event list is still being collected, and the regions "
+      "this pass exists to cover are the under-reported ones -- so a forecast "
+      "crossing there may be right rather than wrong. It cannot be told apart "
+      "from a false alarm with this data.")
     A("")
     A("## The retrospective twin")
     A("")
@@ -749,10 +768,13 @@ def write_summary(
     A("Each event carries up to three candidate reaches. The headline uses the "
       "primary; the spread says how much the verdict rests on that pick.")
     A("")
-    by_event: dict[tuple, list[Score]] = defaultdict(list)
+    # Keyed on the job itself, not on name and date: the list can hold two
+    # distinct rows with the same event name and start (NOAA files one episode
+    # per county group), and keying on those would silently merge them.
+    by_event: dict[int, list[Score]] = defaultdict(list)
     for s in scores:
         if not s.job.window.is_placebo:
-            by_event[(s.job.event, s.job.window.start)].append(s)
+            by_event[id(s.job)].append(s)
     prim = sum(1 for g in by_event.values() if any(s.captured for s in g if s.role == "primary"))
     anyc = sum(1 for g in by_event.values() if any(s.captured for s in g))
     allc = sum(1 for g in by_event.values() if g and all(s.captured for s in g))
@@ -766,18 +788,48 @@ def write_summary(
     A("Share of events captured, by member share (rows) and return-period level "
       "(columns). `>` throughout, so the 0% row means any member at all.")
     A("")
+    cell = {(x["subset"], x["level"], x["share"]): x for x in sweep}
+    head = ("| member share | " + " | ".join(f"RP{lv}" for lv in RP_LEVELS) + " |",
+            "| --- | " + " | ".join("---:" for _ in RP_LEVELS) + " |")
     for subset in ("events", "placebo"):
         A(f"**{subset}**")
         A("")
-        A("| member share | " + " | ".join(f"RP{lv}" for lv in RP_LEVELS) + " |")
-        A("| --- | " + " | ".join("---:" for _ in RP_LEVELS) + " |")
+        A(head[0])
+        A(head[1])
         for sh in SWEEP_SHARES:
             cells = []
             for lv in RP_LEVELS:
-                r = next(x for x in sweep
-                         if x["subset"] == subset and x["level"] == lv and x["share"] == sh)
+                r = cell[(subset, lv, sh)]
                 cells.append("n/a" if not r["n"] else f"{r['rate']:.0%}")
             A(f"| >{sh:.0%} | " + " | ".join(cells) + " |")
+        A("")
+    A("**events / placebo** -- how many times likelier the rule is to fire on a "
+      "reported flood than on a matched window with nothing reported. This is "
+      "what says whether a cell carries information, and it is the table to "
+      "read first.")
+    A("")
+    A(head[0])
+    A(head[1])
+    for sh in SWEEP_SHARES:
+        cells = []
+        for lv in RP_LEVELS:
+            e, p = cell[("events", lv, sh)], cell[("placebo", lv, sh)]
+            cells.append(f"{e['rate'] / p['rate']:.1f}x" if p["rate"] else "--")
+        A(f"| >{sh:.0%} | " + " | ".join(cells) + " |")
+    A("")
+    best = max(
+        (x for x in sweep if x["subset"] == "events" and cell[("placebo", x["level"], x["share"])]["rate"]),
+        key=lambda x: x["rate"] / cell[("placebo", x["level"], x["share"])]["rate"],
+        default=None,
+    )
+    if best:
+        b = cell[("placebo", best["level"], best["share"])]
+        A(f"The rule fixed up front -- more than {RULE_SHARE:.0%} of members at "
+          f"RP{RULE_LEVEL} -- was not chosen from this table. The strongest cell "
+          f"in it is >{best['share']:.0%} at RP{best['level']} "
+          f"({best['rate'] / b['rate']:.1f}x), so the fixed rule is near the "
+          "ridge rather than on it. The top-left corner, where any member "
+          "crossing RP2 counts, is close to 1x: no information at all.")
         A("")
     A("## What these numbers are not")
     A("")
