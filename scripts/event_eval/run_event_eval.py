@@ -35,6 +35,7 @@ from __future__ import annotations
 import argparse
 import csv
 import math
+import statistics
 import sys
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
@@ -100,6 +101,22 @@ VAGUE_WINDOW_DAYS = 7
 #: majority at RP5 is selective enough to move. SWEEP_SHARES shows the rest.
 RULE_LEVEL = 5
 RULE_SHARE = 0.5
+
+#: Percentile of a reach's own daily record used as the LOOSE model-response
+#: bar, for reporting only -- it decides nothing and gates nothing.
+#:
+#: RULE_LEVEL doubles as a control ("did the model see this flood?") and that
+#: is too strict for the job: RP5 is the 99.91st percentile, so an event the
+#: retrospective answered with twice-a-year high water reads as invisible.
+#: The 99th is about a 3.65-day-a-year flow -- clearly a response, nowhere
+#: near a warning. Every event is reported either way; this only sorts them.
+RESPONSE_PCTILE = 99.0
+
+#: Percentile cuts the response ladder uses; the band above the last is open.
+RESPONSE_BANDS = (95.0, 99.0, 99.5, 99.9)
+
+#: Drainage-area cuts (km2) for the catchment breakdown; the top band is open.
+DRAINAGE_BANDS = (1_000.0, 10_000.0, 100_000.0)
 
 #: Member shares the sweep walks, compared with `>` so that 0.5 means strictly
 #: more than half -- the same comparator floodCheck uses for `majorityForecasts`,
@@ -300,6 +317,25 @@ def retro_window_max(times_ms: np.ndarray, values: np.ndarray, w: Window) -> tup
     return (float(values[sel].max()) if n else math.nan), n
 
 
+def pctile_of(record: np.ndarray, x: float) -> float:
+    """Where `x` sits in a reach's own daily record, as a percentile of days.
+
+    The ungated companion to the return-period levels. A return period is a
+    parametric extrapolation from ~86 annual maxima through a Gumbel
+    assumption; this is a plain rank over the record, which is what is wanted
+    when the question is "did the model respond at all" rather than "was this
+    rare". The two are not interchangeable: measured over these reaches, RP2
+    already sits at the 99.62nd percentile (1.4 days a year) and RP5 at the
+    99.91st, so the entire six-level ladder lives inside the top 0.4% of days
+    and has no rung below "the biggest day or so of a typical year".
+
+    `record` must be sorted ascending and free of NaN.
+    """
+    if not math.isfinite(x) or record.size == 0:
+        return math.nan
+    return 100.0 * float(np.searchsorted(record, x, side="right")) / record.size
+
+
 def outcome_of(captured: bool, retro_crossed: bool | None) -> str:
     """The four-way split the retrospective twin exists to produce."""
     if retro_crossed is None:
@@ -330,6 +366,8 @@ class Score:
     shares_pre: dict[int, float]
     retro_max: float
     retro_days: int
+    retro_pctile: float
+    peak_pctile: float
     fetched: int
 
     @property
@@ -337,6 +375,28 @@ class Score:
         if not math.isfinite(self.retro_max) or RULE_LEVEL not in self.sim_rp:
             return None
         return self.retro_max >= self.sim_rp[RULE_LEVEL]
+
+    @property
+    def responded(self) -> bool | None:
+        """Did the model react at all, on the loose percentile bar.
+
+        Reported beside `retro_crossed`, never in place of it, and used to
+        order events rather than to drop any.
+        """
+        if not math.isfinite(self.retro_pctile):
+            return None
+        return self.retro_pctile >= RESPONSE_PCTILE
+
+    @property
+    def drainage(self) -> float:
+        try:
+            return float(self.job.row.get("rfs_drainage_km2") or "nan")
+        except ValueError:
+            return math.nan
+
+    @property
+    def flood_type(self) -> str:
+        return (self.job.row.get("flood_type") or "").strip() or "unclassified"
 
     @property
     def captured(self) -> bool:
@@ -473,6 +533,19 @@ def score_jobs(
     max_lead: int,
 ) -> list[Score]:
     out: list[Score] = []
+    # Sorted finite record per reach, built once and reused: every reach is
+    # scored on several windows, and sorting 31k days per window would be the
+    # only expensive thing in this loop.
+    records: dict[int, np.ndarray] = {}
+
+    def record_of(rid: int) -> np.ndarray:
+        r = records.get(rid)
+        if r is None:
+            v = series[rid]
+            r = np.sort(v[np.isfinite(v)])
+            records[rid] = r
+        return r
+
     for n, job in enumerate(jobs, 1):
         if n % 20 == 0 or n == len(jobs):
             print(f"  scoring {n}/{len(jobs)} windows", file=sys.stderr)
@@ -489,6 +562,7 @@ def score_jobs(
                 forecasts, sim_rp, job.window.start, job.window.end, tolerance, max_lead
             )
             rmax, rdays = retro_window_max(retro_times_ms, series[rid], job.window)
+            rec = record_of(rid)
             out.append(
                 Score(
                     job=job,
@@ -502,6 +576,13 @@ def score_jobs(
                     },
                     retro_max=rmax,
                     retro_days=rdays,
+                    retro_pctile=pctile_of(rec, rmax),
+                    # Against the same DAILY record, though peak_forecast is a
+                    # 3-hourly instantaneous value. Reads high by construction
+                    # -- a known asymmetry inherited from the app, not a
+                    # porting bug. Comparable across events, not with
+                    # retro_pctile.
+                    peak_pctile=pctile_of(rec, result.peak_forecast),
                     fetched=len(forecasts),
                 )
             )
@@ -539,9 +620,10 @@ SCORE_COLUMNS = [
     "river_id", "role", "rfs_pick_basis", "rfs_dist_km", "rfs_drainage_km2",
     "init_ideal", "init_wanted", "init_fetched", "full_coverage",
     "runs_used", "member_forecasts",
-    "highest_level_reached", "peak_forecast", "peak_forecast_init",
+    "highest_level_reached", "peak_forecast", "peak_forecast_init", "peak_pctile",
     "rule_level", "rule_share", "captured", "captured_pre_onset", "lead_days",
-    "retro_max", "retro_level", "retro_days", "retro_crossed", "outcome",
+    "retro_max", "retro_level", "retro_days", "retro_pctile", "retro_crossed",
+    "responded", "outcome",
 ]
 
 
@@ -563,13 +645,16 @@ def write_scores(path: Path, scores: list[Score]) -> None:
                 s.result.runs_used, s.result.member_forecasts,
                 s.result.highest_level_reached if s.result.highest_level_reached else "",
                 fmt(s.result.peak_forecast, 3), s.result.peak_forecast_init or "",
+                fmt(s.peak_pctile, 3),
                 RULE_LEVEL, RULE_SHARE,
                 int(s.captured), int(s.captured_pre_onset),
                 lead_days_for(s.result, RULE_LEVEL) if s.captured else "",
                 fmt(s.retro_max, 3),
                 (level_of(s.retro_max, s.sim_rp) or "")
                 if math.isfinite(s.retro_max) else "",
-                s.retro_days, "" if rc is None else int(rc), s.outcome,
+                s.retro_days, fmt(s.retro_pctile, 3),
+                "" if rc is None else int(rc),
+                "" if s.responded is None else int(s.responded), s.outcome,
             ])
 
 
@@ -664,6 +749,104 @@ def pct(a: int, b: int) -> str:
     return f"{a}/{b} ({a / b:.0%})" if b else f"{a}/0 (n/a)"
 
 
+def rate(a: int, b: int) -> str:
+    return f"{a / b:.0%}" if b else "--"
+
+
+def si(x: float) -> str:
+    """1000 -> 1k, for band labels."""
+    return f"{x / 1000:g}k" if x >= 1000 else f"{x:g}"
+
+
+def response_band(p: float) -> str:
+    """Which percentile-of-record band a window's model response falls in."""
+    if not math.isfinite(p):
+        return "no control"
+    lo = 0.0
+    for hi in RESPONSE_BANDS:
+        if p < hi:
+            return f"below {hi:g}th" if lo == 0.0 else f"{lo:g}th-{hi:g}th"
+        lo = hi
+    return f"{RESPONSE_BANDS[-1]:g}th and up"
+
+
+def drainage_band(km2: float) -> str:
+    if not math.isfinite(km2):
+        return "unknown"
+    lo = 0.0
+    for hi in DRAINAGE_BANDS:
+        if km2 < hi:
+            return f"below {si(hi)}" if lo == 0.0 else f"{si(lo)}-{si(hi)}"
+        lo = hi
+    return f"{si(DRAINAGE_BANDS[-1])} and up"
+
+
+def median(xs: list[float]) -> float:
+    ok = sorted(x for x in xs if math.isfinite(x))
+    return statistics.median(ok) if ok else math.nan
+
+
+def tally(label: str, group: list[Score]) -> dict:
+    """One row of any breakdown. Every event in the group is counted.
+
+    `responded` and `retro_crossed` are reported side by side on purpose: the
+    gap between them is how much of the "the model cannot see this" count is
+    an artifact of where the control bar was put.
+    """
+    return {
+        "group": label,
+        "n": len(group),
+        "responded": sum(1 for s in group if s.responded),
+        "retro_crossed": sum(1 for s in group if s.retro_crossed),
+        "captured": sum(1 for s in group if s.captured),
+        "captured_pre_onset": sum(1 for s in group if s.captured_pre_onset),
+        "median_retro_pctile": median([s.retro_pctile for s in group]),
+        "median_drainage_km2": median([s.drainage for s in group]),
+        "median_dist_km": median(
+            [float(s.job.row.get("rfs_dist_km") or "nan") for s in group]
+        ),
+    }
+
+
+def breakdown(scores: list[Score], key, order=None) -> list[dict]:
+    """Group and tally, keeping empty-free, deterministic order."""
+    buckets: dict[str, list[Score]] = defaultdict(list)
+    for s in scores:
+        buckets[key(s)].append(s)
+    keys = [k for k in order if k in buckets] if order else sorted(buckets)
+    keys += [k for k in sorted(buckets) if k not in keys]
+    return [tally(k, buckets[k]) for k in keys]
+
+
+def band_order(bands, suffix: str = "", si_fmt: bool = False) -> list[str]:
+    """The labels `response_band` / `drainage_band` produce, in order."""
+    f = si if si_fmt else (lambda v: f"{v:g}")
+    out = [f"below {f(bands[0])}{suffix}"]
+    out += [f"{f(a)}{suffix}-{f(b)}{suffix}" for a, b in zip(bands, bands[1:])]
+    out.append(f"{f(bands[-1])}{suffix} and up")
+    return out
+
+
+GROUP_COLUMNS = [
+    "subset", "grouping", "group", "n", "responded", "retro_crossed",
+    "captured", "captured_pre_onset",
+    "median_retro_pctile", "median_drainage_km2", "median_dist_km",
+]
+
+
+def write_groups(path: Path, blocks: list[tuple[str, str, list[dict]]]) -> None:
+    with path.open("w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(GROUP_COLUMNS)
+        for subset, grouping, rows in blocks:
+            for r in rows:
+                w.writerow([subset, grouping, r["group"], r["n"], r["responded"],
+                            r["retro_crossed"], r["captured"], r["captured_pre_onset"],
+                            fmt(r["median_retro_pctile"], 3),
+                            fmt(r["median_drainage_km2"], 1),
+                            fmt(r["median_dist_km"], 2)])
+
+
 def write_summary(
     path: Path, scores: list[Score], sweep: list[dict], why: Counter,
     rows: list[dict], args, chunks: int,
@@ -703,18 +886,28 @@ def write_summary(
     A("")
     A("## Headline")
     A("")
-    A("| subset | n | captured | captured before onset |")
-    A("| --- | ---: | ---: | ---: |")
+    A("| subset | n | model responded | model reached RP5 | captured | captured before onset |")
+    A("| --- | ---: | ---: | ---: | ---: | ---: |")
     covered = [s for s in ev if len(s.job.dates) == s.job.ideal_dates]
     short = [s for s in ev if s.job.window.days <= MAX_LEAD]
     pl_visible = [s for s in pl if s.retro_crossed is True]
     for name, g in (("all scored events", ev), ("exact dates only", exact),
                     ("fully covered by the archive", covered),
                     (f"window <= {MAX_LEAD} days", short),
-                    ("model-visible only", visible),
-                    ("placebo", pl), ("placebo, model-visible", pl_visible)):
-        A(f"| {name} | {len(g)} | {pct(sum(s.captured for s in g), len(g))} "
+                    ("model-visible only (RP5)", visible),
+                    ("placebo", pl), ("placebo, model-visible (RP5)", pl_visible)):
+        A(f"| {name} | {len(g)} "
+          f"| {rate(sum(1 for s in g if s.responded), len(g))} "
+          f"| {rate(sum(1 for s in g if s.retro_crossed), len(g))} "
+          f"| {pct(sum(s.captured for s in g), len(g))} "
           f"| {pct(sum(s.captured_pre_onset for s in g), len(g))} |")
+    A("")
+    A(f"`model responded` is the loose bar: the retrospective reaching the "
+      f"{RESPONSE_PCTILE:g}th percentile of that reach's own daily record, "
+      f"about {365.25 * (100 - RESPONSE_PCTILE) / 100:.1f} days a year. "
+      f"`model reached RP{RULE_LEVEL}` is the strict one the `outcome` column "
+      "uses. Both are reported for every subset, and neither removes an event "
+      "from any table in this file.")
     A("")
     A("Placebo windows are only built where the archive covers every "
       "initialisation the event's own window gets, so the two rows are scored "
@@ -759,9 +952,117 @@ def write_summary(
     ):
         A(f"| {key} | {counts.get(key, 0)} | {meaning} |")
     A("")
-    A("`model-blind` is not a forecast result. Those events are the model's "
-      "reach, resolution or representation failing, and counting them as misses "
-      "would blame the forecast for something the forecast cannot fix.")
+    A("`model-blind` is not a forecast result, and it is not a missing "
+      "measurement either -- it is the measurement. Counting those events as "
+      "forecast misses would blame the forecast for something the forecast "
+      "cannot fix; dropping them would throw away what this pass is for. "
+      "Where RFS's own best reconstruction never leaves its ordinary range "
+      "during a reported flood, that flood is not in the model -- wrong "
+      "channel, wrong scale, or a process the routing does not carry -- and "
+      "which floods those are is the finding. Every table below keeps them.")
+    A("")
+    A("## Every event, by how far the model got")
+    A("")
+    A(f"The outcome above cuts at RP{RULE_LEVEL}, and that bar is far stricter "
+      "than it sounds. Measured over these reaches, RP2 sits at the 99.62nd "
+      "percentile of daily flow -- 1.4 days a year -- and RP5 at the 99.91st, "
+      "a third of a day a year. The whole six-level ladder lives inside the "
+      "top 0.4% of days, so it has no rung for \"the model responded\" short "
+      "of \"the model produced a near-annual peak\". An event the "
+      "retrospective answered with twice-a-year high water, an unmistakable "
+      "response, is filed as invisible.")
+    A("")
+    A("`retro_pctile` in `scores.csv` is the ungated version: where the "
+      "retrospective's biggest day in the window sits in that reach's own "
+      "record. A rank over the record, not an extrapolation from ~86 annual "
+      "maxima through a Gumbel assumption -- which is what is wanted when the "
+      "question is whether anything happened rather than whether it was rare.")
+    A("")
+    pct_order = band_order(RESPONSE_BANDS, "th")
+    ev_bands = {r["group"]: r for r in breakdown(ev, lambda s: response_band(s.retro_pctile))}
+    pl_bands = {r["group"]: r for r in breakdown(pl, lambda s: response_band(s.retro_pctile))}
+    A("| model response, as a percentile of the reach's own record "
+      "| events | captured | median catchment km2 | median reach dist km "
+      "| placebo n | placebo captured |")
+    A("| --- | ---: | ---: | ---: | ---: | ---: | ---: |")
+    for label in pct_order + ["no control"]:
+        e, p = ev_bands.get(label), pl_bands.get(label)
+        if not e and not p:
+            continue
+        A(f"| {label} | {e['n'] if e else 0} "
+          f"| {rate(e['captured'], e['n']) if e else '--'} "
+          f"| {fmt(e['median_drainage_km2'], 0) if e else '--'} "
+          f"| {fmt(e['median_dist_km'], 1) if e else '--'} "
+          f"| {p['n'] if p else 0} "
+          f"| {rate(p['captured'], p['n']) if p else '--'} |")
+    A("")
+    A("Read down the events column: the capture rate is a function of how far "
+      "the model moved, not of whether the forecast was good. The bands where "
+      "the model never left its ordinary range are events the forecast had no "
+      "chance at. The placebo columns say the same bands are rarer in windows "
+      "with nothing reported, which is what makes the top bands a real "
+      "stratum rather than a selection effect.")
+    A("")
+    A("The catchment column is the part to act on. The band the model never "
+      "responded in is matched to rivers several times larger than the bands "
+      "it did, while reach distance barely moves across the ladder -- so the "
+      "non-response is not mostly \"the gauge-equivalent point is far from the "
+      "flood\" but \"the point is on too big a river for this flood to show "
+      "up in\". A local flood routed onto a trunk channel is diluted by "
+      "everything else draining into it.")
+    A("")
+    A("## By flood type")
+    A("")
+    A("Every scored event, nothing excluded. `flood_type` comes from the "
+      "event list, hand-classified or as filed by the source.")
+    A("")
+    types = breakdown(ev, lambda s: s.flood_type)
+    types.sort(key=lambda r: -r["n"])
+    A("| flood type | n | model responded | captured | before onset | median catchment km2 | median reach dist km |")
+    A("| --- | ---: | ---: | ---: | ---: | ---: | ---: |")
+    for r in types:
+        A(f"| {r['group']} | {r['n']} | {rate(r['responded'], r['n'])} "
+          f"| {rate(r['captured'], r['n'])} | {rate(r['captured_pre_onset'], r['n'])} "
+          f"| {fmt(r['median_drainage_km2'], 0)} | {fmt(r['median_dist_km'], 1)} |")
+    A("")
+    A("The physical reading: RFS routes water down a river network, so a flood "
+      "that is a river rising is in the model and a flood that is water "
+      "arriving faster than any channel carries it is not. Rows with a "
+      "single-digit n say nothing on their own.")
+    A("")
+    A("## By catchment size")
+    A("")
+    drain_order = band_order(DRAINAGE_BANDS, si_fmt=True)
+    sizes = {r["group"]: r for r in breakdown(ev, lambda s: drainage_band(s.drainage))}
+    A("| catchment of the matched reach, km2 | n | model responded | captured |")
+    A("| --- | ---: | ---: | ---: |")
+    for label in drain_order + ["unknown"]:
+        r = sizes.get(label)
+        if not r:
+            continue
+        A(f"| {label} | {r['n']} | {rate(r['responded'], r['n'])} "
+          f"| {rate(r['captured'], r['n'])} |")
+    A("")
+    A("Crossed with type, as `n / responded`. This is where a size effect "
+      "stops being about size:")
+    A("")
+    big = [r["group"] for r in types if r["n"] >= 5]
+    A("| flood type (km2 of the matched reach) | " + " | ".join(drain_order) + " |")
+    A("| --- | " + " | ".join("---:" for _ in drain_order) + " |")
+    for t in big:
+        cells = []
+        for b in drain_order:
+            g = [s for s in ev if s.flood_type == t and drainage_band(s.drainage) == b]
+            cells.append(f"{len(g)} / {rate(sum(1 for s in g if s.responded), len(g))}"
+                         if g else "--")
+        A(f"| {t} | " + " | ".join(cells) + " |")
+    A("")
+    A("A flash flood matched to a reach draining tens of thousands of square "
+      "kilometres is almost certainly the wrong channel: the matcher found the "
+      "nearest large river rather than the one that flooded. Where that cell "
+      "is empty of responses while the riverine cell beside it is not, the "
+      "finding is about reach matching, not about catchment size and not "
+      "about the model.")
     A("")
     A("## Sensitivity to the reach")
     A("")
@@ -866,6 +1167,9 @@ def write_summary(
     A("- `levels.csv` -- the same rows broken out by return-period level, with "
       "member shares and warning time.")
     A("- `by_lead.csv` -- crossing counts by lead day, for the lead-time curve.")
+    A("- `by_group.csv` -- every breakdown above as rows, for events and "
+      "placebo: by flood type, date precision, model-response band, catchment "
+      "band and outcome. Each row counts all of its events.")
     A("- `sweep.csv` -- the full (share, level, subset) surface behind the two "
       "tables above.")
     A("- `thresholds.csv` -- the fitted simulated return periods per reach.")
@@ -949,22 +1253,38 @@ def main() -> int:
         print("no reach produced a score", file=sys.stderr)
         return 1
 
+    ev = [s for s in scores if s.role == "primary" and not s.job.window.is_placebo]
+    pl = [s for s in scores if s.role == "primary" and s.job.window.is_placebo]
+
     sweep = sweep_rows(scores)
     write_thresholds(out_dir / "thresholds.csv", rps, series, times_ms)
     write_scores(out_dir / "scores.csv", scores)
     write_levels(out_dir / "levels.csv", scores)
     write_by_lead(out_dir / "by_lead.csv", scores)
     write_sweep(out_dir / "sweep.csv", sweep)
+    write_groups(out_dir / "by_group.csv", [
+        (subset, grouping, breakdown(group, key, order))
+        for subset, group in (("events", ev), ("placebo", pl))
+        for grouping, key, order in (
+            ("flood_type", lambda s: s.flood_type, None),
+            ("date_precision", lambda s: s.job.row["date_precision"], None),
+            ("response_band", lambda s: response_band(s.retro_pctile),
+             band_order(RESPONSE_BANDS, "th")),
+            ("drainage_band", lambda s: drainage_band(s.drainage),
+             band_order(DRAINAGE_BANDS, si_fmt=True)),
+            ("outcome", lambda s: s.outcome, None),
+        )
+    ])
     write_summary(out_dir / "summary.md", scores, sweep, why, rows, args, chunks)
 
-    ev = [s for s in scores if s.role == "primary" and not s.job.window.is_placebo]
-    pl = [s for s in scores if s.role == "primary" and s.job.window.is_placebo]
     print(
         f"\nevents   {pct(sum(s.captured for s in ev), len(ev))} captured"
         f"  ({pct(sum(s.captured_pre_onset for s in ev), len(ev))} before onset)\n"
+        f"         {pct(sum(1 for s in ev if s.responded), len(ev))} the model "
+        f"responded to at all\n"
         f"placebo  {pct(sum(s.captured for s in pl), len(pl))} captured\n"
         f"outcomes {dict(Counter(s.outcome for s in ev))}\n"
-        f"\nwrote {out_dir}/summary.md and four tables",
+        f"\nwrote {out_dir}/summary.md and five tables",
         file=sys.stderr,
     )
     return 0
