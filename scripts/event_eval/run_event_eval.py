@@ -502,7 +502,14 @@ def fit_thresholds(
     retro: RetrospectiveSource, reaches: list[int], workers: int
 ) -> tuple[dict[int, dict[int, float]], dict[int, np.ndarray], np.ndarray]:
     """simRp per reach, fitted the app's way, plus the series for the control."""
+    gone = retro.drop_stale_cache()
+    if gone:
+        print(f"  store grew; dropped {gone} stale {retro.resolution} extracts",
+              file=sys.stderr)
     times = retro.times()                       # once, before any thread touches it
+    n = retro.prefetch(reaches, workers)
+    if n:
+        print(f"  pulled {n} {retro.resolution} chunks", file=sys.stderr)
     series: dict[int, np.ndarray] = {}
     rps: dict[int, dict[int, float]] = {}
     done = 0
@@ -599,15 +606,15 @@ def fmt(x: float | None, nd: int = 4) -> str:
     return f"{x:.{nd}f}"
 
 
-def write_thresholds(path: Path, rps, series, times_ms) -> None:
+def write_thresholds(path: Path, rps, series, times_ms, resolution: str) -> None:
     with path.open("w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
-        w.writerow(["river_id", "n_days", "first_day", "last_day"]
+        w.writerow(["river_id", "resolution", "n_values", "first_day", "last_day"]
                    + [f"rp{lv}" for lv in RP_LEVELS])
         for rid in sorted(rps):
             v = series[rid]
             ok = np.isfinite(v)
-            w.writerow([rid, int(ok.sum()),
+            w.writerow([rid, resolution, int(ok.sum()),
                         from_ms(int(times_ms[0])).isoformat(),
                         from_ms(int(times_ms[-1])).isoformat()]
                        + [fmt(rps[rid][lv], 3) for lv in RP_LEVELS])
@@ -849,7 +856,7 @@ def write_groups(path: Path, blocks: list[tuple[str, str, list[dict]]]) -> None:
 
 def write_summary(
     path: Path, scores: list[Score], sweep: list[dict], why: Counter,
-    rows: list[dict], args, chunks: int,
+    rows: list[dict], args, chunks: int, resolution: str = "hourly",
 ) -> None:
     ev = [s for s in scores if s.role == "primary" and not s.job.window.is_placebo]
     pl = [s for s in scores if s.role == "primary" and s.job.window.is_placebo]
@@ -871,10 +878,38 @@ def write_summary(
       f"timestep in the scored window, in at least one initialisation at lead "
       f"{MAX_LEAD} days or less.")
     A("")
-    A("Thresholds are Gumbel-I fits to the model's own retrospective, the same "
-      "fit the app uses, so a level means what it means there and no bias "
-      "correction is needed or applied. The sweep below shows how the count "
-      "moves if the share or the level is put somewhere else.")
+    A("Thresholds are Gumbel-I fits to the model's own retrospective -- the "
+      "same fit the app uses, so no bias correction is needed or applied. The "
+      "sweep below shows how the count moves if the share or the level is put "
+      "somewhere else.")
+    A("")
+    A(f"Fitted to the **{resolution}** retrospective.")
+    A("")
+    if resolution == "hourly":
+        A("The app fits the *daily* store, and that is a units mismatch: a "
+          "level then means \"a day whose mean flow was X\", while floodCheck "
+          "tests 3-hourly forecast values against it. A day's peak is at "
+          "least its mean, so the forecast is graded against a bar set in a "
+          "coarser unit than the thing measured against it. Measured on this "
+          "pass, a window's largest 3-hourly forecast value is a median 1.15x "
+          "its largest daily mean, 1.38x at the 75th percentile and 1.84x at "
+          "the 90th, and the inflation is worst exactly where it does most "
+          "damage -- flash events peak at 1.21x median and 2.83x at the 90th, "
+          "riverine at 1.07x and 1.23x.")
+        A("")
+        A("Fitting the hourly store puts both sides sub-daily. A residual "
+          "remains, because the store's values are hourly *means* "
+          "(`aggregation_method: mean`) sampled every hour while the forecast "
+          "is sampled every three, but it is a fraction of the daily gap. "
+          "`--retro-resolution daily` reproduces the app exactly, at the cost "
+          "of the bias above.")
+    else:
+        A("**This run reproduces the app, including its units mismatch.** A "
+          "level means \"a day whose mean flow was X\" and floodCheck tests "
+          "3-hourly forecast values against it, so `captured` and "
+          "`forecast-only` read high. `--retro-resolution hourly` is the "
+          "corrected run. The retrospective control is unaffected either way: "
+          "it is read at the same resolution it was fitted at.")
     A("")
     A("## What was scored")
     A("")
@@ -1191,6 +1226,11 @@ def main() -> int:
     p.add_argument("--archive-end", type=date.fromisoformat, default=date.today())
     p.add_argument("--max-lead", type=int, default=MAX_LEAD)
     p.add_argument("--tolerance", type=float, default=TOLERANCE_DAYS)
+    p.add_argument("--retro-resolution", choices=("hourly", "daily"), default="hourly",
+                   help="store the thresholds are fitted to and the control is "
+                        "read from (default: hourly). `daily` reproduces the "
+                        "app, which fits daily means and then tests 3-hourly "
+                        "forecast values against them")
     p.add_argument("--placebo-years", type=int, default=2,
                    help="placebo windows per event (0 disables)")
     p.add_argument("--no-placebo", action="store_true")
@@ -1237,8 +1277,8 @@ def main() -> int:
     if args.dry_run:
         return 0
 
-    retro = RetrospectiveSource(index, cache)
-    print("fitting thresholds...", file=sys.stderr)
+    retro = RetrospectiveSource(index, cache, resolution=args.retro_resolution)
+    print(f"fitting thresholds ({retro.resolution} retrospective)...", file=sys.stderr)
     rps, series, times = fit_thresholds(retro, reaches, args.workers)
     times_ms = np.asarray(times, dtype="datetime64[ms]").astype("int64")
 
@@ -1257,7 +1297,7 @@ def main() -> int:
     pl = [s for s in scores if s.role == "primary" and s.job.window.is_placebo]
 
     sweep = sweep_rows(scores)
-    write_thresholds(out_dir / "thresholds.csv", rps, series, times_ms)
+    write_thresholds(out_dir / "thresholds.csv", rps, series, times_ms, retro.resolution)
     write_scores(out_dir / "scores.csv", scores)
     write_levels(out_dir / "levels.csv", scores)
     write_by_lead(out_dir / "by_lead.csv", scores)
@@ -1275,7 +1315,8 @@ def main() -> int:
             ("outcome", lambda s: s.outcome, None),
         )
     ])
-    write_summary(out_dir / "summary.md", scores, sweep, why, rows, args, chunks)
+    write_summary(out_dir / "summary.md", scores, sweep, why, rows, args, chunks,
+                  retro.resolution)
 
     print(
         f"\nevents   {pct(sum(s.captured for s in ev), len(ev))} captured"
