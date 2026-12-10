@@ -254,6 +254,31 @@ export function OverviewTab() {
           </li>
         </ul>
 
+        <h3 style={h3}>What the categorical scores then mean</h3>
+        <p style={p}>
+          Because each series is classified against its own climatology, a hit on the diagonal
+          says the forecast placed the event at the <em>same rarity in its own terms</em> as the
+          river reached in its own. That is the question the design is built to answer, and it is
+          the right one for judging the weather rather than the reach: it removes the model&rsquo;s
+          level offset before anything is scored.
+        </p>
+        <p style={p}>
+          It is <strong>not</strong> a measure of warning performance. POD, FAR, CSI, HSS and MCC
+          here do not tell you whether an alert keyed to a real-world discharge would have fired
+          correctly, because the forecast was never compared to a real-world discharge. Read them
+          as agreement on rarity, and do not quote them as hit rates for a flood warning.
+        </p>
+        <p style={p}>
+          The gap between the two readings is measurable, and it is large. On the global
+          every-day evaluation — 38.2 million forecast&ndash;observation pairs — moving the
+          forecast side from the gauge&rsquo;s thresholds to the model&rsquo;s own changed what
+          full ensemble agreement is worth: among timesteps where <em>all 51 members</em> were
+          above their threshold, the share where the gauge was above its own fell from{' '}
+          <strong>18.3%</strong> to <strong>10.5%</strong>. The design buys an unbiased comparison
+          and pays for it in how much the forecast&rsquo;s own confidence tells you about real
+          flooding. Both facts are true at once; this app reports the first.
+        </p>
+
         <h3 style={h3}>Return-period categories</h3>
         <p style={p}>
           The contingency matrix defines categories dynamically: the number follows the maximum
@@ -416,9 +441,25 @@ export function OverviewTab() {
           60,000-matrix sweep kept as a test. Their agreement is arithmetic, not corroboration.
         </p>
         <p style={p}>
-          Both count correct negatives, so both move when a window is padded with quiet days — on a
-          forecast running one category low, that shift can reverse the verdict. Never read them
-          across events of different window length.
+          Both count correct negatives, so both move when a window is padded with quiet days. On a
+          forecast running one category low, padding takes MCC from −0.33 to +0.41 and HSS from
+          −0.29 to +0.40 — worse than chance to comfortably better — without a single scored
+          timestep changing. Never read them across events of different window length. CSI has no
+          correct-negative term and does not move at all, which is why it sits beside them.
+        </p>
+        <p style={p}>
+          They also move with <strong>K itself</strong>, and K is set by the event, not by you: it
+          is one plus the number of return-period levels the observed peak reached, so a 2-year
+          event is scored on 2 categories and a 100-year event on 7. Score the identical failure —
+          one category low, every timestep — on each and MCC climbs 0.00, 0.13, 0.19, 0.23, 0.25,
+          0.26 as the event gets rarer, HSS almost identically. The chance correction is the cause:
+          guessing is harder with more categories, so beating chance is worth more. Nothing about
+          the forecast improved.
+        </p>
+        <p style={p}>
+          So these two are <strong>within-event</strong> scores. Read them down the lead axis of one
+          event, where K is fixed and the window is the window. Comparing them between events ranks
+          the events, not the forecasts — and ranks the bigger flood higher.
         </p>
 
         <h3 style={h3}>Ranked probability score (RPS, RPSS)</h3>

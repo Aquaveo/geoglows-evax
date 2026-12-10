@@ -7,6 +7,7 @@ import {
   buildContingencyMatrix,
   determineEventReturnPeriod,
   exceedanceLabels,
+  validCategories,
   type ContingencyResult,
 } from '../lib/metrics/contingency';
 import { computeMcc } from '../lib/metrics/mcc';
@@ -1873,6 +1874,18 @@ export function MetricsTab() {
         ? 'Did not exceed 2-year threshold'
         : `${app.eventReturnPeriod}-year`;
 
+  /**
+   * Number of contingency categories for THIS event. Set by the observed peak,
+   * not by the user: 2 for a 2-year event, 7 for a 100-year one.
+   *
+   * It is surfaced because MCC and HSS both rise with it at fixed forecast
+   * behaviour -- the chance correction rewards beating a harder guess -- so two
+   * events scored on different K cannot be compared. See the note under the
+   * categorical plot, and tests/lib/mccHssWindowAndK.test.ts for the measurement.
+   */
+  const categoryCount =
+    app.eventReturnPeriod == null ? null : validCategories(app.eventReturnPeriod).length;
+
   const riverIdSuffix = app.reach?.riverId ? ` — River ${app.reach.riverId}` : '';
   const hasResults = app.mccDistribution || app.hssDistribution || contingency;
 
@@ -2225,7 +2238,9 @@ export function MetricsTab() {
                 ],
                 {
                   title: `Categorical Scores by Lead Day${riverIdSuffix}`,
-                  subtitle: 'median across 51 members, shaded interquartile range',
+                  subtitle: categoryCount
+                    ? `median across 51 members, shaded interquartile range — ${categoryCount} categories`
+                    : 'median across 51 members, shaded interquartile range',
                   yAxisLabel: 'Score — 1 is perfect, 0 is no better than chance',
                 },
               )}
@@ -2235,6 +2250,16 @@ export function MetricsTab() {
               half of them, so band height is member disagreement. Both scores fall as lead grows on
               a forecast losing skill. They track each other closely by construction — treat that as
               arithmetic, not as two methods agreeing.
+              {categoryCount ? (
+                <>
+                  {' '}
+                  Read these down the lead axis only. This event is scored on{' '}
+                  <strong>{categoryCount} categories</strong>, a count its own observed peak sets,
+                  and both scores rise with that count even when the forecast error is identical —
+                  so a run of these numbers across events ranks the events, not the forecasts. CSI
+                  below is the one to carry between events.
+                </>
+              ) : null}
             </PlotNote>
           </div>
         )}

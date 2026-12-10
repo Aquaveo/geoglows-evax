@@ -9,9 +9,15 @@
  * only correct negatives and cannot move the score.
  *
  * MCC and HSS both move. Holding forecast performance fixed and adding quiet
- * days, a forecast that is systematically one category low goes from -0.50 to
- * +0.35 on MCC, reversing the verdict. CSI does not budge, which is the whole
- * reason to report it beside them.
+ * days, a forecast that is systematically one category low goes from -0.33 to
+ * +0.41 on MCC and -0.29 to +0.40 on HSS, reversing both verdicts on the same
+ * 60 scored timesteps. CSI does not budge -- not approximately, exactly -- which
+ * is the whole reason to report it beside them.
+ *
+ * Pinned in tests/lib/mccHssWindowAndK.test.ts, which also measures the OTHER
+ * axis those two move along: the category count K. CSI is invariant to the
+ * window, not to K, since the threshold it collapses at means a different thing
+ * at each K.
  *
  * It is NOT a skill score: 0 means "never scored a hit", not "no better than
  * chance", and there is no chance correction. Read it as a proportion, not as
