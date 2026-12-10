@@ -53,8 +53,15 @@ def return_periods_from_series(
         raise ValueError("Need at least 2 years of historical data to fit Gumbel-I.")
     mean = float(maxima.mean())
     # Population stdev (ddof=0, numpy's default) to match the notebook's np.std.
+    # Diverges from the textbook moment estimator on purpose; see the long note
+    # in src/lib/gumbel.ts for the measured effect and why kge.ts uses ddof=1.
     stdev = float(maxima.std())
-    return {rp: gumbel1(stdev, mean, rp) for rp in RP_LEVELS}
+    # Levels at or below zero are OMITTED, mirroring src/lib/gumbel.ts -- see the
+    # long note there. Gumbel is unbounded below and the 2-year level falls as the
+    # fitted spread grows, so an intermittent record can place it under the
+    # physical floor. Clamping to 0 would still make every reading an exceedance.
+    out = {rp: gumbel1(stdev, mean, rp) for rp in RP_LEVELS}
+    return {rp: q for rp, q in out.items() if q > 0}
 
 
 def sim_return_periods(times: np.ndarray, values: np.ndarray) -> dict[int, float]:

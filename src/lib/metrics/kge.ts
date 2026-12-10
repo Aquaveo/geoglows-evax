@@ -139,7 +139,13 @@ function mean(xs: number[]): number {
   return s / xs.length;
 }
 
-/** Sample stdev (ddof=1) to match notebook's `np.std(..., ddof=1)`. */
+/**
+ * Sample stdev (ddof=1) to match notebook's `np.std(..., ddof=1)`.
+ *
+ * `gumbel.ts` uses ddof=0 for its standard deviation. That is not an
+ * oversight in either place: the notebook uses a different numpy call on
+ * each path, and both are reproduced as written. Do not align them.
+ */
 function sampleStdev(xs: number[], mu: number): number {
   if (xs.length < 2) return 0;
   let s = 0;
