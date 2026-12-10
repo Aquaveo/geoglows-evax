@@ -55,7 +55,8 @@ export function returnPeriodsFromSeries(s: TimeSeries): RpThresholds {
   // On gauges with 20+ years every level moves under 0.6%. The cost is carried
   // by short records: median 11 years moves RP100 by +3.0%, and the worst 1% of
   // gauges by ~15%. Those are the fits that are untrustworthy for reasons that
-  // have nothing to do with ddof — see the record-length guard question.
+  // have nothing to do with ddof — see SetupTab's RecordLengthNotice, which
+  // puts the simulated error by record length in front of the reader.
   const variance = maxima.reduce((acc, x) => acc + (x - mean) ** 2, 0) / maxima.length;
   const stdev = Math.sqrt(variance);
 

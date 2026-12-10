@@ -77,7 +77,7 @@ from a real zero and the two mean opposite things.
 ## Development
 
 ```bash
-npm test          # vitest, 360 tests
+npm test          # vitest, 411 tests
 npm run build     # tsc -b && vite build
 npm run lint      # eslint
 ```

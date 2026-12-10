@@ -16,7 +16,13 @@ export interface ForecastRun {
   discharge: number[][];
 }
 
-/** Return-period thresholds in m³/s, keyed by RP year (2, 5, 10, 25, 50, 100). */
+/**
+ * Return-period thresholds in m³/s, keyed by RP year (2, 5, 10, 25, 50, 100).
+ *
+ * A key may be ABSENT. `returnPeriodsFromSeries` omits any level the fit places
+ * at or below zero rather than clamping it — see the note there — so read this
+ * with `Number.isFinite`, never by assuming all six rungs exist.
+ */
 export type RpThresholds = Record<number, number>;
 
 /** All forecast values that fall in a specific lead-day bucket, pooled across start dates. */
